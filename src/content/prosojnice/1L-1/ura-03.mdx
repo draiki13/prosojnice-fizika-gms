@@ -252,9 +252,9 @@ Pretvarjamo **eno enoto naenkrat**: najprej števec, nato imenovalec.
     <rect x="8" y="63" width="172" height="62" rx="14" />
     <rect x="420" y="63" width="172" height="62" rx="14" />
   </g>
-  <g fill="currentColor" font-size="36" text-anchor="middle">
-    <text x="94" y="107">km/h</text>
-    <text x="506" y="107">m/s</text>
+  <g fill="currentColor" font-size="30" text-anchor="middle">
+    <text x="94" y="89">km</text><line x1="66" y1="97" x2="122" y2="97" stroke="currentColor" stroke-width="2.5" /><text x="94" y="122">h</text>
+    <text x="506" y="89">m</text><line x1="486" y1="97" x2="526" y2="97" stroke="currentColor" stroke-width="2.5" /><text x="506" y="122">s</text>
   </g>
   <path d="M 188 76 C 250 28, 350 28, 412 76" fill="none" stroke="var(--barva-modra)" stroke-width="3.5" marker-end="url(#u3-kmh-modra)" />
   <path d="M 412 112 C 350 160, 250 160, 188 112" fill="none" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#u3-kmh-rdeca)" />
@@ -293,9 +293,9 @@ $$
     <rect x="60" y="66" width="170" height="64" rx="14" />
     <rect x="470" y="66" width="170" height="64" rx="14" />
   </g>
-  <g fill="currentColor" font-size="32" text-anchor="middle">
-    <text x="145" y="109">g/cm³</text>
-    <text x="555" y="109">kg/m³</text>
+  <g fill="currentColor" font-size="30" text-anchor="middle">
+    <text x="145" y="92">g</text><line x1="113" y1="100" x2="177" y2="100" stroke="currentColor" stroke-width="2.5" /><text x="145" y="126">cm³</text>
+    <text x="555" y="92">kg</text><line x1="528" y1="100" x2="582" y2="100" stroke="currentColor" stroke-width="2.5" /><text x="555" y="126">m³</text>
   </g>
   <path d="M 238 80 C 300 30, 400 30, 462 80" fill="none" stroke="var(--barva-poudarek)" stroke-width="3" marker-end="url(#u3-gostota-rdeca)" />
   <path d="M 462 118 C 400 168, 300 168, 238 118" fill="none" stroke="var(--barva-modra)" stroke-width="3" marker-end="url(#u3-gostota-modra)" />
@@ -303,7 +303,7 @@ $$
   <text x="350" y="192" font-size="28" fill="var(--barva-modra)" text-anchor="middle">: 1000</text>
 </svg>
 
-Voda: $1{,}0\ \text{g/cm}^3 = 1000\ \text{kg/m}^3$
+Voda: $1{,}0\ \frac{\text{g}}{\text{cm}^3} = 1000\ \frac{\text{kg}}{\text{m}^3}$
 
 <Opombe>
 Gostota je prva enota, kjer se pretvarjata dve enoti hkrati: gram v kilogram (: 1000) in kubični centimeter v kubični meter (: 10⁶). Ker je prostornina v imenovalcu, se deljenje z 10⁶ spremeni v množenje — zato rezultat zraste za 1000.
@@ -387,7 +387,7 @@ Napoved ure 4: koliko mest smemo zapisati, ni odvisno le od instrumenta, ampak t
 
 - predpono zamenjamo s potenco, pri ploščini jo **kvadriramo**, pri prostornini **kubiramo**
 - sestavljeno enoto pretvarjamo **po eni enoti naenkrat**
-- iz km/h v m/s **deliš s 3,6**, iz g/cm³ v kg/m³ **množiš s 1000**
+- iz $\frac{\mathrm{km}}{\mathrm{h}}$ v $\frac{\mathrm{m}}{\mathrm{s}}$ **deliš s 3,6**, iz $\frac{\mathrm{g}}{\mathrm{cm^3}}$ v $\frac{\mathrm{kg}}{\mathrm{m^3}}$ **množiš s 1000**
 - $1\ \text{L} = 1\ \text{dm}^3$ in $1\ \text{mL} = 1\ \text{cm}^3$
 - število zapisanih mest je trditev o natančnosti meritve
 

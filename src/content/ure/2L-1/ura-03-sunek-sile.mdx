@@ -7,7 +7,7 @@ vrsta: obravnava
 povzetek: Sunek rezultante je enak spremembi gibalne količine — zato je pri istem trku sila tem manjša, čim dlje ustavljanje traja.
 cilji:
   - izpeljati izrek o gibalni količini iz 2. Newtonovega zakona
-  - uporabiti definicijo sunka sile in pokazati, da sta enoti N s in kg m s⁻¹ isti
+  - uporabiti definicijo sunka sile in pokazati, da sta enoti N s in kg m/s isti
   - izračunati povprečno silo pri trku iz spremembe gibalne količine
   - določiti sunek sile kot ploščino pod grafom F(t)
   - pojasniti vlogo podaljšanega časa ustavljanja pri varnostnih napravah
@@ -17,10 +17,10 @@ termini:
   - povprečna sila
 enacbe:
   - tex: F \cdot \Delta t = \Delta G
-    kolicine: 'F — rezultanta zunanjih sil [N], Δt — čas njenega delovanja [s], ΔG — sprememba gibalne količine [kg m s⁻¹]'
+    kolicine: 'F — rezultanta zunanjih sil [N], Δt — čas njenega delovanja [s], ΔG — sprememba gibalne količine [$\frac{\mathrm{kg\,m}}{\mathrm{s}}$]'
     opomba: Izrek o gibalni količini — druga oblika 2. Newtonovega zakona.
     poudarek: true
-  - tex: 1\ \mathrm{N\,s} = 1\ \mathrm{kg\,m\,s^{-1}}
+  - tex: 1\ \mathrm{N\,s} = 1\ \frac{\mathrm{kg\,m}}{\mathrm{s}}
     kolicine: 'enota za sunek sile in enota za gibalno količino'
     opomba: Pri nestalni sili je sunek ploščina pod grafom F(t), F v izreku pa povprečna sila.
 ---
@@ -45,12 +45,12 @@ $$F \cdot \Delta t = 6{,}0\ \text{N} \cdot 4{,}0\ \text{s} = 24\ \text{N}\,\text
 
 b) Po izreku je sunek enak spremembi gibalne količine, začetna pa je nič:
 
-$$\Delta G = 24\ \text{kg}\,\text{m}\,\text{s}^{-1} = m v$$
+$$\Delta G = 24\ \frac{\text{kg}\,\text{m}}{\text{s}} = m v$$
 
-$$v = \frac{24}{2{,}5} = 9{,}6\ \text{m}\,\text{s}^{-1}$$
+$$v = \frac{24}{2{,}5} = 9{,}6\ \frac{\text{m}}{\text{s}}$$
 
 Enota $\text{N}\,\text{s}$ v prvem koraku in
-$\text{kg}\,\text{m}\,\text{s}^{-1}$ v drugem sta ista enota.
+$\frac{\text{kg}\,\text{m}}{\text{s}}$ v drugem sta ista enota.
 
 </Resitev>
 </Naloga>
@@ -58,7 +58,7 @@ $\text{kg}\,\text{m}\,\text{s}^{-1}$ v drugem sta ista enota.
 <Naloga st="3.2" tezavnost={1}>
 
 Žogica z maso $0{,}20\ \text{kg}$ prileti vodoravno s hitrostjo
-$8{,}0\ \text{m}\,\text{s}^{-1}$. Ujameš jo in ustaviš v $0{,}30\ \text{s}$.
+$8{,}0\ \frac{\text{m}}{\text{s}}$. Ujameš jo in ustaviš v $0{,}30\ \text{s}$.
 
 a) Kolikšen sunek prejme žogica?
 
@@ -71,7 +71,7 @@ Kolikokrat je večja?
 
 a)
 
-$$\Delta G = 0 - 0{,}20 \cdot 8{,}0 = -1{,}6\ \text{kg}\,\text{m}\,\text{s}^{-1}$$
+$$\Delta G = 0 - 0{,}20 \cdot 8{,}0 = -1{,}6\ \frac{\text{kg}\,\text{m}}{\text{s}}$$
 
 Sunek meri $1{,}6\ \text{N}\,\text{s}$ in kaže nasproti gibanju žogice.
 
@@ -120,7 +120,7 @@ Skupaj je sunek $20\ \text{N}\,\text{s}$.
 
 b)
 
-$$v = \frac{\Delta G}{m} = \frac{20}{1{,}2} = 17\ \text{m}\,\text{s}^{-1}$$
+$$v = \frac{\Delta G}{m} = \frac{20}{1{,}2} = 17\ \frac{\text{m}}{\text{s}}$$
 
 c)
 
@@ -135,7 +135,7 @@ manjša od $5{,}0\ \text{N}$.
 <Naloga st="3.4" tezavnost={2}>
 
 Potnik z maso $75\ \text{kg}$ se pelje v avtu s hitrostjo
-$14\ \text{m}\,\text{s}^{-1}$. Avto trči in obmiruje.
+$14\ \frac{\text{m}}{\text{s}}$. Avto trči in obmiruje.
 
 a) Kolikšen sunek mora prejeti potnik, da se ustavi?
 
@@ -144,13 +144,13 @@ ustavljanje $0{,}20\ \text{s}$?
 
 c) Kolikšna bi bila sila, če bi se potnik brez pasu ustavil ob trdi armaturni
 plošči v $0{,}020\ \text{s}$? Obe sili primerjaj s potnikovo težo
-($g = 9{,}8\ \text{m}\,\text{s}^{-2}$).
+($g = 9{,}8\ \frac{\text{m}}{\text{s}^2}$).
 
 <Resitev>
 
 a)
 
-$$\Delta G = 0 - 75 \cdot 14 = -1{,}1 \cdot 10^{3}\ \text{kg}\,\text{m}\,\text{s}^{-1}$$
+$$\Delta G = 0 - 75 \cdot 14 = -1{,}1 \cdot 10^{3}\ \frac{\text{kg}\,\text{m}}{\text{s}}$$
 
 Sunek meri $1{,}1 \cdot 10^{3}\ \text{N}\,\text{s}$ nasproti gibanju.
 
@@ -173,8 +173,8 @@ desetkrat podaljša čas ustavljanja.
 <Naloga st="3.5" tezavnost={3}>
 
 Žogica z maso $0{,}15\ \text{kg}$ prileti vodoravno v steno s hitrostjo
-$12\ \text{m}\,\text{s}^{-1}$ in se odbije nazaj s hitrostjo
-$8{,}0\ \text{m}\,\text{s}^{-1}$. Stik s steno traja $25\ \text{ms}$.
+$12\ \frac{\text{m}}{\text{s}}$ in se odbije nazaj s hitrostjo
+$8{,}0\ \frac{\text{m}}{\text{s}}$. Stik s steno traja $25\ \text{ms}$.
 
 a) Kolikšna je sprememba gibalne količine žogice?
 
@@ -193,12 +193,12 @@ v sekunde.
 <Resitev>
 
 Pozitivna smer naj bo smer, v kateri žogica prileti; torej
-$v_1 = +12\ \text{m}\,\text{s}^{-1}$ in $v_2 = -8{,}0\ \text{m}\,\text{s}^{-1}$,
+$v_1 = +12\ \frac{\text{m}}{\text{s}}$ in $v_2 = -8{,}0\ \frac{\text{m}}{\text{s}}$,
 čas pa $t = 25\ \text{ms} = 2{,}5 \cdot 10^{-2}\ \text{s}$.
 
 a)
 
-$$\Delta G = m(v_2 - v_1) = 0{,}15 \cdot (-8{,}0 - 12) = -3{,}0\ \text{kg}\,\text{m}\,\text{s}^{-1}$$
+$$\Delta G = m(v_2 - v_1) = 0{,}15 \cdot (-8{,}0 - 12) = -3{,}0\ \frac{\text{kg}\,\text{m}}{\text{s}}$$
 
 b)
 
@@ -208,7 +208,7 @@ Sila meri $1{,}2 \cdot 10^{2}\ \text{N}$ in kaže **od stene proč**, torej
 nasproti prvotnemu gibanju žogice.
 
 c) Če bi žogica obstala, bi bilo
-$\Delta G = 0{,}15 \cdot 12 = 1{,}8\ \text{kg}\,\text{m}\,\text{s}^{-1}$ in
+$\Delta G = 0{,}15 \cdot 12 = 1{,}8\ \frac{\text{kg}\,\text{m}}{\text{s}}$ in
 
 $$F = \frac{1{,}8}{2{,}5 \cdot 10^{-2}} = 72\ \text{N}$$
 

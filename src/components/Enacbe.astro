@@ -38,6 +38,19 @@ const izrisane = urejene.map((e) => ({
   }),
 }));
 
+// Opis količin in opomba sta besedilo z vstavki $…$ (npr. enota kot ulomek).
+const ubezi = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const zMatematiko = (s?: string) =>
+  s
+    ?.split(/(\$[^$]+\$)/)
+    .map((del, i) =>
+      i % 2
+        ? katex.renderToString(del.slice(1, -1), { throwOnError: false, strict: false, trust: false })
+        : ubezi(del),
+    )
+    .join('');
+
 const temeljnih = izrisane.filter((e) => e.poudarek).length;
 ---
 
@@ -55,8 +68,8 @@ const temeljnih = izrisane.filter((e) => e.poudarek).length;
           <li class:list={['enacbe__vnos', { 'je-temeljna': e.poudarek }]}>
             {e.poudarek && <span class="enacbe__znak" aria-label="Temeljna enačba">temeljna</span>}
             <div class="enacbe__zapis" set:html={e.html} />
-            {e.kolicine && <p class="enacbe__kolicine">{e.kolicine}</p>}
-            {e.opomba && <p class="enacbe__opomba">{e.opomba}</p>}
+            {e.kolicine && <p class="enacbe__kolicine" set:html={zMatematiko(e.kolicine)} />}
+            {e.opomba && <p class="enacbe__opomba" set:html={zMatematiko(e.opomba)} />}
           </li>
         ))}
       </ul>

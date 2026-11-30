@@ -22,13 +22,13 @@ termini:
   - Bernoullijeva enačba
 enacbe:
   - tex: \mathrm{Re} = \frac{\rho\, v\, d}{\eta}
-    kolicine: 'Re — Reynoldsovo število (brez enote), ρ — gostota tekočine [kg m⁻³], v — hitrost [m s⁻¹], d — premer cevi ali velikost telesa [m], η — viskoznost [Pa s]'
+    kolicine: 'Re — Reynoldsovo število (brez enote), ρ — gostota tekočine [$\frac{\mathrm{kg}}{\mathrm{m^3}}$], v — hitrost [$\frac{\mathrm{m}}{\mathrm{s}}$], d — premer cevi ali velikost telesa [m], η — viskoznost [Pa s]'
     opomba: Za na pamet. Tok po cevi je pod Re ≈ 2000 laminaren, nad Re ≈ 4000 turbulenten.
   - tex: p + \rho g h + \tfrac{1}{2} \rho v^{2} = \text{konst.}
-    kolicine: 'p — tlak [Pa], ρgh — potencialna energija enote prostornine [J m⁻³], ½ρv² — kinetična energija enote prostornine [J m⁻³]'
+    kolicine: 'p — tlak [Pa], ρgh — potencialna energija enote prostornine [$\frac{\mathrm{J}}{\mathrm{m^3}}$], ½ρv² — kinetična energija enote prostornine [$\frac{\mathrm{J}}{\mathrm{m^3}}$]'
     opomba: Bernoullijeva enačba za idealno tekočino v laminarnem toku; za na pamet.
   - tex: v = \sqrt{2 g h}
-    kolicine: 'v — hitrost iztekanja [m s⁻¹], h — globina luknjice pod gladino [m]'
+    kolicine: 'v — hitrost iztekanja [$\frac{\mathrm{m}}{\mathrm{s}}$], h — globina luknjice pod gladino [m]'
     opomba: Iztok iz široke posode; posledica Bernoullijeve enačbe.
 ---
 
@@ -61,11 +61,11 @@ d) **Laminaren** — žile so zelo ozke, kri teče počasi, Re je zelo majhno.
 
 <Naloga st="18.2" tezavnost={2}>
 
-Voda (gostota $1000\ \text{kg}\,\text{m}^{-3}$, viskoznost $1{,}0 \cdot 10^{-3}\ \text{Pa s}$) teče po cevi s premerom $2{,}0\ \text{cm}$.
+Voda (gostota $1000\ \frac{\text{kg}}{\text{m}^3}$, viskoznost $1{,}0 \cdot 10^{-3}\ \text{Pa s}$) teče po cevi s premerom $2{,}0\ \text{cm}$.
 
-a) Kolikšno je Reynoldsovo število pri hitrosti $0{,}050\ \text{m}\,\text{s}^{-1}$? Kakšen je tok?
+a) Kolikšno je Reynoldsovo število pri hitrosti $0{,}050\ \frac{\text{m}}{\text{s}}$? Kakšen je tok?
 
-b) Kolikšno je pri hitrosti $1{,}5\ \text{m}\,\text{s}^{-1}$? Kakšen je tok?
+b) Kolikšno je pri hitrosti $1{,}5\ \frac{\text{m}}{\text{s}}$? Kakšen je tok?
 
 <Resitev>
 
@@ -78,7 +78,7 @@ b) $\mathrm{Re} = \dfrac{1000 \cdot 1{,}5 \cdot 0{,}020}{1{,}0 \cdot 10^{-3}} = 
 
 <Naloga st="18.3" tezavnost={2}>
 
-Po cevi s premerom $1{,}0\ \text{cm}$ teče enkrat olje (gostota $900\ \text{kg}\,\text{m}^{-3}$, viskoznost $0{,}10\ \text{Pa s}$), drugič voda (gostota $1000\ \text{kg}\,\text{m}^{-3}$, viskoznost $1{,}0 \cdot 10^{-3}\ \text{Pa s}$). Tok ostane laminaren do $\mathrm{Re} = 2000$.
+Po cevi s premerom $1{,}0\ \text{cm}$ teče enkrat olje (gostota $900\ \frac{\text{kg}}{\text{m}^3}$, viskoznost $0{,}10\ \text{Pa s}$), drugič voda (gostota $1000\ \frac{\text{kg}}{\text{m}^3}$, viskoznost $1{,}0 \cdot 10^{-3}\ \text{Pa s}$). Tok ostane laminaren do $\mathrm{Re} = 2000$.
 
 a) Do katere hitrosti teče olje laminarno?
 
@@ -88,9 +88,9 @@ c) Zakaj je razlika tako velika?
 
 <Resitev>
 
-a) $v = \dfrac{\mathrm{Re}\, \eta}{\rho d} = \dfrac{2000 \cdot 0{,}10}{900 \cdot 0{,}010}\ \text{m}\,\text{s}^{-1} \approx 22\ \text{m}\,\text{s}^{-1}$
+a) $v = \dfrac{\mathrm{Re}\, \eta}{\rho d} = \dfrac{2000 \cdot 0{,}10}{900 \cdot 0{,}010}\ \frac{\text{m}}{\text{s}} \approx 22\ \frac{\text{m}}{\text{s}}$
 
-b) $v = \dfrac{2000 \cdot 1{,}0 \cdot 10^{-3}}{1000 \cdot 0{,}010}\ \text{m}\,\text{s}^{-1} = 0{,}20\ \text{m}\,\text{s}^{-1}$
+b) $v = \dfrac{2000 \cdot 1{,}0 \cdot 10^{-3}}{1000 \cdot 0{,}010}\ \frac{\text{m}}{\text{s}} = 0{,}20\ \frac{\text{m}}{\text{s}}$
 
 c) Olje je stokrat bolj viskozno: viskoznost duši vrtince, zato olje v cevi skoraj vedno teče laminarno, voda pa že pri majhni hitrosti turbulentno.
 
@@ -99,7 +99,7 @@ c) Olje je stokrat bolj viskozno: viskoznost duši vrtince, zato olje v cevi sko
 
 <Naloga st="18.4" tezavnost={2}>
 
-Voda teče po vodoravni cevi s hitrostjo $1{,}2\ \text{m}\,\text{s}^{-1}$ pri tlaku $1{,}5 \cdot 10^{5}\ \text{Pa}$. V zožitvi je presek cevi trikrat manjši.
+Voda teče po vodoravni cevi s hitrostjo $1{,}2\ \frac{\text{m}}{\text{s}}$ pri tlaku $1{,}5 \cdot 10^{5}\ \text{Pa}$. V zožitvi je presek cevi trikrat manjši.
 
 a) S kolikšno hitrostjo teče voda v zožitvi?
 
@@ -107,7 +107,7 @@ b) Kolikšen je tlak v zožitvi?
 
 <Resitev>
 
-a) $S_1 v_1 = S_2 v_2$ → $v_2 = 3 v_1 = 3{,}6\ \text{m}\,\text{s}^{-1}$
+a) $S_1 v_1 = S_2 v_2$ → $v_2 = 3 v_1 = 3{,}6\ \frac{\text{m}}{\text{s}}$
 
 b) Cev je vodoravna: $p_2 = p_1 - \tfrac{1}{2} \rho \left(v_2^{2} - v_1^{2}\right) = 1{,}5 \cdot 10^{5}\ \text{Pa} - \tfrac{1}{2} \cdot 1000 \cdot (12{,}96 - 1{,}44)\ \text{Pa} \approx 1{,}44 \cdot 10^{5}\ \text{Pa}$
 
@@ -126,18 +126,18 @@ c) Kolikšna bi bila hitrost iztekanja, če bi bila luknjica štirikrat globlje 
 
 <Resitev>
 
-a) $v = \sqrt{2 g h} = \sqrt{2 \cdot 9{,}81 \cdot 0{,}45}\ \text{m}\,\text{s}^{-1} \approx 3{,}0\ \text{m}\,\text{s}^{-1}$
+a) $v = \sqrt{2 g h} = \sqrt{2 \cdot 9{,}81 \cdot 0{,}45}\ \frac{\text{m}}{\text{s}} \approx 3{,}0\ \frac{\text{m}}{\text{s}}$
 
-b) $\Phi_V = S v = 2{,}0 \cdot 10^{-5} \cdot 2{,}97\ \text{m}^3\,\text{s}^{-1} = 5{,}9 \cdot 10^{-5}\ \text{m}^3\,\text{s}^{-1}$, $\Delta t = \dfrac{\Delta V}{\Phi_V} = \dfrac{1{,}0 \cdot 10^{-3}}{5{,}9 \cdot 10^{-5}}\ \text{s} \approx 17\ \text{s}$
+b) $\Phi_V = S v = 2{,}0 \cdot 10^{-5} \cdot 2{,}97\ \frac{\text{m}^3}{\text{s}} = 5{,}9 \cdot 10^{-5}\ \frac{\text{m}^3}{\text{s}}$, $\Delta t = \dfrac{\Delta V}{\Phi_V} = \dfrac{1{,}0 \cdot 10^{-3}}{5{,}9 \cdot 10^{-5}}\ \text{s} \approx 17\ \text{s}$
 
-c) $v \propto \sqrt{h}$: pri štirikrat večji globini je hitrost **dvakrat** večja, okoli $6{,}0\ \text{m}\,\text{s}^{-1}$.
+c) $v \propto \sqrt{h}$: pri štirikrat večji globini je hitrost **dvakrat** večja, okoli $6{,}0\ \frac{\text{m}}{\text{s}}$.
 
 </Resitev>
 </Naloga>
 
 <Naloga st="18.6" tezavnost={3}>
 
-V kleti hiše je tlak vode v vodovodni cevi $3{,}0 \cdot 10^{5}\ \text{Pa}$, voda teče s hitrostjo $1{,}0\ \text{m}\,\text{s}^{-1}$. V nadstropju, $6{,}0\ \text{m}$ višje, ima cev pol manjši presek.
+V kleti hiše je tlak vode v vodovodni cevi $3{,}0 \cdot 10^{5}\ \text{Pa}$, voda teče s hitrostjo $1{,}0\ \frac{\text{m}}{\text{s}}$. V nadstropju, $6{,}0\ \text{m}$ višje, ima cev pol manjši presek.
 
 a) S kolikšno hitrostjo teče voda v nadstropju?
 
@@ -147,7 +147,7 @@ c) Kaj tlak bolj zmanjša — večja višina ali večja hitrost?
 
 <Resitev>
 
-a) $v_2 = v_1 \dfrac{S_1}{S_2} = 2{,}0\ \text{m}\,\text{s}^{-1}$
+a) $v_2 = v_1 \dfrac{S_1}{S_2} = 2{,}0\ \frac{\text{m}}{\text{s}}$
 
 b) $p_2 = p_1 - \rho g (h_2 - h_1) - \tfrac{1}{2} \rho \left(v_2^{2} - v_1^{2}\right) = 3{,}0 \cdot 10^{5} - 1000 \cdot 9{,}81 \cdot 6{,}0 - \tfrac{1}{2} \cdot 1000 \cdot (4{,}0 - 1{,}0)\ \text{Pa} \approx 2{,}4 \cdot 10^{5}\ \text{Pa}$
 
