@@ -55,7 +55,7 @@ Vozička mirujeta, med njima je stisnjena vzmet. Vzmet sprostimo.
 
 <div class="drobno">
 
-| voziček | $m$ [kg] | $v$ [m s⁻¹] | $G$ [kg m s⁻¹] |
+| voziček | $m$ [kg] | $v$ [$\frac{\mathrm{m}}{\mathrm{s}}$] | $G$ [$\frac{\mathrm{kg\,m}}{\mathrm{s}}$] |
 |---|---|---|---|
 | A | 0,50 | −0,80 | −0,40 |
 | B | 1,0 | +0,40 | +0,40 |
@@ -103,7 +103,7 @@ Pred odrivom je skupna gibalna količina **nič** — in po odrivu je **še vedn
     <line x1="330" y1="205" x2="398" y2="205" /><polygon points="412,205 396,197 396,213" />
   </g>
   <g font-size="15" fill="var(--barva-poudarek)" text-anchor="middle">
-    <text x="90" y="192">0,80 m s⁻¹</text><text x="372" y="192">0,40 m s⁻¹</text>
+    <text x="90" y="192">0,80 <tspan font-size="75%" dy="-0.6em" text-decoration="underline">m</tspan><tspan font-size="75%" dx="-0.67em" dy="0.96em">s</tspan></text><text x="372" y="192">0,40 <tspan font-size="75%" dy="-0.6em" text-decoration="underline">m</tspan><tspan font-size="75%" dx="-0.67em" dy="0.96em">s</tspan></text>
   </g>
   <g stroke="var(--barva-besedilo-tisje)" stroke-width="2.5" fill="var(--barva-besedilo-tisje)">
     <line x1="190" y1="312" x2="258" y2="312" /><polygon points="272,312 256,304 256,320" />
@@ -338,7 +338,7 @@ V izoliranem sistemu je **vsota stolpcev pred** enaka **vsoti stolpcev po**.
     <text x="80" y="282">A</text><text x="130" y="282">B</text><text x="180" y="282">A+B</text>
     <text x="310" y="282">A</text><text x="360" y="282">B</text><text x="410" y="282">A+B</text>
   </g>
-  <text x="18" y="150" text-anchor="middle" font-size="18" fill="currentColor" transform="rotate(-90 18 150)">G [kg m s⁻¹]</text>
+  <text x="18" y="150" text-anchor="middle" font-size="18" fill="currentColor" transform="rotate(-90 18 150)">G [<tspan font-size="75%" dy="-0.6em" text-decoration="underline">kg m</tspan><tspan font-size="75%" dx="-1.33em" dy="0.96em">s</tspan><tspan dx="0.63em" dy="-0.27em">]</tspan></text>
 </svg>
 
 </div>
@@ -355,7 +355,7 @@ Diagram je za odriv vozičkov s prosojnice 3. Stolpca A in B po odrivu sta enako
 
 <div class="drobne-enacbe">
 
-Drsalka z maso $50\ \mathrm{kg}$ in drsalec z maso $75\ \mathrm{kg}$ mirujeta na ledu. Odrineta se; drsalka odpelje s hitrostjo $3{,}0\ \mathrm{m\,s^{-1}}$. S kolikšno hitrostjo odpelje drsalec?
+Drsalka z maso $50\ \mathrm{kg}$ in drsalec z maso $75\ \mathrm{kg}$ mirujeta na ledu. Odrineta se; drsalka odpelje s hitrostjo $3{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$. S kolikšno hitrostjo odpelje drsalec?
 
 **1 · sistem:** oba drsalca. Trenje z ledom zanemarimo; teža in sila ledu se uravnovesita — sistem je v vodoravni smeri **izoliran**.
 
@@ -364,10 +364,10 @@ Drsalka z maso $50\ \mathrm{kg}$ in drsalec z maso $75\ \mathrm{kg}$ mirujeta na
 **3 · ohranitev gibalne količine**
 
 $$
-G_1 + G_2 = G_1' + G_2' \quad \Rightarrow \quad 0 = 50 \cdot 3{,}0 + 75 \cdot v_2' \quad \Rightarrow \quad v_2' = -\frac{150}{75} = -2{,}0\ \mathrm{m\,s^{-1}}
+G_1 + G_2 = G_1' + G_2' \quad \Rightarrow \quad 0 = 50 \cdot 3{,}0 + 75 \cdot v_2' \quad \Rightarrow \quad v_2' = -\frac{150}{75} = -2{,}0\ \frac{\mathrm{m}}{\mathrm{s}}
 $$
 
-**Odgovor:** drsalec odpelje s hitrostjo $2{,}0\ \mathrm{m\,s^{-1}}$ v **nasprotno smer**.
+**Odgovor:** drsalec odpelje s hitrostjo $2{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$ v **nasprotno smer**.
 
 </div>
 
@@ -376,7 +376,7 @@ To je številska različica vprašanja s prosojnice 2. Pokažem, da je minus pri
 
 Preverjanje smisla: masi sta v razmerju 2 : 3, hitrosti pa v razmerju 3 : 2 — težji odpelje počasneje.
 
-Če je čas, na tablo narišem še stolpčni diagram: pred nič, po +150 in −150 kg m s⁻¹.
+Če je čas, na tablo narišem še stolpčni diagram: pred nič, po +150 in −150 kg m/s.
 </Opombe>
 
 ---

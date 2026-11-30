@@ -178,6 +178,97 @@ function zapisOsi(os: Os): string {
   return os.enota ? `${os.oznaka} [${os.enota}]` : os.oznaka;
 }
 
+/* ---------- enote z ulomkom ----------
+   Enoto z ulomkom zapišemo s poševnico (`"m/s"`, `"m/s²"`, `"kg m/s"`), izriše
+   pa se kot pravi ulomek. Ulomek je enota iz samih črk in potenc pred in za
+   poševnico; `Δv/Δt` ali `1/2` ostaneta, kot sta. V SVG ulomek postavimo v
+   `foreignObject`, da brskalnik sam izračuna širine — graf na prosojnicah je
+   slika brez oživljanja, zato merjenje v brskalniku ne pride v poštev. */
+
+const ZNAK_ENOTE = 'A-Za-zµΩ°²³';
+const ULOMEK_ENOTE = new RegExp(
+  `(^|[\\s\\[(])([${ZNAK_ENOTE}]+(?: [${ZNAK_ENOTE}]+)*)/([${ZNAK_ENOTE}]+)(?=$|[\\s\\]),.;:])`,
+);
+
+function imaUlomek(s: string | undefined): boolean {
+  return !!s && ULOMEK_ENOTE.test(s.replace(/\*/g, ''));
+}
+
+function ulomkiHtml(s: string, kljuc: string): (string | JSX.Element)[] {
+  const deli = s.split(ULOMEK_ENOTE);
+  const izhod: (string | JSX.Element)[] = [];
+  // split z ujetimi skupinami: besedilo, (meja, števec, imenovalec), besedilo, …
+  for (let i = 0; i < deli.length; i += 4) {
+    izhod.push(deli[i]!);
+    if (i + 3 < deli.length) {
+      izhod.push(deli[i + 1]!);
+      izhod.push(
+        <span class="graf-ulomek" key={`${kljuc}u${i}`}>
+          <span>{deli[i + 2]}</span>
+          <span>{deli[i + 3]}</span>
+        </span>,
+      );
+    }
+  }
+  return izhod;
+}
+
+/** Besedilo za HTML: odseki med zvezdicama so poševni, enote z ulomkom so ulomki. */
+function besediloHtml(s: string): (string | JSX.Element)[] {
+  return s.split(/\*(.+?)\*/).flatMap((del, j) =>
+    j % 2 === 1 ? [<i key={`i${j}`}>{del}</i>] : ulomkiHtml(del, `d${j}`),
+  );
+}
+
+/** Enota strmine (y na x) kot ulomek, npr. m in s → m/s, m/s in s → m/s². */
+function kolicnikEnot(y?: string, x?: string): string {
+  if (!y) return '';
+  if (!x) return y;
+  if (x.includes('/')) return `${y} / (${x})`;
+  const [stevec, imenovalec] = y.includes('/') ? y.split('/', 2) : [y, ''];
+  const novImenovalec = !imenovalec ? x : imenovalec === x ? `${x}²` : `${imenovalec} ${x}`;
+  return `${stevec}/${novImenovalec}`;
+}
+
+/**
+ * Napis z ulomkom v SVG. `poravnava` pove, kaj je točka (x, y): osnovnica
+ * besedila (kot pri `<text>`), sredina ali zgornji rob.
+ */
+function NapisHtml({
+  x,
+  y,
+  sidro = 'start',
+  poravnava = 'osnovnica',
+  razred,
+  barva,
+  transform,
+  besedilo,
+}: {
+  x: number;
+  y: number;
+  sidro?: 'start' | 'middle' | 'end';
+  poravnava?: 'osnovnica' | 'sredina' | 'zgoraj';
+  razred: string;
+  barva?: string;
+  transform?: string;
+  besedilo: string;
+}): JSX.Element {
+  const S = 1600;
+  const V = 300;
+  const fx = sidro === 'start' ? x : sidro === 'end' ? x - S : x - S / 2;
+  const fy = poravnava === 'zgoraj' ? y : y - V / 2;
+  return (
+    <foreignObject class="graf-fo" x={fx} y={fy} width={S} height={V} transform={transform}>
+      <div
+        class={`graf-html graf-html--${sidro} graf-html--${poravnava} ${razred}`}
+        style={barva ? { color: barva } : undefined}
+      >
+        <span>{besediloHtml(besedilo)}</span>
+      </div>
+    </foreignObject>
+  );
+}
+
 function priNapaki(d: number | number[] | undefined, i: number): number {
   if (d === undefined) return 0;
   return typeof d === 'number' ? d : (d[i] ?? 0);
@@ -290,11 +381,16 @@ export default function Graf(props: GrafProps): JSX.Element {
   const ozko = sirina < 420;
   const v = visina ?? Math.round(Math.min(Math.max(sirina * 0.62, 230), 400));
   const faktor = povecava;
+  // Enota z ulomkom je dvonadstropna: oznaka osi y gre tedaj nad os (zasukan
+  // ulomek se slabo bere), pod osjo x pa potrebujemo več prostora.
+  const ulomekY = imaUlomek(osY.enota);
+  const ulomekX = imaUlomek(osX.enota);
+  const yNadOsjo = oznakaYNadOsjo || (ulomekY && !oznakaYNaVrhu);
   const rob = {
-    levo: (oznakaYNaVrhu || oznakaYNadOsjo ? (ozko ? 38 : 46) : ozko ? 46 : 58) * faktor,
+    levo: (oznakaYNaVrhu || yNadOsjo ? (ozko ? 38 : 46) : ozko ? 46 : 58) * faktor,
     desno: 14 * faktor,
-    zgoraj: oznakaYNadOsjo ? 14 + 24 * faktor : 14,
-    spodaj: (ozko ? 44 : 48) * faktor,
+    zgoraj: yNadOsjo ? 14 + (ulomekY ? 38 : 24) * faktor : 14,
+    spodaj: ((ozko ? 44 : 48) + (ulomekX ? 22 : 0)) * faktor,
   };
   const pl = rob.levo;
   const pr = Math.max(pl + 10, sirina - rob.desno);
@@ -564,10 +660,24 @@ export default function Graf(props: GrafProps): JSX.Element {
           </g>
 
           {/* oznaki osi */}
-          <text class="graf-os-oznaka" x={(pl + pr) / 2} y={v - 8 * faktor} text-anchor="middle">
-            {zapisOsi(osX)}
-          </text>
-          {oznakaYNadOsjo ? (
+          {ulomekX ? (
+            <NapisHtml
+              x={(pl + pr) / 2}
+              y={v - 14 * faktor}
+              sidro="middle"
+              razred="graf-os-oznaka"
+              besedilo={zapisOsi(osX)}
+            />
+          ) : (
+            <text class="graf-os-oznaka" x={(pl + pr) / 2} y={v - 8 * faktor} text-anchor="middle">
+              {zapisOsi(osX)}
+            </text>
+          )}
+          {ulomekY && oznakaYNaVrhu ? (
+            <NapisHtml x={pl + 8} y={pt + 4} poravnava="zgoraj" razred="graf-os-oznaka" besedilo={zapisOsi(osY)} />
+          ) : ulomekY ? (
+            <NapisHtml x={pl + 8 * faktor} y={pt - 16 * faktor} razred="graf-os-oznaka" besedilo={zapisOsi(osY)} />
+          ) : yNadOsjo ? (
             <text class="graf-os-oznaka" x={pl + 8 * faktor} y={pt - 10 * faktor} text-anchor="start">
               {zapisOsi(osY)}
             </text>
@@ -715,24 +825,36 @@ export default function Graf(props: GrafProps): JSX.Element {
                     stroke-width="1.5"
                   />
                 )}
-                <text
-                  class="graf-napis"
-                  x={X(n.x)}
-                  y={Y(n.y)}
-                  text-anchor={n.sidro ?? 'start'}
-                  dominant-baseline="middle"
-                  style={{ fill: barva }}
-                >
-                  {n.besedilo.split(/\*(.+?)\*/).map((del, j) =>
-                    j % 2 === 1 ? (
-                      <tspan key={j} font-style="italic">
-                        {del}
-                      </tspan>
-                    ) : (
-                      del
-                    ),
-                  )}
-                </text>
+                {imaUlomek(n.besedilo) ? (
+                  <NapisHtml
+                    x={X(n.x)}
+                    y={Y(n.y)}
+                    sidro={n.sidro ?? 'start'}
+                    poravnava="sredina"
+                    razred="graf-napis"
+                    barva={barva}
+                    besedilo={n.besedilo}
+                  />
+                ) : (
+                  <text
+                    class="graf-napis"
+                    x={X(n.x)}
+                    y={Y(n.y)}
+                    text-anchor={n.sidro ?? 'start'}
+                    dominant-baseline="middle"
+                    style={{ fill: barva }}
+                  >
+                    {n.besedilo.split(/\*(.+?)\*/).map((del, j) =>
+                      j % 2 === 1 ? (
+                        <tspan key={j} font-style="italic">
+                          {del}
+                        </tspan>
+                      ) : (
+                        del
+                      ),
+                    )}
+                  </text>
+                )}
               </g>
             );
           })}
@@ -778,7 +900,7 @@ export default function Graf(props: GrafProps): JSX.Element {
                 </span>
                 <span class="graf__drsnik-vrednost">
                   {stevilka(vrednost, dec)}
-                  {d.enota ? ` ${d.enota}` : ''}
+                  {d.enota ? <> {besediloHtml(d.enota)}</> : ''}
                 </span>
                 <input
                   type="range"
@@ -801,9 +923,9 @@ export default function Graf(props: GrafProps): JSX.Element {
             {kazalec && odcitanaY !== null && Number.isFinite(odcitanaY) ? (
               <>
                 {osX.oznaka} = <b>{stevilka(kazalec.x)}</b>
-                {osX.enota ? ` ${osX.enota}` : ''} · {osY.oznaka} ={' '}
+                {osX.enota ? <> {besediloHtml(osX.enota)}</> : ''} · {osY.oznaka} ={' '}
                 <b>{stevilka(odcitanaY)}</b>
-                {osY.enota ? ` ${osY.enota}` : ''}
+                {osY.enota ? <> {besediloHtml(osY.enota)}</> : ''}
               </>
             ) : odcitek && prevedene.length > 0 ? (
               'Podrsaj z miško ali se dotakni grafa za odčitek.'
@@ -886,8 +1008,7 @@ function Legenda({
   osX: Os;
   osY: Os;
 }): JSX.Element | null {
-  const enotaStrmine =
-    osY.enota && osX.enota ? `${osY.enota}/${osX.enota}` : (osY.enota ?? '');
+  const enotaStrmine = kolicnikEnot(osY.enota, osX.enota);
 
   const vnosi: JSX.Element[] = [];
 
@@ -926,7 +1047,7 @@ function Legenda({
             borderTopStyle: p ? 'dashed' : 'solid',
           }}
         />
-        {besedilo}
+        {besediloHtml(besedilo)}
       </span>,
     );
   });

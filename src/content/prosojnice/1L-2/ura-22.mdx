@@ -194,7 +194,7 @@ Ta prosojnica kaže način z enim žarkom (starejša vrata ali en žarek novejš
 
 Kaj naredi program pri enem žarku: za vsak par zaporednih prekinitev izračuna v = d/Δt in točko nariše ob sredini tega časovnega intervala — pri enakomerno pospešenem gibanju je povprečna hitrost na intervalu enaka trenutni hitrosti v njegovi sredini. Z osmimi pasovi dobimo sedem točk. Nato skozi točke položimo premico (linearno prilagajanje); njen naklon je g.
 
-Primer številk, če letev spustimo 2 cm nad žarkom (npr. Δt = 0,0256 s → v = 0,050 m / 0,0256 s = 1,95 m s⁻¹): Δt = 0,056; 0,037; 0,030; 0,026; 0,023; 0,021; 0,019 s → v ≈ 0,90; 1,36; 1,68; 1,95; 2,19; 2,40; 2,59 m s⁻¹; strmina ≈ 9,8 m s⁻².
+Primer številk, če letev spustimo 2 cm nad žarkom (npr. Δt = 0,0256 s → v = 0,050 m / 0,0256 s = 1,95 m/s): Δt = 0,056; 0,037; 0,030; 0,026; 0,023; 0,021; 0,019 s → v ≈ 0,90; 1,36; 1,68; 1,95; 2,19; 2,40; 2,59 m/s; strmina ≈ 9,8 m/s².
 
 Razmik d je od spodnjega roba enega pasu do spodnjega roba naslednjega (pas + prozoren del), ne širina pasu. Ker program meri od roba do roba, ni pomembno, kako hitro letev vstopi v vrata — začetna hitrost se pokaže le kot presečišče premice z osjo v, strmina ostane g.
 
@@ -296,7 +296,7 @@ Novejša brezžična vrata (Go Direct Photogate) imajo v istih krakih dva žarka
 
 Kaj naredi program: za vsak pas izmeri čas med prekinitvijo žarka 1 in žarka 2 (Vernier ga imenuje »pulse time«) in izračuna v = 2,0 cm / Δt; točko nariše ob povprečju obeh časov (sredina intervala). Kanal »Object Velocity«, način »Time Based«. Hitrost se izpiše le, če drugi žarek prekine v manj kot 1 s po prvem.
 
-Primer: ob hitrosti 1,95 m s⁻¹ je Δt = 0,020 m / 1,95 m s⁻¹ = 0,010 s. Časi so zelo kratki, zato je hitrost skoraj trenutna — na 2 cm se hitrost spremeni le malo.
+Primer: ob hitrosti 1,95 m/s je Δt = 0,020 m / 1,95 m/s = 0,010 s. Časi so zelo kratki, zato je hitrost skoraj trenutna — na 2 cm se hitrost spremeni le malo.
 
 Enačba je ista kot pri enem žarku, le pomen se spremeni: d je zdaj razmik žarkov (2,0 cm), ne razmik pasov (5,0 cm), Δt pa čas med žarkoma za isti pas. Ker vsak pas da svojo hitrost, dobimo osem točk namesto sedmih.
 </Opombe>

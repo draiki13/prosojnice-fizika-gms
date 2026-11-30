@@ -122,7 +122,7 @@ Graf x(t) desno ima iste točke kot diagram gibanja: navpične daljice so razmik
 
 Primerjava z uro 16: tam so bili razmiki enaki — enakomerno gibanje. Tu se večajo za enako — enakomerno pospešeno gibanje. Pri zaviranju bi se manjšali.
 
-Razmiki 1,5; 4,5; 7,5; 10,5 m se razlikujejo za 3 m — to je pospešek 3 m s⁻² (krat 1 s krat 1 s). Tega dijakom ni treba izpeljati.
+Razmiki 1,5; 4,5; 7,5; 10,5 m se razlikujejo za 3 m — to je pospešek 3 m/s² (krat 1 s krat 1 s). Tega dijakom ni treba izpeljati.
 </Opombe>
 
 ---
@@ -139,7 +139,7 @@ Merilnik hitrosti avta s semaforja:
 
 | $t$ [s] | 0 | 2 | 4 | 6 |
 |---|---:|---:|---:|---:|
-| $v$ [m s⁻¹] | 0 | 6 | 12 | 18 |
+| $v$ [$\frac{\mathrm{m}}{\mathrm{s}}$] | 0 | 6 | 12 | 18 |
 
 </div>
 
@@ -147,7 +147,7 @@ Merilnik hitrosti avta s semaforja:
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 24, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 24, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3*t", barva: 1, debelina: 3.5 }]}
   tocke={[{ x: [0, 2, 4, 6], y: [0, 6, 12, 18], barva: 1 }]}
@@ -164,7 +164,7 @@ Kakšen je graf $v(t)$? Kaj pove njegova strmina?
 
 <Odgovor>
 
-**Poševna premica.** Strmina $\Delta v / \Delta t = 18\ \text{m}\,\text{s}^{-1} / 6\ \text{s} = 3\ \text{m}\,\text{s}^{-2}$ je **pospešek**.
+**Poševna premica.** Strmina $\Delta v / \Delta t = 18\ \frac{\text{m}}{\text{s}} / 6\ \text{s} = 3\ \frac{\text{m}}{\text{s}^2}$ je **pospešek**.
 
 </Odgovor>
 </Vprasanje>
@@ -211,7 +211,7 @@ Kolikšno hitrost ima avto s semaforja po 10 s, če ves čas enakomerno pospešu
 
 <Odgovor>
 
-$v = v_0 + a\,t = 0 + 3\ \text{m}\,\text{s}^{-2} \cdot 10\ \text{s} = 30\ \text{m}\,\text{s}^{-1} = 108\ \text{km}\,\text{h}^{-1}$
+$v = v_0 + a\,t = 0 + 3\ \frac{\text{m}}{\text{s}^2} \cdot 10\ \text{s} = 30\ \frac{\text{m}}{\text{s}} = 108\ \frac{\text{km}}{\text{h}}$
 
 </Odgovor>
 </Vprasanje>
@@ -234,7 +234,7 @@ Enačba je le preoblikovana definicija pospeška iz ure 14: a = (v − v₀)/t.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 24, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 24, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3*t", barva: 1, debelina: 3.5 }]}
   legenda={false}
@@ -250,7 +250,7 @@ Enačba je le preoblikovana definicija pospeška iz ure 14: a = (v − v₀)/t.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: 0, max: 4, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: 0, max: 4, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3", barva: 2, debelina: 3.5 }]}
   legenda={false}
@@ -284,7 +284,7 @@ Isti prehod kot v uri 16 od x(t) do v(t), le en korak naprej: x(t) → v(t) → 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 25, mejnikov: 5 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 25, mejnikov: 5 }}
   podmreza={5}
   krivulje={[{ izraz: "20 - 5*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 4 }]}
   legenda={false}
@@ -300,11 +300,11 @@ Avto zavira do ustavitve. Kolikšen je pospešek? Nariši graf $a(t)$.
 
 <Odgovor>
 
-$a = \dfrac{v_2 - v_1}{\Delta t} = \dfrac{0 - 20\ \text{m}\,\text{s}^{-1}}{4\ \text{s}} = -5\ \text{m}\,\text{s}^{-2}$
+$a = \dfrac{v_2 - v_1}{\Delta t} = \dfrac{0 - 20\ \frac{\text{m}}{\text{s}}}{4\ \text{s}} = -5\ \frac{\text{m}}{\text{s}^2}$
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: -6, max: 2, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: -6, max: 2, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "-5", barva: 2, debelina: 3.5, xOd: 0, xDo: 4 }]}
   legenda={false}
@@ -333,7 +333,7 @@ Po 4 s graf a(t) konča, ker avto stoji.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 24, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 24, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 6, ploscina: true }]}
   napisi={[{ x: 4.3, y: 5, besedilo: "54 m", sidro: "middle" }]}
@@ -352,7 +352,7 @@ Kolikšen premik naredi avto s semaforja v prvih 6 s?
 
 Ploščina **trikotnika**: $\Delta x = \tfrac{1}{2}\,\Delta t\,v$
 
-$\Delta x = \tfrac{1}{2} \cdot 6\ \text{s} \cdot 18\ \text{m}\,\text{s}^{-1} = 54\ \text{m}$
+$\Delta x = \tfrac{1}{2} \cdot 6\ \text{s} \cdot 18\ \frac{\text{m}}{\text{s}} = 54\ \text{m}$
 
 </Odgovor>
 </Vprasanje>
@@ -372,7 +372,7 @@ $\Delta x = \tfrac{1}{2} \cdot 6\ \text{s} \cdot 18\ \text{m}\,\text{s}^{-1} = 5
 </div>
 
 <Opombe>
-Pravilo iz ure 16 velja še naprej, le lik ni več pravokotnik. Preverba z diagramom gibanja: v 4 s je avto prevozil 1,5 + 4,5 + 7,5 + 10,5 = 24 m; ploščina trikotnika ½ · 4 s · 12 m s⁻¹ = 24 m.
+Pravilo iz ure 16 velja še naprej, le lik ni več pravokotnik. Preverba z diagramom gibanja: v 4 s je avto prevozil 1,5 + 4,5 + 7,5 + 10,5 = 24 m; ploščina trikotnika ½ · 4 s · 12 m/s = 24 m.
 </Opombe>
 
 ---
@@ -383,7 +383,7 @@ Pravilo iz ure 16 velja še naprej, le lik ni več pravokotnik. Preverba z diagr
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 20, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
   podmreza={5}
   krivulje={[
     { izraz: "4 + 2*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 6, ploscina: true },
@@ -426,14 +426,14 @@ $\Delta x = v_0\,t + \tfrac{1}{2}\,t\,(v - v_0) = v_0\,t + \tfrac{1}{2}\,a\,t^2$
 <Opombe>
 Pravokotnik: višina v₀, širina t — premik, ki bi ga telo naredilo s stalno hitrostjo v₀. Trikotnik: višina v − v₀ = a t, širina t — dodatni premik zaradi pospeševanja.
 
-Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
+Primer na grafu: v₀ = 4 m/s, a = 2 m/s², t = 6 s: 24 m + 36 m = 60 m.
 </Opombe>
 
 ---
 
 ## Trije grafi istega gibanja
 
-**Pospešuje** — avto spelje s semaforja: $v_0 = 0$, $a = 3\ \text{m}\,\text{s}^{-2}$
+**Pospešuje** — avto spelje s semaforja: $v_0 = 0$, $a = 3\ \frac{\text{m}}{\text{s}^2}$
 
 <div class="stolpca" style={{ gridTemplateColumns: "1fr 1fr 1fr" }}>
 
@@ -449,7 +449,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 24, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 24, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3*t", barva: 1, debelina: 3.5 }]}
   legenda={false}
@@ -459,7 +459,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: 0, max: 4, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: 0, max: 4, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "3", barva: 2, debelina: 3.5 }]}
   legenda={false}
@@ -469,7 +469,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 
 </div>
 
-**Pojemajoče gibanje** — avto zavira do ustavitve: $v_0 = 18\ \text{m}\,\text{s}^{-1}$, $a = -3\ \text{m}\,\text{s}^{-2}$
+**Pojemajoče gibanje** — avto zavira do ustavitve: $v_0 = 18\ \frac{\text{m}}{\text{s}}$, $a = -3\ \frac{\text{m}}{\text{s}^2}$
 
 <div class="stolpca" style={{ gridTemplateColumns: "1fr 1fr 1fr" }}>
 
@@ -485,7 +485,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 24, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 24, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "18 - 3*t", barva: 1, debelina: 3.5 }]}
   legenda={false}
@@ -495,7 +495,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: -4, max: 0, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: -4, max: 0, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "-3", barva: 2, debelina: 3.5 }]}
   legenda={false}
@@ -506,7 +506,7 @@ Primer na grafu: v₀ = 4 m s⁻¹, a = 2 m s⁻², t = 6 s: 24 m + 36 m = 60 m.
 </div>
 
 <Opombe>
-Zgoraj avto s semaforja: x = 1,5 m s⁻² · t², ob 6 s je pri 54 m. Spodaj avto vozi 18 m s⁻¹ in zavira s pospeškom −3 m s⁻²: ustavi se po 6 s, prav tako po 54 m.
+Zgoraj avto s semaforja: x = 1,5 m/s² · t², ob 6 s je pri 54 m. Spodaj avto vozi 18 m/s in zavira s pospeškom −3 m/s²: ustavi se po 6 s, prav tako po 54 m.
 
 Pri pojemajočem gibanju je graf x(t) parabola, ki se izravna — strmina grafa x(t) je hitrost, ta pa se manjša; ob 6 s je vodoravna, ker avto stoji. Graf v(t) je padajoča premica, graf a(t) je pod osjo t.
 
@@ -517,7 +517,7 @@ Branje od leve proti desni: strmina vsakega grafa je višina naslednjega.
 
 ## Primer 1 · motorist pospeši
 
-Motorist vozi s hitrostjo 10 m s⁻¹ in nato 5,0 s enakomerno pospešuje s pospeškom 2,0 m s⁻².
+Motorist vozi s hitrostjo $10\ \frac{\mathrm{m}}{\mathrm{s}}$ in nato 5,0 s enakomerno pospešuje s pospeškom $2{,}0\ \frac{\mathrm{m}}{\mathrm{s^2}}$.
 
 a) Kolikšna je njegova hitrost na koncu?
 
@@ -527,29 +527,29 @@ b) Kolikšen premik naredi med pospeševanjem?
 
 <div class="podatki">
 
-- $v_0 = 10\ \text{m}\,\text{s}^{-1}$, $a = 2{,}0\ \text{m}\,\text{s}^{-2}$, $t = 5{,}0\ \text{s}$
+- $v_0 = 10\ \frac{\text{m}}{\text{s}}$, $a = 2{,}0\ \frac{\text{m}}{\text{s}^2}$, $t = 5{,}0\ \text{s}$
 
 </div>
 
 <div class="postopek">
 
-1. $v = v_0 + a\,t = 10\ \text{m}\,\text{s}^{-1} + 2{,}0\ \text{m}\,\text{s}^{-2} \cdot 5{,}0\ \text{s} = 20\ \text{m}\,\text{s}^{-1}$
+1. $v = v_0 + a\,t = 10\ \frac{\text{m}}{\text{s}} + 2{,}0\ \frac{\text{m}}{\text{s}^2} \cdot 5{,}0\ \text{s} = 20\ \frac{\text{m}}{\text{s}}$
 
-2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = 10\ \text{m}\,\text{s}^{-1} \cdot 5{,}0\ \text{s} + \tfrac{1}{2} \cdot 2{,}0\ \text{m}\,\text{s}^{-2} \cdot (5{,}0\ \text{s})^2 = 75\ \text{m}$
+2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = 10\ \frac{\text{m}}{\text{s}} \cdot 5{,}0\ \text{s} + \tfrac{1}{2} \cdot 2{,}0\ \frac{\text{m}}{\text{s}^2} \cdot (5{,}0\ \text{s})^2 = 75\ \text{m}$
 
 </div>
 
 </Odgovor>
 
 <Opombe>
-Preverba s ploščino trapeza: (10 + 20)/2 m s⁻¹ · 5,0 s = 75 m. Povprečna hitrost je 15 m s⁻¹ — sredina med začetno in končno.
+Preverba s ploščino trapeza: (10 + 20)/2 m/s · 5,0 s = 75 m. Povprečna hitrost je 15 m/s — sredina med začetno in končno.
 </Opombe>
 
 ---
 
 ## Primer 2 · reševalno vozilo zavira
 
-Reševalno vozilo vozi s hitrostjo 72 km h⁻¹ in se v 8,0 s enakomerno ustavi.
+Reševalno vozilo vozi s hitrostjo $72\ \frac{\mathrm{km}}{\mathrm{h}}$ in se v 8,0 s enakomerno ustavi.
 
 a) Kolikšen je pospešek?
 
@@ -559,24 +559,24 @@ b) Kolikšna je zavorna pot?
 
 <div class="podatki">
 
-- $v_0 = 72\ \text{km}\,\text{h}^{-1} = 20\ \text{m}\,\text{s}^{-1}$, $v = 0$, $t = 8{,}0\ \text{s}$
+- $v_0 = 72\ \frac{\text{km}}{\text{h}} = 20\ \frac{\text{m}}{\text{s}}$, $v = 0$, $t = 8{,}0\ \text{s}$
 
 </div>
 
 <div class="postopek">
 
-1. $a = \dfrac{v - v_0}{t} = \dfrac{0 - 20\ \text{m}\,\text{s}^{-1}}{8{,}0\ \text{s}} = -2{,}5\ \text{m}\,\text{s}^{-2}$
+1. $a = \dfrac{v - v_0}{t} = \dfrac{0 - 20\ \frac{\text{m}}{\text{s}}}{8{,}0\ \text{s}} = -2{,}5\ \frac{\text{m}}{\text{s}^2}$
 
-2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = 20\ \text{m}\,\text{s}^{-1} \cdot 8{,}0\ \text{s} - \tfrac{1}{2} \cdot 2{,}5\ \text{m}\,\text{s}^{-2} \cdot (8{,}0\ \text{s})^2 = 80\ \text{m}$
+2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = 20\ \frac{\text{m}}{\text{s}} \cdot 8{,}0\ \text{s} - \tfrac{1}{2} \cdot 2{,}5\ \frac{\text{m}}{\text{s}^2} \cdot (8{,}0\ \text{s})^2 = 80\ \text{m}$
 
 </div>
 
 </Odgovor>
 
 <Opombe>
-Pospešek vstavimo s predznakom: ½ · (−2,5 m s⁻²) · 64 s² = −80 m, zato 160 m − 80 m = 80 m.
+Pospešek vstavimo s predznakom: ½ · (−2,5 m/s²) · 64 s² = −80 m, zato 160 m − 80 m = 80 m.
 
-Hitrejša pot: ploščina trikotnika pod grafom v(t), ½ · 8,0 s · 20 m s⁻¹ = 80 m.
+Hitrejša pot: ploščina trikotnika pod grafom v(t), ½ · 8,0 s · 20 m/s = 80 m.
 </Opombe>
 
 ---

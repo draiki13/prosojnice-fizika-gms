@@ -30,7 +30,7 @@ Pripomočki: kalkulator, geotrikotnik; enačbe s prve strani pole za preverjanje
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 20, mejnikov: 10 }}
-  y={{ oznaka: "G", enota: "kg m s⁻¹", min: 0, max: 1000, mejnikov: 5 }}
+  y={{ oznaka: "G", enota: "kg m/s", min: 0, max: 1000, mejnikov: 5 }}
   podmreza={2}
   krivulje={[
     { izraz: "180*t", barva: 1, xOd: 0, xDo: 5 },
@@ -70,13 +70,13 @@ Samostojno, 8 minut. Na poli so dijaki iz grafa sile računali sunek kot plošč
 <div class="podatki">
 
 - $m = 90\ \mathrm{kg}$
-- z grafa: $G$ naraste od $0$ do $900\ \mathrm{kg\,m\,s^{-1}}$ v $5{,}0\ \mathrm{s}$, je stalna do $15\ \mathrm{s}$, pade na $0$ v $3{,}0\ \mathrm{s}$
+- z grafa: $G$ naraste od $0$ do $900\ \frac{\mathrm{kg\,m}}{\mathrm{s}}$ v $5{,}0\ \mathrm{s}$, je stalna do $15\ \mathrm{s}$, pade na $0$ v $3{,}0\ \mathrm{s}$
 
 </div>
 
 <div class="postopek">
 
-1. **Hitrost** — $v = \dfrac{G}{m} = \dfrac{900\ \mathrm{kg\,m\,s^{-1}}}{90\ \mathrm{kg}} = 10\ \mathrm{m\,s^{-1}}$
+1. **Hitrost** — $v = \dfrac{G}{m} = \dfrac{900\ \frac{\mathrm{kg\,m}}{\mathrm{s}}}{90\ \mathrm{kg}} = 10\ \frac{\mathrm{m}}{\mathrm{s}}$
 
 2. **Speljevanje** — sunek je sprememba gibalne količine: $F\Delta t = \Delta G = 900\ \mathrm{N\,s}$ · $F = \dfrac{\Delta G}{\Delta t} = \dfrac{900}{5{,}0} = 1{,}8 \cdot 10^{2}\ \mathrm{N}$, naprej
 
@@ -87,7 +87,7 @@ Samostojno, 8 minut. Na poli so dijaki iz grafa sile računali sunek kot plošč
 </div>
 
 <Opombe>
-Poanta: rezultanta je strmina grafa G(t) — strmejši graf, večja sila. Za sunek ne potrebujemo ne sile ne časa posebej, zadošča sprememba gibalne količine. Če je čas: kolikšno pot prevozi med zaviranjem? Hitrost enakomerno pade z 10 na 0 m s⁻¹ v 3,0 s, pot je 15 m.
+Poanta: rezultanta je strmina grafa G(t) — strmejši graf, večja sila. Za sunek ne potrebujemo ne sile ne časa posebej, zadošča sprememba gibalne količine. Če je čas: kolikšno pot prevozi med zaviranjem? Hitrost enakomerno pade z 10 na 0 m/s v 3,0 s, pot je 15 m.
 </Opombe>
 
 ---
@@ -111,12 +111,12 @@ Poanta: rezultanta je strmina grafa G(t) — strmejši graf, večja sila. Za sun
     <line x1="410" y1="40" x2="470" y2="40" /><polygon points="484,40 468,32 468,48" />
   </g>
   <g font-size="20" fill="var(--barva-modra)" text-anchor="middle">
-    <text x="282" y="83">0,40 m s⁻¹</text>
-    <text x="446" y="24">2,0 m s⁻¹</text>
+    <text x="282" y="83">0,40 <tspan font-size="75%" dy="-0.6em" text-decoration="underline">m</tspan><tspan font-size="75%" dx="-0.67em" dy="0.96em">s</tspan></text>
+    <text x="446" y="24">2,0 <tspan font-size="75%" dy="-0.6em" text-decoration="underline">m</tspan><tspan font-size="75%" dx="-0.67em" dy="0.96em">s</tspan></text>
   </g>
 </svg>
 
-Čoln z maso $150\ \mathrm{kg}$, v katerem stoji Tina z maso $50\ \mathrm{kg}$, se s hitrostjo $0{,}40\ \mathrm{m\,s^{-1}}$ približuje pomolu. Tik ob pomolu Tina stopi s čolna naprej na pomol s hitrostjo $2{,}0\ \mathrm{m\,s^{-1}}$. Upor vode zanemari.
+Čoln z maso $150\ \mathrm{kg}$, v katerem stoji Tina z maso $50\ \mathrm{kg}$, se s hitrostjo $0{,}40\ \frac{\mathrm{m}}{\mathrm{s}}$ približuje pomolu. Tik ob pomolu Tina stopi s čolna naprej na pomol s hitrostjo $2{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$. Upor vode zanemari.
 
 a) S kolikšno hitrostjo in v katero smer se giblje čoln, ko Tina sestopi?
 
@@ -134,14 +134,14 @@ Samostojno, 8 minut. Razlika od ure 5 (deček skoči z mirujočega čolna): čol
 
 <div class="podatki">
 
-- čoln $m_\mathrm{č} = 150\ \mathrm{kg}$, Tina $m_\mathrm{T} = 50\ \mathrm{kg}$, skupaj $v = +0{,}40\ \mathrm{m\,s^{-1}}$ (proti pomolu)
-- po sestopu: $v_\mathrm{T}' = +2{,}0\ \mathrm{m\,s^{-1}}$, $\Delta t = 0{,}40\ \mathrm{s}$
+- čoln $m_\mathrm{č} = 150\ \mathrm{kg}$, Tina $m_\mathrm{T} = 50\ \mathrm{kg}$, skupaj $v = +0{,}40\ \frac{\mathrm{m}}{\mathrm{s}}$ (proti pomolu)
+- po sestopu: $v_\mathrm{T}' = +2{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$, $\Delta t = 0{,}40\ \mathrm{s}$
 
 </div>
 
 <div class="postopek">
 
-1. **Ohranitev gibalne količine** — $200 \cdot 0{,}40 = 50 \cdot 2{,}0 + 150\, v_\mathrm{č}'$ → $v_\mathrm{č}' = -0{,}13\ \mathrm{m\,s^{-1}}$: čoln se **odmakne** od pomola
+1. **Ohranitev gibalne količine** — $200 \cdot 0{,}40 = 50 \cdot 2{,}0 + 150\, v_\mathrm{č}'$ → $v_\mathrm{č}' = -0{,}13\ \frac{\mathrm{m}}{\mathrm{s}}$: čoln se **odmakne** od pomola
 
 2. **Sunka** — Tina: $50 \cdot (2{,}0 - 0{,}40) = +80\ \mathrm{N\,s}$ · čoln: $150 \cdot (-0{,}133 - 0{,}40) = -80\ \mathrm{N\,s}$ — enako velika, nasprotna
 
@@ -152,7 +152,7 @@ Samostojno, 8 minut. Razlika od ure 5 (deček skoči z mirujočega čolna): čol
 </div>
 
 <Opombe>
-Pri koraku 1 je past predznak: kdor ne izbere pozitivne smeri, dobi hitrost čolna +0,13 m s⁻¹ in sklepa, da čoln pluje naprej. Preverba: čoln je dobil sunek nazaj, zato se mora upočasniti — in tu se celo obrne. Pri trku se kinetična energija zmanjša, pri odrivu poveča; gibalna količina se ohrani v obeh primerih.
+Pri koraku 1 je past predznak: kdor ne izbere pozitivne smeri, dobi hitrost čolna +0,13 m/s in sklepa, da čoln pluje naprej. Preverba: čoln je dobil sunek nazaj, zato se mora upočasniti — in tu se celo obrne. Pri trku se kinetična energija zmanjša, pri odrivu poveča; gibalna količina se ohrani v obeh primerih.
 </Opombe>
 
 ---
@@ -163,7 +163,7 @@ Pri koraku 1 je past predznak: kdor ne izbere pozitivne smeri, dobi hitrost čol
 
 <div>
 
-Vrtnar potiska kosilnico z maso $25\ \mathrm{kg}$ po vodoravni trati s stalno hitrostjo $1{,}2\ \mathrm{m\,s^{-1}}$. Sila na ročaj meri $90\ \mathrm{N}$ in kaže poševno navzdol, pod kotom $40^\circ$ glede na vodoravnico. Trato kosi $15\ \mathrm{min}$.
+Vrtnar potiska kosilnico z maso $25\ \mathrm{kg}$ po vodoravni trati s stalno hitrostjo $1{,}2\ \frac{\mathrm{m}}{\mathrm{s}}$. Sila na ročaj meri $90\ \mathrm{N}$ in kaže poševno navzdol, pod kotom $40^\circ$ glede na vodoravnico. Trato kosi $15\ \mathrm{min}$.
 
 a) Kolikšno delo opravi sila na ročaj?
 
@@ -208,7 +208,7 @@ Samostojno, 7 minut. Na poli je vrv vlekla navzgor pod kotom; tu sila potiska na
 <div class="podatki">
 
 - $F = 90\ \mathrm{N}$, $\varphi = 40^\circ$ (kot med silo in premikom)
-- $v = 1{,}2\ \mathrm{m\,s^{-1}}$, $\Delta t = 15\ \mathrm{min} = 900\ \mathrm{s}$ → $s = v\,\Delta t = 1080\ \mathrm{m}$
+- $v = 1{,}2\ \frac{\mathrm{m}}{\mathrm{s}}$, $\Delta t = 15\ \mathrm{min} = 900\ \mathrm{s}$ → $s = v\,\Delta t = 1080\ \mathrm{m}$
 
 </div>
 
@@ -232,7 +232,7 @@ Korak 4 je izrek o kinetični energiji, ko se kinetična energija ne spremeni: v
 
 ## Naloga D · kolesar na klancu
 
-Kolesar ima skupaj s kolesom maso $80\ \mathrm{kg}$. Na vrhu klanca vozi s hitrostjo $4{,}0\ \mathrm{m\,s^{-1}}$, nato se brez poganjanja spusti $12\ \mathrm{m}$ nižje in ima na dnu hitrost $14\ \mathrm{m\,s^{-1}}$.
+Kolesar ima skupaj s kolesom maso $80\ \mathrm{kg}$. Na vrhu klanca vozi s hitrostjo $4{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$, nato se brez poganjanja spusti $12\ \mathrm{m}$ nižje in ima na dnu hitrost $14\ \frac{\mathrm{m}}{\mathrm{s}}$.
 
 a) Za koliko se spremeni kolesarjeva potencialna energija?
 
@@ -252,7 +252,7 @@ Samostojno, 8 minut. Razlika od pole: kolesar na vrhu ni miroval, zato je spreme
 
 <div class="podatki">
 
-- $m = 80\ \mathrm{kg}$, $v_1 = 4{,}0\ \mathrm{m\,s^{-1}}$, $v_2 = 14\ \mathrm{m\,s^{-1}}$, $\Delta h = -12\ \mathrm{m}$
+- $m = 80\ \mathrm{kg}$, $v_1 = 4{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$, $v_2 = 14\ \frac{\mathrm{m}}{\mathrm{s}}$, $\Delta h = -12\ \mathrm{m}$
 - zaviranje: $s = 20\ \mathrm{m}$, $v_3 = 0$
 
 </div>

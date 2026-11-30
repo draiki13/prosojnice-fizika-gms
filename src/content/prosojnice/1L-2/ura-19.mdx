@@ -30,7 +30,7 @@ Pripomočki: karo papir in ravnilo za vsakega dijaka, kalkulator.
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 20, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
   podmreza={5}
   krivulje={[{ izraz: "4 + 2*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 6, ploscina: true }]}
   napisi={[
@@ -77,21 +77,21 @@ Enačbo uporabimo, kadar čas ni podan in ga ne iščemo — povezuje hitrost in
 
 ## Uporaba · letalo pristane
 
-Letalo pristane s hitrostjo 70 m s⁻¹ in na stezi zavira s pospeškom −5,0 m s⁻². Kolikšna je njegova hitrost, ko prevozi 300 m?
+Letalo pristane s hitrostjo $70\ \frac{\mathrm{m}}{\mathrm{s}}$ in na stezi zavira s pospeškom $-5{,}0\ \frac{\mathrm{m}}{\mathrm{s^2}}$. Kolikšna je njegova hitrost, ko prevozi 300 m?
 
 <Odgovor napis="Pokaži rešitev">
 
 <div class="podatki">
 
-- $v_0 = 70\ \text{m}\,\text{s}^{-1}$, $a = -5{,}0\ \text{m}\,\text{s}^{-2}$, $s = 300\ \text{m}$
+- $v_0 = 70\ \frac{\text{m}}{\text{s}}$, $a = -5{,}0\ \frac{\text{m}}{\text{s}^2}$, $s = 300\ \text{m}$
 
 </div>
 
 <div class="postopek">
 
-1. $v^2 = v_0^2 + 2\,a\,s = (70\ \text{m}\,\text{s}^{-1})^2 + 2 \cdot (-5{,}0\ \text{m}\,\text{s}^{-2}) \cdot 300\ \text{m} = 1900\ \text{m}^2\,\text{s}^{-2}$
+1. $v^2 = v_0^2 + 2\,a\,s = (70\ \frac{\text{m}}{\text{s}})^2 + 2 \cdot (-5{,}0\ \frac{\text{m}}{\text{s}^2}) \cdot 300\ \text{m} = 1900\ \frac{\text{m}^2}{\text{s}^2}$
 
-2. $v = \sqrt{1900\ \text{m}^2\,\text{s}^{-2}} = 44\ \text{m}\,\text{s}^{-1}$
+2. $v = \sqrt{1900\ \frac{\text{m}^2}{\text{s}^2}} = 44\ \frac{\text{m}}{\text{s}}$
 
 </div>
 
@@ -128,10 +128,10 @@ $$
 
 <div>
 
-**zavorna pot** pri $|a| = 6\ \text{m}\,\text{s}^{-2}$
+**zavorna pot** pri $|a| = 6\ \frac{\text{m}}{\text{s}^2}$
 
 <GrafSlika
-  x={{ oznaka: "v₀", spremenljivka: "v", enota: "m s⁻¹", min: 0, max: 30, mejnikov: 6 }}
+  x={{ oznaka: "v₀", spremenljivka: "v", enota: "m/s", min: 0, max: 30, mejnikov: 6 }}
   y={{ oznaka: "s", enota: "m", min: 0, max: 80, mejnikov: 8 }}
   podmreza={2}
   krivulje={[{ izraz: "v*v/12", barva: 1, debelina: 3.5 }]}
@@ -153,7 +153,7 @@ $$
 <Opombe>
 Iz v² = v₀² + 2as pri v = 0: s_z = −v₀²/(2a). Ker je pri zaviranju a negativen, je zavorna pot pozitivna; zato pišemo |a|.
 
-Graf: pri 10 m s⁻¹ (36 km h⁻¹) je zavorna pot 8,3 m, pri 20 m s⁻¹ (72 km h⁻¹) 33 m — štirikrat več. Pojemek |a| ≈ 6 m s⁻² velja za suho cesto; na mokri ali zasneženi je manjši, zavorna pot pa daljša.
+Graf: pri 10 m/s (36 km/h) je zavorna pot 8,3 m, pri 20 m/s (72 km/h) 33 m — štirikrat več. Pojemek |a| ≈ 6 m/s² velja za suho cesto; na mokri ali zasneženi je manjši, zavorna pot pa daljša.
 
 Ustavitvena pot je vsota reakcijske poti (enakomerno gibanje) in zavorne poti — to je naloga D.
 </Opombe>
@@ -162,9 +162,9 @@ Ustavitvena pot je vsota reakcijske poti (enakomerno gibanje) in zavorne poti �
 
 ## Naloga A · avto spelje
 
-Avto spelje s semaforja in 6,0 s enakomerno pospešuje s pospeškom 2,5 m s⁻².
+Avto spelje s semaforja in 6,0 s enakomerno pospešuje s pospeškom $2{,}5\ \frac{\mathrm{m}}{\mathrm{s^2}}$.
 
-a) Kolikšna je njegova hitrost po 6,0 s? Zapiši jo v $\text{m}\,\text{s}^{-1}$ in v $\text{km}\,\text{h}^{-1}$.
+a) Kolikšna je njegova hitrost po 6,0 s? Zapiši jo v $\frac{\text{m}}{\text{s}}$ in v $\frac{\text{km}}{\text{h}}$.
 
 b) Kolikšen premik naredi v tem času?
 
@@ -184,15 +184,15 @@ Samostojno, 6 minut. Past: začetna hitrost je nič — avto spelje iz mirovanja
 
 <div class="podatki">
 
-- $v_0 = 0$, $a = 2{,}5\ \text{m}\,\text{s}^{-2}$, $t = 6{,}0\ \text{s}$
+- $v_0 = 0$, $a = 2{,}5\ \frac{\text{m}}{\text{s}^2}$, $t = 6{,}0\ \text{s}$
 
 </div>
 
 <div class="postopek">
 
-1. $v = v_0 + a\,t = 0 + 2{,}5\ \text{m}\,\text{s}^{-2} \cdot 6{,}0\ \text{s} = 15\ \text{m}\,\text{s}^{-1} = 54\ \text{km}\,\text{h}^{-1}$
+1. $v = v_0 + a\,t = 0 + 2{,}5\ \frac{\text{m}}{\text{s}^2} \cdot 6{,}0\ \text{s} = 15\ \frac{\text{m}}{\text{s}} = 54\ \frac{\text{km}}{\text{h}}$
 
-2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = \tfrac{1}{2} \cdot 2{,}5\ \text{m}\,\text{s}^{-2} \cdot (6{,}0\ \text{s})^2 = 45\ \text{m}$
+2. $\Delta x = v_0\,t + \tfrac{1}{2}\,a\,t^2 = \tfrac{1}{2} \cdot 2{,}5\ \frac{\text{m}}{\text{s}^2} \cdot (6{,}0\ \text{s})^2 = 45\ \text{m}$
 
 </div>
 
@@ -202,7 +202,7 @@ Samostojno, 6 minut. Past: začetna hitrost je nič — avto spelje iz mirovanja
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 20, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
   podmreza={5}
   krivulje={[{ izraz: "2.5*t", barva: 1, debelina: 3.5, ploscina: true }]}
   napisi={[{ x: 4.3, y: 3.5, besedilo: "45 m", sidro: "middle" }]}
@@ -213,7 +213,7 @@ Samostojno, 6 minut. Past: začetna hitrost je nič — avto spelje iz mirovanja
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: 0, max: 4, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: 0, max: 4, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "2.5", barva: 2, debelina: 3.5 }]}
   legenda={false}
@@ -226,7 +226,7 @@ Samostojno, 6 minut. Past: začetna hitrost je nič — avto spelje iz mirovanja
 </div>
 
 <Opombe>
-Preverba s ploščino trikotnika pod grafom v(t): ½ · 6,0 s · 15 m s⁻¹ = 45 m.
+Preverba s ploščino trikotnika pod grafom v(t): ½ · 6,0 s · 15 m/s = 45 m.
 </Opombe>
 
 ---
@@ -237,7 +237,7 @@ Preverba s ploščino trikotnika pod grafom v(t): ½ · 6,0 s · 15 m s⁻¹ = 4
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 16, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 16, mejnikov: 4 }}
   podmreza={2}
   krivulje={[
     { izraz: "12", barva: 1, debelina: 3.5, xOd: 0, xDo: 2 },
@@ -278,11 +278,11 @@ V paru, 7 minut. Pri d) naj lik pod grafom razdelijo na pravokotnik in trikotnik
 
 <div class="postopek">
 
-1. **Opis:** 2 s vozi s stalno hitrostjo 12 m s⁻¹, nato 6 s enakomerno zavira do ustavitve.
+1. **Opis:** 2 s vozi s stalno hitrostjo $12\ \frac{\mathrm{m}}{\mathrm{s}}$, nato 6 s enakomerno zavira do ustavitve.
 
 2. **Pospeška** — strmini odsekov: $a_1 = 0$
 
-   $a_2 = \dfrac{v_2 - v_1}{\Delta t} = \dfrac{0 - 12\ \text{m}\,\text{s}^{-1}}{6\ \text{s}} = -2\ \text{m}\,\text{s}^{-2}$
+   $a_2 = \dfrac{v_2 - v_1}{\Delta t} = \dfrac{0 - 12\ \frac{\text{m}}{\text{s}}}{6\ \text{s}} = -2\ \frac{\text{m}}{\text{s}^2}$
 
 3. **Premik** — ploščina:
 
@@ -294,7 +294,7 @@ V paru, 7 minut. Pri d) naj lik pod grafom razdelijo na pravokotnik in trikotnik
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: -3, max: 1, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: -3, max: 1, mejnikov: 4 }}
   podmreza={2}
   krivulje={[
     { izraz: "0", barva: 2, debelina: 3.5, xOd: 0, xDo: 2 },
@@ -308,7 +308,7 @@ V paru, 7 minut. Pri d) naj lik pod grafom razdelijo na pravokotnik in trikotnik
 </div>
 
 <Opombe>
-Pravokotnik: 12 m s⁻¹ · 2 s = 24 m. Trikotnik: ½ · 6 s · 12 m s⁻¹ = 36 m. Graf a(t) je pri prvih 2 s na osi t, nato pod njo.
+Pravokotnik: 12 m/s · 2 s = 24 m. Trikotnik: ½ · 6 s · 12 m/s = 36 m. Graf a(t) je pri prvih 2 s na osi t, nato pod njo.
 </Opombe>
 
 ---
@@ -318,7 +318,7 @@ Pravokotnik: 12 m s⁻¹ · 2 s = 24 m. Trikotnik: ½ · 6 s · 12 m s⁻¹ = 36
 Hitrost telesa, ki se giblje po premici, opisuje enačba
 
 $$
-v = 8\ \text{m}\,\text{s}^{-1} - 2\ \text{m}\,\text{s}^{-2} \cdot t
+v = 8\ \frac{\text{m}}{\text{s}} - 2\ \frac{\text{m}}{\text{s}^2} \cdot t
 $$
 
 a) Kolikšna sta začetna hitrost in pospešek?
@@ -343,7 +343,7 @@ V paru, 6 minut. Primerjava z v = v₀ + a t: prvi člen je začetna hitrost, fa
 
 <div class="podatki">
 
-- $v_0 = 8\ \text{m}\,\text{s}^{-1}$, $a = -2\ \text{m}\,\text{s}^{-2}$
+- $v_0 = 8\ \frac{\text{m}}{\text{s}}$, $a = -2\ \frac{\text{m}}{\text{s}^2}$
 
 </div>
 
@@ -351,9 +351,9 @@ V paru, 6 minut. Primerjava z v = v₀ + a t: prvi člen je začetna hitrost, fa
 
 1. Ustavi se pri $v = 0$:
 
-   $t = \dfrac{v - v_0}{a} = \dfrac{0 - 8\ \text{m}\,\text{s}^{-1}}{-2\ \text{m}\,\text{s}^{-2}} = 4\ \text{s}$
+   $t = \dfrac{v - v_0}{a} = \dfrac{0 - 8\ \frac{\text{m}}{\text{s}}}{-2\ \frac{\text{m}}{\text{s}^2}} = 4\ \text{s}$
 
-2. $v = v_0 + a\,t = 8\ \text{m}\,\text{s}^{-1} - 2\ \text{m}\,\text{s}^{-2} \cdot 6\ \text{s} = -4\ \text{m}\,\text{s}^{-1}$
+2. $v = v_0 + a\,t = 8\ \frac{\text{m}}{\text{s}} - 2\ \frac{\text{m}}{\text{s}^2} \cdot 6\ \text{s} = -4\ \frac{\text{m}}{\text{s}}$
 
 3. Hitrost je negativna: telo se po 4 s giblje **v nasprotni smeri**.
 
@@ -363,7 +363,7 @@ V paru, 6 minut. Primerjava z v = v₀ + a t: prvi člen je začetna hitrost, fa
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 6, mejnikov: 3 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: -6, max: 10, mejnikov: 8 }}
+  y={{ oznaka: "v", enota: "m/s", min: -6, max: 10, mejnikov: 8 }}
   podmreza={2}
   krivulje={[{ izraz: "8 - 2*t", barva: 1, debelina: 3.5 }]}
   branja={[{ x: 4, y: 0 }]}
@@ -375,14 +375,14 @@ V paru, 6 minut. Primerjava z v = v₀ + a t: prvi člen je začetna hitrost, fa
 </div>
 
 <Opombe>
-Telo se ob 4 s za trenutek ustavi, pospešek pa ostane −2 m s⁻² — hitrost nič ne pomeni pospeška nič (naloga 14.12). Primer: žoga, ki jo sunemo navzgor po klancu.
+Telo se ob 4 s za trenutek ustavi, pospešek pa ostane −2 m/s² — hitrost nič ne pomeni pospeška nič (naloga 14.12). Primer: žoga, ki jo sunemo navzgor po klancu.
 </Opombe>
 
 ---
 
 ## Naloga D · ustavitvena pot
 
-Voznik vozi s hitrostjo 54 km h⁻¹, ko na cesto steče otrok. Preden začne zavirati, mine 1,0 s (reakcijski čas). Nato avto enakomerno zavira s pospeškom −6,0 m s⁻² do ustavitve.
+Voznik vozi s hitrostjo $54\ \frac{\mathrm{km}}{\mathrm{h}}$, ko na cesto steče otrok. Preden začne zavirati, mine 1,0 s (reakcijski čas). Nato avto enakomerno zavira s pospeškom $-6{,}0\ \frac{\mathrm{m}}{\mathrm{s^2}}$ do ustavitve.
 
 a) Kolikšno pot naredi avto v reakcijskem času?
 
@@ -404,18 +404,18 @@ V paru, 8 minut. Namig, če se zatakne: v reakcijskem času se avto giblje enako
 
 <div class="podatki">
 
-- $v_0 = 54\ \text{km}\,\text{h}^{-1} = 15\ \text{m}\,\text{s}^{-1}$, $t_r = 1{,}0\ \text{s}$
-- $a = -6{,}0\ \text{m}\,\text{s}^{-2}$, $v = 0$
+- $v_0 = 54\ \frac{\text{km}}{\text{h}} = 15\ \frac{\text{m}}{\text{s}}$, $t_r = 1{,}0\ \text{s}$
+- $a = -6{,}0\ \frac{\text{m}}{\text{s}^2}$, $v = 0$
 
 </div>
 
 <div class="postopek">
 
-1. $\Delta x_r = v_0\,t_r = 15\ \text{m}\,\text{s}^{-1} \cdot 1{,}0\ \text{s} = 15\ \text{m}$
+1. $\Delta x_r = v_0\,t_r = 15\ \frac{\text{m}}{\text{s}} \cdot 1{,}0\ \text{s} = 15\ \text{m}$
 
-2. $t_z = \dfrac{v - v_0}{a} = \dfrac{0 - 15\ \text{m}\,\text{s}^{-1}}{-6{,}0\ \text{m}\,\text{s}^{-2}} = 2{,}5\ \text{s}$
+2. $t_z = \dfrac{v - v_0}{a} = \dfrac{0 - 15\ \frac{\text{m}}{\text{s}}}{-6{,}0\ \frac{\text{m}}{\text{s}^2}} = 2{,}5\ \text{s}$
 
-3. $s_z = \dfrac{v_0^2}{2\,|a|} = \dfrac{(15\ \text{m}\,\text{s}^{-1})^2}{2 \cdot 6{,}0\ \text{m}\,\text{s}^{-2}} = 19\ \text{m}$
+3. $s_z = \dfrac{v_0^2}{2\,|a|} = \dfrac{(15\ \frac{\text{m}}{\text{s}})^2}{2 \cdot 6{,}0\ \frac{\text{m}}{\text{s}^2}} = 19\ \text{m}$
 
 4. Ustavitvena pot: $15\ \text{m} + 19\ \text{m} = 34\ \text{m}$
 
@@ -425,7 +425,7 @@ V paru, 8 minut. Namig, če se zatakne: v reakcijskem času se avto giblje enako
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 4, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 20, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
   podmreza={5}
   krivulje={[
     { izraz: "15", barva: 2, debelina: 3.5, xOd: 0, xDo: 1, ploscina: true },
@@ -443,9 +443,9 @@ V paru, 8 minut. Namig, če se zatakne: v reakcijskem času se avto giblje enako
 </div>
 
 <Opombe>
-Preverba s ploščino trikotnika pod grafom v(t): ½ · 2,5 s · 15 m s⁻¹ = 18,75 m ≈ 19 m.
+Preverba s ploščino trikotnika pod grafom v(t): ½ · 2,5 s · 15 m/s = 18,75 m ≈ 19 m.
 
-Za pogovor: pri 108 km h⁻¹ se reakcijska pot podvoji, zavorna pa početveri — zato je hitrost v naselju tako pomembna.
+Za pogovor: pri 108 km/h se reakcijska pot podvoji, zavorna pa početveri — zato je hitrost v naselju tako pomembna.
 </Opombe>
 
 ---

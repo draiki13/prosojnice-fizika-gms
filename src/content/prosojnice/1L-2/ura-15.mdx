@@ -149,7 +149,7 @@ Prosojnica se odpira v treh korakih: najprej diagram, ob prvem kliku preglednica
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 10, mejnikov: 5 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 10, mejnikov: 5 }}
   podmreza={2}
   krivulje={[{ izraz: "5", barva: 1, debelina: 4, xOd: 0, xDo: 8 }]}
   oznakaYNadOsjo={true}
@@ -164,7 +164,7 @@ Prosojnica se odpira v treh korakih: najprej diagram, ob prvem kliku preglednica
 
 <div>
 
-$v = \dfrac{\Delta x}{\Delta t} = \dfrac{50\ \text{m} - 30\ \text{m}}{6\ \text{s} - 2\ \text{s}} = 5\ \text{m}\,\text{s}^{-1}$
+$v = \dfrac{\Delta x}{\Delta t} = \dfrac{50\ \text{m} - 30\ \text{m}}{6\ \text{s} - 2\ \text{s}} = 5\ \frac{\text{m}}{\text{s}}$
 
 </div>
 
@@ -190,7 +190,7 @@ Strmina grafa x(t) je višina grafa v(t). Pri enakomernem gibanju je graf x(t) p
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 10, mejnikov: 5 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 10, mejnikov: 5 }}
   podmreza={2}
   krivulje={[{ izraz: "5", barva: 1, debelina: 4, xOd: 0, xDo: 8 }]}
   oznakaYNadOsjo={true}
@@ -203,7 +203,7 @@ Strmina grafa x(t) je višina grafa v(t). Pri enakomernem gibanju je graf x(t) p
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "a", enota: "m s⁻²", min: 0, max: 4, mejnikov: 4 }}
+  y={{ oznaka: "a", enota: "m/s²", min: 0, max: 4, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "0", barva: 2, debelina: 6, xOd: 0, xDo: 8 }]}
   oznakaYNadOsjo={true}
@@ -364,7 +364,7 @@ Graf ni slika poti: padajoča premica x(t) ne pomeni, da se telo spušča po kla
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: -6, max: 6, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: -6, max: 6, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "5", barva: 1, debelina: 4, xOd: 0, xDo: 4, ploscina: true },
@@ -428,7 +428,7 @@ $\Delta x = v\,\Delta t$
 </div>
 
 <Opombe>
-Na začetku je telo pri x₀ = 20 m. Prvi odsek ga premakne od 20 m do 40 m, tretji od 40 m do 30 m. Ploščina pravokotnika je višina × širina = v · Δt; enota m s⁻¹ · s = m. Graf x(t) se odpre ob kliku.
+Na začetku je telo pri x₀ = 20 m. Prvi odsek ga premakne od 20 m do 40 m, tretji od 40 m do 30 m. Ploščina pravokotnika je višina × širina = v · Δt; enota m/s · s = m. Graf x(t) se odpre ob kliku.
 
 Pozitivna ploščina — lega narašča; ni ploščine (v = 0) — lega se ne spreminja; negativna ploščina — lega pada. Skupni premik 20 m − 10 m = 10 m, pot 30 m.
 </Opombe>
@@ -562,7 +562,7 @@ Graf kaže lego telesa. Opiši gibanje z besedami. Kolikšna sta premik in pot v
   odseki={[10, 20]}
   napisi={[
     { x: 5, y: 57, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 5, y: 51, besedilo: "*v* = 5 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" }
+    { x: 5, y: 51, besedilo: "*v* = 5 m/s", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
   legenda={false}
   visina={300}
@@ -585,7 +585,7 @@ Graf kaže lego telesa. Opiši gibanje z besedami. Kolikšna sta premik in pot v
   odseki={[10, 20]}
   napisi={[
     { x: 5, y: 57, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 5, y: 51, besedilo: "*v* = 5 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 5, y: 51, besedilo: "*v* = 5 m/s", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 15, y: 43, besedilo: "mirovanje", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 15, y: 37, besedilo: "*v* = 0", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
@@ -610,11 +610,11 @@ Graf kaže lego telesa. Opiši gibanje z besedami. Kolikšna sta premik in pot v
   odseki={[10, 20]}
   napisi={[
     { x: 5, y: 57, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 5, y: 51, besedilo: "*v* = 5 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 5, y: 51, besedilo: "*v* = 5 m/s", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 15, y: 43, besedilo: "mirovanje", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 15, y: 37, besedilo: "*v* = 0", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 25, y: 17, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 25, y: 11, besedilo: "*v* = −3 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" }
+    { x: 25, y: 11, besedilo: "*v* = −3 m/s", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
   legenda={false}
   visina={300}
@@ -643,7 +643,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 14, mejnikov: 7 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 12, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 12, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "2*t", barva: 1, debelina: 4, xOd: 0, xDo: 4 },
@@ -662,7 +662,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 14, mejnikov: 7 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 12, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 12, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "2*t", barva: 1, debelina: 4, xOd: 0, xDo: 4 },
@@ -673,7 +673,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
   napisi={[
     { x: 2, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 10.1, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 2, y: 8.9, besedilo: "*a* = 2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" }
+    { x: 2, y: 8.9, besedilo: "*a* = 2 m/s²", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
   legenda={false}
   visina={300}
@@ -686,7 +686,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 14, mejnikov: 7 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 12, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 12, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "2*t", barva: 1, debelina: 4, xOd: 0, xDo: 4 },
@@ -697,7 +697,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
   napisi={[
     { x: 2, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 10.1, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 2, y: 8.9, besedilo: "*a* = 2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 2, y: 8.9, besedilo: "*a* = 2 m/s²", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 10.1, besedilo: "*a* = 0", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
@@ -712,7 +712,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 14, mejnikov: 7 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 12, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 12, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "2*t", barva: 1, debelina: 4, xOd: 0, xDo: 4 },
@@ -723,12 +723,12 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
   napisi={[
     { x: 2, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 10.1, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 2, y: 8.9, besedilo: "*a* = 2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 2, y: 8.9, besedilo: "*a* = 2 m/s²", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 10.1, besedilo: "*a* = 0", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 12, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 12, y: 10.1, besedilo: "pojemajoče", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 12, y: 8.9, besedilo: "*a* = −2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" }
+    { x: 12, y: 8.9, besedilo: "*a* = −2 m/s²", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
   legenda={false}
   visina={300}
@@ -741,7 +741,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 14, mejnikov: 7 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 12, mejnikov: 6 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 12, mejnikov: 6 }}
   podmreza={2}
   krivulje={[
     { izraz: "2*t", barva: 1, debelina: 4, xOd: 0, xDo: 4, ploscina: true },
@@ -752,12 +752,12 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
   napisi={[
     { x: 2, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 10.1, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 2, y: 8.9, besedilo: "*a* = 2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 2, y: 8.9, besedilo: "*a* = 2 m/s²", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 7, y: 10.1, besedilo: "*a* = 0", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 12, y: 11.3, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 12, y: 10.1, besedilo: "pojemajoče", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 12, y: 8.9, besedilo: "*a* = −2 m s⁻²", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 12, y: 8.9, besedilo: "*a* = −2 m/s²", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2.7, y: 1.5, besedilo: "16 m", sidro: "middle" },
     { x: 7, y: 4, besedilo: "48 m", sidro: "middle" },
     { x: 11.3, y: 1.5, besedilo: "16 m", sidro: "middle" }
@@ -774,7 +774,7 @@ Graf kaže hitrost kolesarja. Opiši gibanje z besedami. Kolikšen je pospešek 
 <p class="fragment">premik je ploščina: $\Delta x = \Delta x_1 + \Delta x_2 + \Delta x_3 = 16\ \text{m} + 48\ \text{m} + 16\ \text{m} = 80\ \text{m}$</p>
 
 <Opombe>
-Črtkane črte ločijo odseke. Ob vsakem kliku se izpiše naslednji odsek: pospešek je strmina grafa v(t) — 8 m s⁻¹ v 4 s. Enakomerno pojemajoče: hitrost se vsako sekundo zmanjša za enako vrednost. Zadnji korak pobarva ploščine: trikotnika ½ · 4 s · 8 m s⁻¹ = 16 m, pravokotnik 6 s · 8 m s⁻¹ = 48 m.
+Črtkane črte ločijo odseke. Ob vsakem kliku se izpiše naslednji odsek: pospešek je strmina grafa v(t) — 8 m/s v 4 s. Enakomerno pojemajoče: hitrost se vsako sekundo zmanjša za enako vrednost. Zadnji korak pobarva ploščine: trikotnika ½ · 4 s · 8 m/s = 16 m, pravokotnik 6 s · 8 m/s = 48 m.
 
 Graf v(t) ni nikjer pod osjo, zato je pot enaka premiku.
 </Opombe>
@@ -848,7 +848,7 @@ Graf kaže lego avtomobila. Opiši gibanje z besedami. Kolikšna je hitrost na o
     { x: 2, y: 30, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 23, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 6, y: 61, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 6, y: 54, besedilo: "*v* = 8 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" }
+    { x: 6, y: 54, besedilo: "*v* = 8 m/s", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
   legenda={false}
   visina={300}
@@ -874,7 +874,7 @@ Graf kaže lego avtomobila. Opiši gibanje z besedami. Kolikšna je hitrost na o
     { x: 2, y: 30, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 23, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 6, y: 61, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 6, y: 54, besedilo: "*v* = 8 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 6, y: 54, besedilo: "*v* = 8 m/s", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 10, y: 40, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 10, y: 33, besedilo: "pojemajoče", barva: "var(--barva-modra)", sidro: "middle" }
   ]}
@@ -902,7 +902,7 @@ Graf kaže lego avtomobila. Opiši gibanje z besedami. Kolikšna je hitrost na o
     { x: 2, y: 30, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 2, y: 23, besedilo: "pospešeno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 6, y: 61, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
-    { x: 6, y: 54, besedilo: "*v* = 8 m s⁻¹", barva: "var(--barva-modra)", sidro: "middle" },
+    { x: 6, y: 54, besedilo: "*v* = 8 m/s", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 10, y: 40, besedilo: "enakomerno", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 10, y: 33, besedilo: "pojemajoče", barva: "var(--barva-modra)", sidro: "middle" },
     { x: 14, y: 57, besedilo: "mirovanje", barva: "var(--barva-modra)", sidro: "middle" }
@@ -1011,7 +1011,7 @@ Dodatek je za radovedne; odvod in integral se v 1. letniku ne ocenjujeta.
   tocke={[{ x: [2, 6], y: [2, 18], barva: 3 }]}
   napisi={[
     { x: 0.3, y: 12, besedilo: "sekanta", barva: 3, kazalec: [3, 6] },
-    { x: 2.2, y: 30, besedilo: "tangenta: 6 m s⁻¹", barva: 2, kazalec: [7, 24] }
+    { x: 2.2, y: 30, besedilo: "tangenta: 6 m/s", barva: 2, kazalec: [7, 24] }
   ]}
   legenda={false}
   visina={340}
@@ -1026,7 +1026,7 @@ $$
 \bar{v} = \frac{x_2 - x_1}{t_2 - t_1} = \frac{\Delta x}{\Delta t}
 $$
 
-od 2 s do 6 s: $\bar{v} = \dfrac{18\ \text{m} - 2\ \text{m}}{6\ \text{s} - 2\ \text{s}} = 4\ \text{m}\,\text{s}^{-1}$
+od 2 s do 6 s: $\bar{v} = \dfrac{18\ \text{m} - 2\ \text{m}}{6\ \text{s} - 2\ \text{s}} = 4\ \frac{\text{m}}{\text{s}}$
 
 </Kljucno>
 
@@ -1045,7 +1045,7 @@ $$
 <Opombe>
 Sekanta seka graf v dveh točkah — njena strmina je povprečna hitrost na intervalu. Ko drugo točko približujemo prvi (Δt → 0), se sekanta zavrti v tangento, ki se grafa le dotakne — njena strmina je trenutna hitrost.
 
-Graf je x = 0,5 m s⁻² · t². Tangenta ob 6 s gre skozi (6 s; 18 m) in (8 s; 30 m): strmina 12 m / 2 s = 6 m s⁻¹.
+Graf je x = 0,5 m/s² · t². Tangenta ob 6 s gre skozi (6 s; 18 m) in (8 s; 30 m): strmina 12 m / 2 s = 6 m/s.
 </Opombe>
 
 ---
@@ -1056,7 +1056,7 @@ Graf je x = 0,5 m s⁻² · t². Tangenta ob 6 s gre skozi (6 s; 18 m) in (8 s; 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 16, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 16, mejnikov: 4 }}
   podmreza={2}
   krivulje={[
     { izraz: "2", barva: 3, debelina: 2, xOd: 0, xDo: 2, ploscina: true },
@@ -1072,7 +1072,7 @@ Graf je x = 0,5 m s⁻² · t². Tangenta ob 6 s gre skozi (6 s; 18 m) in (8 s; 
 
 <GrafSlika
   x={{ oznaka: "t", enota: "s", min: 0, max: 8, mejnikov: 4 }}
-  y={{ oznaka: "v", enota: "m s⁻¹", min: 0, max: 16, mejnikov: 4 }}
+  y={{ oznaka: "v", enota: "m/s", min: 0, max: 16, mejnikov: 4 }}
   podmreza={2}
   krivulje={[{ izraz: "0.2*t*t + 2", barva: 1, debelina: 3.5, ploscina: true }]}
   legenda={false}
@@ -1097,5 +1097,5 @@ $$
 <Opombe>
 Levo: hitrost se spreminja, zato ploščino razdelimo na ozke pravokotnike; v vsakem vzamemo hitrost kot stalno. Ozkejši ko so, bolje se ujemajo s ploščino pod krivuljo (desno). V limiti je vsota integral.
 
-Graf je v = 2 m s⁻¹ + 0,2 m s⁻³ · t². S štirimi pravokotniki (Δt = 2 s) dobimo 38 m, natančna ploščina je 50 m.
+Graf je v = 2 m/s + 0,2 m/s³ · t². S štirimi pravokotniki (Δt = 2 s) dobimo 38 m, natančna ploščina je 50 m.
 </Opombe>
