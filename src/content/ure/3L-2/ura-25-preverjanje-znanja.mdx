@@ -4,6 +4,231 @@ enota: 2
 ura: 25
 naslov: 'Preverjanje znanja: 2. pisno ocenjevanje'
 vrsta: priprava
-povzetek: Pola, sestavljena enako kot pisno ocenjevanje — tok, napetost in upor, vezja in moč.
-samoKartica: true
+povzetek: Pola, sestavljena enako kot pisno ocenjevanje — tok in Ohmov zakon z grafom, vezje sedmih upornikov, grelnik in razvejišče.
+pdf:
+  datoteka: pdf/3-letnik/preverjanje-elektricni-tok.pdf
+  napis: Pola za preverjanje
+cilji:
+  - samostojno rešiti polo, sestavljeno enako kot pisno ocenjevanje
+  - v svoji rešitvi sam prepoznati, kje si izgubil točke, in to popraviti
+  - oceniti svojo pripravljenost po posameznem kriteriju uspešnosti
+termini:
+  - ponovitev izrazov iz ur 15–24
+enacbe:
+  - tex: I = \frac{e}{t}, \qquad U = R I, \qquad R = \frac{\Delta U}{\Delta I}
+    kolicine: definicija toka, Ohmov zakon, upor iz grafa
+  - tex: R = \frac{\zeta l}{S}
+    kolicine: upor vodnika
+  - tex: R = R_1 + R_2, \qquad \frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}
+    kolicine: zaporedna in vzporedna vezava upornikov
+  - tex: I = I_1 + I_2, \qquad U_\mathrm{g} = U_1 + U_2
+    kolicine: Kirchhoffova izreka — razvejišče in zanka
+  - tex: R = \frac{I_\mathrm{A} R_\mathrm{A}}{I - I_\mathrm{A}}
+    kolicine: upor, s katerim povečamo merilno območje ampermetra
+  - tex: P = U I = I^2 R = \frac{U^2}{R}, \qquad A = P t
+    kolicine: moč in električno delo
 ---
+
+<Snov>
+
+Ta ura je **preverjanje**: rešiš polo, ki je sestavljena prav tako kot pisno
+ocenjevanje. Polo odpreš z gumbom **Pola za preverjanje (PDF)** na vrhu strani;
+iste naloge z rešitvami so spodaj, v rubriki Naloge. Najprej rešuj sam, šele
+nato primerjaj.
+
+## Kriteriji uspešnosti
+
+Preberi vsako postavko in se pošteno oceni: **✓** znam · **?** nisem prepričan ·
+**✗** ne znam še.
+
+> Uspešen bom lahko, če bom znal:
+>
+> - izračunati tok, naboj ali čas iz $I = e/t$ in iz naboja število elektronov;
+> - ločiti napetost vira in napetost na porabniku z besedo **delo**;
+> - narisati shemo vezja s standardnimi oznakami ter pravilno vezati ampermeter
+>   in voltmeter;
+> - iz meritev narisati graf $I(U)$, iz premice določiti upor in povedati, ali za
+>   element velja Ohmov zakon;
+> - izračunati upor vodnika iz dolžine, preseka in specifičnega upora;
+> - uporabiti oba Kirchhoffova izreka in povedati, kaj je pri vsaki vezavi enako;
+> - izračunati nadomestni upor zaporedne, vzporedne in mešane vezave ter tok in
+>   napetost na vsakem uporniku;
+> - napovedati, kaj se zgodi s tokovi v celem vezju, ko upornik dodamo ali
+>   odstranimo;
+> - izračunati upor, s katerim povečamo merilno območje ampermetra ali voltmetra;
+> - izračunati moč in delo v J in kWh ter največjo moč pri dani varovalki.
+
+<Kljucno>
+
+Če imaš pri več kot treh postavkah **✗**, se javi za dodatno razlago pred
+ocenjevanjem. To ni znak, da ti ne gre — je znak, da veš, kje si.
+
+</Kljucno>
+
+## Kako je sestavljeno ocenjevanje
+
+Pola ima **4 strani** in **12 točk**. Na prvi strani so konstante in enačbe z
+maturitetne pole ter točkovnik, na vsaki od ostalih treh strani je ena naloga.
+
+| Naloga | Kaj | Točke |
+|---|---|---:|
+| 1 | tok, merjenje in Ohmov zakon — shema z merilnikoma, graf iz meritev, upor, elektroni, merilno območje | 4 |
+| 2 | vezje — nadomestni upor, tok iz vira, napetost in tok na vsakem uporniku | 4 |
+| 3 | upor vodnika, moč in delo, en Kirchhoffov izrek na novem primeru | 4 |
+| | **skupaj** | **12** |
+
+| Ocena | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Točke | 0–5,75 | 6–7,25 | 7,5–8,75 | 9–10,25 | 10,5–12 |
+
+**Dovoljeno:** pisalo, kalkulator, geometrijsko orodje. Mreža za graf je na poli.
+
+<Opozorilo naslov="Točkuje se postopek">
+
+Točke se delijo po korakih, ne samo za končni rezultat. Če zapišeš pravilno
+enačbo in vstaviš prave številke, dobiš točke tudi ob napaki v računu. Če
+napišeš samo rezultat, ne dobiš ničesar — tudi če je pravilen.
+
+Zato: **izpiši postopek**, **vsak rezultat zapiši z enoto** in pri vezju vedno
+povej, **kaj je enako** — tok ali napetost.
+
+</Opozorilo>
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="25.1" tezavnost={2}>
+
+Merili smo, kako je tok skozi upornik odvisen od napetosti na njem. Uporabili smo vir z nastavljivo napetostjo, upornik, ampermeter, voltmeter, stikalo in žice. Meritve so v preglednici.
+
+| $U$ [V] | 2,0 | 4,0 | 6,0 | 8,0 | 10,0 |
+|---|---:|---:|---:|---:|---:|
+| $I$ [mA] | 41 | 82 | 117 | 163 | 198 |
+
+a) Nariši shemo vezja, s katerim smo merili tok skozi upornik in napetost na njem. Uporabi standardne oznake.
+
+b) Meritve prikaži z grafom $I(U)$ in nariši premico, ki se jim najbolje prilega.
+
+c) Iz grafa določi upor upornika. Ali za upornik velja Ohmov zakon? Utemelji.
+
+d) Koliko elektronov steče skozi upornik v $1{,}0\ \mathrm{min}$, ko je napetost na njem $6{,}0\ \mathrm{V}$?
+
+e) Merilno območje ampermetra je $50\ \mathrm{mA}$, njegov upor pa $1{,}0\ \Omega$. Povečati ga želimo na $250\ \mathrm{mA}$. Kolikšen upor moramo vezati k ampermetru in kako?
+
+<Resitev>
+
+a) Vir, stikalo in upornik so zaporedno v zaključenem krogu. **Ampermeter** vežemo **zaporedno** z upornikom, **voltmeter** **vzporedno** k uporniku.
+
+b) Točke ležijo na premici skozi izhodišče; osi označi s količino in enoto.
+
+c) Upor je obratna vrednost strmine: $R = \dfrac{\Delta U}{\Delta I} = \dfrac{10\ \mathrm{V}}{0{,}200\ \mathrm{A}} = 50\ \Omega$ (sprejemljivo od 48 do 52 Ω). Ohmov zakon **velja**: točke ležijo na premici skozi izhodišče — tok je sorazmeren z napetostjo, upor je stalen.
+
+d) Pri $6{,}0\ \mathrm{V}$ teče $I = 0{,}12\ \mathrm{A}$. $e = I t = 0{,}12\ \mathrm{A} \cdot 60\ \mathrm{s} = 7{,}2\ \mathrm{A\,s}$, &nbsp; $N = \dfrac{e}{e_0} = \dfrac{7{,}2\ \mathrm{A\,s}}{1{,}60 \cdot 10^{-19}\ \mathrm{A\,s}} \approx 4{,}5 \cdot 10^{19}$
+
+e) Upornik vežemo **vzporedno**, da gre skozi ampermeter le del toka:
+
+$R = \dfrac{I_\mathrm{A} R_\mathrm{A}}{I - I_\mathrm{A}} = \dfrac{0{,}050\ \mathrm{A} \cdot 1{,}0\ \Omega}{0{,}200\ \mathrm{A}} = 0{,}25\ \Omega$
+
+</Resitev>
+</Naloga>
+
+<Naloga st="25.2" tezavnost={3}>
+
+Na skici je vezje sedmih upornikov, priključeno na vir.
+
+<svg class="skica" viewBox="0 0 440 230" role="img" aria-label="Vir 24 V; R1 = 5,0 Ω in R2 = 20 Ω vzporedno; za njima vzporedni veji: v prvi R3 = 6,0 Ω zaporedno z vzporedno vezanima R4 = 12 Ω in R5 = 6,0 Ω, v drugi R6 = 15 Ω; v povratni žici R7 = 2,0 Ω">
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <polyline points="51,127 51,54 78,54" /><polyline points="51,137 51,210 103,210" /><polyline points="143,210 348,210 348,152" />
+    <polyline points="78,33 78,75" /><polyline points="168,33 168,75" />
+    <polyline points="78,33 103,33" /><polyline points="143,33 168,33" /><polyline points="78,75 103,75" /><polyline points="143,75 168,75" />
+    <rect x="103" y="25" width="40" height="16" /><rect x="103" y="67" width="40" height="16" />
+    <polyline points="168,54 348,54 348,112" /><rect x="340" y="112" width="16" height="40" />
+    <polyline points="222,54 222,70" /><rect x="214" y="70" width="16" height="40" /><polyline points="222,110 222,123" />
+    <polyline points="201,130 201,123 243,123 243,130" /><rect x="193" y="130" width="16" height="40" /><rect x="235" y="130" width="16" height="40" />
+    <polyline points="201,170 201,177 243,177 243,170" /><polyline points="222,177 222,210" />
+    <rect x="103" y="202" width="40" height="16" />
+  </g>
+  <g stroke="currentColor" stroke-linecap="round">
+    <line x1="36" y1="127" x2="66" y2="127" stroke-width="3" /><line x1="43" y1="137" x2="59" y2="137" stroke-width="8" />
+  </g>
+  <g fill="currentColor">
+    <circle cx="78" cy="54" r="4" /><circle cx="168" cy="54" r="4" /><circle cx="222" cy="54" r="4" />
+    <circle cx="222" cy="123" r="4" /><circle cx="222" cy="177" r="4" /><circle cx="222" cy="210" r="4" />
+  </g>
+  <g font-size="15" fill="currentColor">
+    <text x="123" y="18" text-anchor="middle">R₁ = 5,0 Ω</text><text x="123" y="101" text-anchor="middle">R₂ = 20 Ω</text>
+    <text x="236" y="95">R₃ = 6,0 Ω</text><text x="186" y="155" text-anchor="end">R₄ = 12 Ω</text><text x="258" y="155">R₅ = 6,0 Ω</text>
+    <text x="364" y="137">R₆ = 15 Ω</text><text x="123" y="196" text-anchor="middle">R₇ = 2,0 Ω</text>
+    <text x="30" y="137" text-anchor="end">24 V</text>
+  </g>
+</svg>
+
+a) Izračunaj nadomestni upor vezja.
+
+b) Kolikšen tok teče iz vira?
+
+c) Izračunaj napetost na vsakem uporniku in tok skozi vsak upornik.
+
+d) Upornik $R_6$ pregori. Ali se tok iz vira poveča ali zmanjša? Kaj se zgodi z napetostjo na uporniku $R_7$? Utemelji brez računanja.
+
+<Resitev>
+
+a) Vzporedna para: $R_{12} = 4{,}0\ \Omega$, $R_{45} = 4{,}0\ \Omega$. Prva veja $R_{345} = 6{,}0\ \Omega + 4{,}0\ \Omega = 10\ \Omega$, z $R_6$ vzporedno: $\dfrac{1}{R_{3456}} = \dfrac{1}{10\ \Omega} + \dfrac{1}{15\ \Omega}$, $R_{3456} = 6{,}0\ \Omega$. Skupaj ${R = 4{,}0\ \Omega + 6{,}0\ \Omega + 2{,}0\ \Omega = 12\ \Omega}$.
+
+b) $I = \dfrac{U}{R} = \dfrac{24\ \mathrm{V}}{12\ \Omega} = 2{,}0\ \mathrm{A}$
+
+c) Najprej deli, skozi katere teče ves tok: $U_7 = 4{,}0\ \mathrm{V}$, $U_{12} = 8{,}0\ \mathrm{V}$, na vzporednem delu ostane $U_{3456} = 12\ \mathrm{V}$.
+
+| | $R_1$ | $R_2$ | $R_3$ | $R_4$ | $R_5$ | $R_6$ | $R_7$ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| $U$ [V] | 8,0 | 8,0 | 7,2 | 4,8 | 4,8 | 12 | 4,0 |
+| $I$ [A] | 1,6 | 0,40 | 1,2 | 0,40 | 0,80 | 0,80 | 2,0 |
+
+Preverba: $I_1 + I_2 = I_3 + I_6 = 2{,}0\ \mathrm{A}$, $I_4 + I_5 = I_3$; po zanki ${8{,}0\ \mathrm{V} + 7{,}2\ \mathrm{V} + 4{,}8\ \mathrm{V} + 4{,}0\ \mathrm{V} = 24\ \mathrm{V}}$.
+
+d) Veja z $R_6$ je prekinjena, zato se nadomestni upor vzporednega dela in celega vezja **poveča**, tok iz vira se **zmanjša** (na $1{,}5\ \mathrm{A}$). Skozi $R_7$ teče ves tok iz vira, zato se napetost na njem **zmanjša** (na $3{,}0\ \mathrm{V}$).
+
+</Resitev>
+</Naloga>
+
+<Naloga st="25.3" tezavnost={2}>
+
+Grelna žica grelnika je iz kromnikelja s specifičnim uporom $1{,}1 \cdot 10^{-6}\ \Omega\,\mathrm{m}$. Dolga je $4{,}6\ \mathrm{m}$ in ima presek $0{,}11\ \mathrm{mm^2}$. Grelnik je priključen na napetost $230\ \mathrm{V}$.
+
+a) Izračunaj upor grelne žice.
+
+b) Kolikšen tok teče skozi grelnik in kolikšna je njegova moč?
+
+c) Grelnik je vklopljen $2{,}0\ \mathrm{h}$. Koliko električnega dela prejme v tem času? Izrazi ga v J in v kWh.
+
+d) Na skici je razvejišče v drugem vezju. Kolikšen tok teče po zgornji žici in v katero smer? Kateri Kirchhoffov izrek si uporabil?
+
+<svg class="skica" viewBox="0 0 400 170" role="img" aria-label="Razvejišče štirih žic: po levi žici priteče 1,5 A, po spodnji priteče 0,4 A, po desni odteče 2,4 A, tok po zgornji žici je neznan">
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <line x1="90" y1="85" x2="310" y2="85" /><line x1="200" y1="15" x2="200" y2="155" />
+  </g>
+  <g fill="currentColor">
+    <circle cx="200" cy="85" r="5" />
+    <polygon points="152,85 136,78 136,92" /><polygon points="264,85 248,78 248,92" /><polygon points="200,113 193,129 207,129" />
+  </g>
+  <g font-size="15" fill="currentColor">
+    <text x="144" y="70" text-anchor="middle">1,5 A</text><text x="256" y="70" text-anchor="middle">2,4 A</text>
+    <text x="214" y="130">0,4 A</text><text x="214" y="38"><tspan font-style="italic">I</tspan> = ?</text>
+  </g>
+</svg>
+
+<Resitev>
+
+a) $S = 0{,}11\ \mathrm{mm^2} = 1{,}1 \cdot 10^{-7}\ \mathrm{m^2}$, &nbsp; $R = \dfrac{\zeta l}{S} = \dfrac{1{,}1 \cdot 10^{-6}\ \Omega\,\mathrm{m} \cdot 4{,}6\ \mathrm{m}}{1{,}1 \cdot 10^{-7}\ \mathrm{m^2}} = 46\ \Omega$
+
+b) $I = \dfrac{U}{R} = \dfrac{230\ \mathrm{V}}{46\ \Omega} = 5{,}0\ \mathrm{A}$, &nbsp; $P = U I = 230\ \mathrm{V} \cdot 5{,}0\ \mathrm{A} = 1150\ \mathrm{W} \approx 1{,}2\ \mathrm{kW}$
+
+c) $t = 2{,}0\ \mathrm{h} = 7200\ \mathrm{s}$: &nbsp; $A = P t = 1150\ \mathrm{W} \cdot 7200\ \mathrm{s} \approx 8{,}3 \cdot 10^{6}\ \mathrm{J}$, &nbsp; $A = 1{,}15\ \mathrm{kW} \cdot 2{,}0\ \mathrm{h} = 2{,}3\ \mathrm{kWh}$
+
+d) Po **1. Kirchhoffovem izreku** je vsota tokov, ki pritečejo v razvejišče, enaka vsoti tokov, ki odtečejo. Priteče $1{,}5\ \mathrm{A} + 0{,}4\ \mathrm{A} = 1{,}9\ \mathrm{A}$, odteče $2{,}4\ \mathrm{A}$, zato mora po zgornji žici priteči še $0{,}5\ \mathrm{A}$ — tok teče **proti razvejišču** (navzdol).
+
+</Resitev>
+</Naloga>
+
+</Naloge>
