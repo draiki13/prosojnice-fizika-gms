@@ -345,6 +345,17 @@ html {
   opacity: 1;
 }
 
+/* Del skice, ki se pokaže šele z odgovorom na isti prosojnici (npr. vodila,
+   ki odgovor pokažejo na skici): <g class="ob-odgovoru"> v skici. */
+.reveal .skica .ob-odgovoru {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.reveal section:has(details.odgovor[open]) .skica .ob-odgovoru {
+  opacity: 1;
+}
+
 /* Odgovor je namenjen projekciji, zato večji od običajnega. */
 .reveal .odgovor > summary {
   font-size: 1rem;
@@ -419,6 +430,12 @@ html {
 .reveal .ozko > .okvir {
   width: fit-content;
   max-width: 100%;
+}
+
+/* Napis nad stolpcem grafov (npr. »Vodoravno · enakomerno«). */
+.reveal .grafi-glava {
+  margin: 0 0 0.2em;
+  font-weight: 650;
 }
 
 /* Razmak med dvema nalogama ali primeroma na isti prosojnici. */

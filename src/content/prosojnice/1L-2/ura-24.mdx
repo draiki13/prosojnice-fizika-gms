@@ -2,257 +2,721 @@
 letnik: 1
 enota: 2
 ura: 24
-naslov: 'Utrjevanje: gibanje'
-podnaslov: Dohitevanje · ustavitvena pot · met z balkona · raketa
+naslov: Vodoravni met
+podnaslov: Gibanje v ravnini · komponenti hitrosti · sestavljeno gibanje · x = v₀ t in y = ½ g t² · čas leta in domet · grafi · primeri
 ---
 
-# Utrjevanje: gibanje
+# Vodoravni met
 
-Težje naloge, ki povezujejo več vrst gibanja
+Gibanje v ravnini · sestavljeno gibanje · čas leta in domet
 
 <p class="tiho">1. letnik · Opis premega gibanja · ura 24</p>
 
 <Opombe>
-Cilj ure: izberem ustrezno enačbo glede na to, kaj je podano in kaj iščem; nalogo razdelim na dele z različnim gibanjem in jih povežem; prehajam med besednim opisom, grafom in enačbo.
+Cilj ure: lego v ravnini zapišem z dvema koordinatama in hitrost razstavim na komponenti; razložim, da je vodoravni met vodoravno enakomerno gibanje in navpično prosti pad; izračunam čas leta in domet; narišem grafe x(t), y(t), vx(t) in vy(t).
 
-Ura je ponovitev pred preverjanjem. Na prosojnicah so štiri težje naloge (A, B, C, D), drugačne od tistih v rubriki Naloge. Dijaki vsako najprej rešujejo v paru, nato pokažem rešitev: najprej podatki, nato postopek.
+Za na pamet: x = v₀ t in y = ½ g t². Čas leta in domet izpeljemo iz njiju.
 
-V gimnaziji je pred to uro še vodoravni met; nalogo z vodoravnim metom lahko dodamo, ko bo ura pripravljena.
+Skozi uro uporabljamo isti primer: kamen vržemo vodoravno s pečine, visoke 19,6 m, s hitrostjo 5,0 m/s. V morje pade po 2,0 s, 10 m od pečine.
 
-Če zmanjka časa, naloga D ostane za doma — rešitev je na naslednji prosojnici.
+Sil tu še ne uporabljamo — le kinematika: pospešek je g navzdol, kot pri prostem padu. Zračni upor zanemarimo.
 </Opombe>
 
 ---
 
-## Naloga A · motorist dohiti avto
+## Gibanje v ravnini
 
-Avto pelje s stalno hitrostjo $20\ \frac{\mathrm{m}}{\mathrm{s}}$ mimo motorista, ki stoji ob cesti. V tistem trenutku motorist spelje za njim s pospeškom $2{,}5\ \frac{\mathrm{m}}{\mathrm{s^2}}$.
+<div class="stolpca" style={{ gridTemplateColumns: "1.1fr 0.9fr" }}>
 
-a) Kdaj in kje motorist dohiti avto?
-
-b) Kolikšna je takrat hitrost motorista?
-
-c) Nariši grafa $x(t)$ obeh vozil na isti koordinatni sistem.
-
-<Opombe>
-V paru, 8 minut. Namig: dohiti ga, ko sta na isti legi. Enačba ima rešitev t = 0 (začetek) in še eno — tisto iščemo.
-</Opombe>
-
----
-
-## Naloga A · rešitev
-
-<div class="stolpca">
+<svg class="skica" viewBox="0 0 500 330" role="img" aria-label="Koordinatni sistem v ravnini z osema x in y v metrih; po črtkanem tiru se giblje žoga, točka T ima koordinati x = 2 m in y = 3 m, njeni senci sta na obeh oseh">
+  <g stroke="currentColor" stroke-width="2.5">
+    <line x1="70" y1="290" x2="478" y2="290" />
+    <line x1="70" y1="290" x2="70" y2="30" />
+  </g>
+  <g fill="currentColor">
+    <polygon points="492,290 474,282 474,298" />
+    <polygon points="70,16 62,34 78,34" />
+  </g>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="115" y1="285" x2="115" y2="295" /><line x1="160" y1="285" x2="160" y2="295" /><line x1="205" y1="285" x2="205" y2="295" /><line x1="250" y1="285" x2="250" y2="295" />
+    <line x1="295" y1="285" x2="295" y2="295" /><line x1="340" y1="285" x2="340" y2="295" /><line x1="385" y1="285" x2="385" y2="295" /><line x1="430" y1="285" x2="430" y2="295" />
+    <line x1="65" y1="245" x2="75" y2="245" /><line x1="65" y1="200" x2="75" y2="200" /><line x1="65" y1="155" x2="75" y2="155" /><line x1="65" y1="110" x2="75" y2="110" /><line x1="65" y1="65" x2="75" y2="65" />
+  </g>
+  <g font-size="16" fill="var(--barva-besedilo-tiho)" text-anchor="middle">
+    <text x="115" y="312">1</text><text x="160" y="312">2</text><text x="205" y="312">3</text><text x="250" y="312">4</text>
+    <text x="295" y="312">5</text><text x="340" y="312">6</text><text x="385" y="312">7</text><text x="430" y="312">8</text>
+  </g>
+  <g font-size="16" fill="var(--barva-besedilo-tiho)" text-anchor="end">
+    <text x="56" y="250">1</text><text x="56" y="205">2</text><text x="56" y="160">3</text><text x="56" y="115">4</text><text x="56" y="70">5</text>
+    <text x="56" y="308">0</text>
+  </g>
+  <g font-size="19" fill="currentColor">
+    <text x="496" y="318" text-anchor="end"><tspan font-style="italic">x</tspan> [m]</text>
+    <text x="86" y="24"><tspan font-style="italic">y</tspan> [m]</text>
+  </g>
+  <path d="M 70 290 Q 250 -70 430 290" fill="none" stroke="var(--barva-besedilo-tiho)" stroke-width="2.5" stroke-dasharray="8 6" />
+  <g stroke="var(--barva-poudarek)" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="160" y1="155" x2="160" y2="290" />
+    <line x1="160" y1="155" x2="70" y2="155" />
+  </g>
+  <g fill="var(--barva-modra)">
+    <circle cx="160" cy="290" r="7" />
+    <circle cx="70" cy="155" r="7" />
+  </g>
+  <circle cx="160" cy="155" r="9" fill="var(--barva-poudarek)" />
+  <text x="174" y="204" font-size="19" fill="var(--barva-poudarek)"><tspan font-style="italic">T</tspan> (2 m, 3 m)</text>
+</svg>
 
 <div>
 
-<div class="podatki">
+Žoga, vržena poševno, se giblje **v ravnini**. Lego točke $T$ določata **dve koordinati**: $x$ in $y$.
 
-- avto: $v_A = 20\ \frac{\text{m}}{\text{s}}$
-- motorist: $v_0 = 0$, $a = 2{,}5\ \frac{\text{m}}{\text{s}^2}$
-
-</div>
-
-<div class="postopek">
-
-1. $x_A = x_M$: $\ v_A\,t = \tfrac{1}{2}\,a\,t^2$ $\ \Rightarrow\ $ $t = \dfrac{2\,v_A}{a} = \dfrac{2 \cdot 20\ \frac{\text{m}}{\text{s}}}{2{,}5\ \frac{\text{m}}{\text{s}^2}} = 16\ \text{s}$
-
-2. $x = v_A\,t = 20\ \frac{\text{m}}{\text{s}} \cdot 16\ \text{s} = 320\ \text{m}$
-
-3. $v_M = a\,t = 2{,}5\ \frac{\text{m}}{\text{s}^2} \cdot 16\ \text{s} = 40\ \frac{\text{m}}{\text{s}}$
-
-</div>
-
-</div>
-
-<GrafSlika
-  x={{ oznaka: "t", enota: "s", min: 0, max: 20, mejnikov: 4 }}
-  y={{ oznaka: "x", enota: "m", min: 0, max: 400, mejnikov: 4 }}
-  podmreza={5}
-  krivulje={[
-    { izraz: "20*t", barva: 2, debelina: 3.5 },
-    { izraz: "1.25*t*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 17.9 }
-  ]}
-  napisi={[
-    { x: 19.5, y: 330, besedilo: "avto", barva: 2, sidro: "end" },
-    { x: 11, y: 95, besedilo: "motorist", barva: 1, sidro: "start" }
-  ]}
-  branja={[{ x: 16, y: 320 }]}
-  legenda={false}
-  visina={340}
-  odcitek={false}
-/>
-
-</div>
-
-<Opombe>
-Ko ga dohiti, je motorist natanko dvakrat hitrejši od avta — enako kot pri vsakem dohitevanju iz mirovanja s stalnim pospeškom. Povprečna hitrost motorista v 16 s je 20 m/s, enaka hitrosti avta.
-
-Na grafu: premica (enakomerno) in parabola (pospešeno) se sekata pri 16 s.
-</Opombe>
-
----
-
-## Naloga B · ustavitvena pot pred šolo
-
-Otrok steče na cesto 15 m pred avtom. Voznik začne zavirati po reakcijskem času 1,0 s; nato avto enakomerno zavira s pospeškom $-7{,}0\ \frac{\mathrm{m}}{\mathrm{s^2}}$.
-
-a) Ali se avto, ki vozi $30\ \frac{\mathrm{km}}{\mathrm{h}}$, ustavi pred otrokom?
-
-b) Ali se ustavi, če vozi $50\ \frac{\mathrm{km}}{\mathrm{h}}$?
-
-c) S kolikšno hitrostjo bi v tem primeru zadel otroka?
-
-<Opombe>
-V paru, 8 minut. Ustavitvena pot = reakcijska pot (enakomerno) + zavorna pot (pojemajoče).
-</Opombe>
-
----
-
-## Naloga B · rešitev
-
-<div class="podatki">
-
-- $t_r = 1{,}0\ \text{s}$, $|a| = 7{,}0\ \frac{\text{m}}{\text{s}^2}$, razdalja do otroka $15\ \text{m}$
-- $30\ \frac{\text{km}}{\text{h}} = 8{,}3\ \frac{\text{m}}{\text{s}}$, $\ 50\ \frac{\text{km}}{\text{h}} = 13{,}9\ \frac{\text{m}}{\text{s}}$
-
-</div>
-
-<div class="postopek">
-
-1. **$30\ \frac{\mathrm{km}}{\mathrm{h}}$:** $s = v_0\,t_r + \dfrac{v_0^2}{2\,|a|} = 8{,}3\ \text{m} + \dfrac{(8{,}3\ \frac{\text{m}}{\text{s}})^2}{2 \cdot 7{,}0\ \frac{\text{m}}{\text{s}^2}} = 8{,}3\ \text{m} + 5{,}0\ \text{m} = 13\ \text{m}$ — **ustavi se**.
-
-2. **$50\ \frac{\mathrm{km}}{\mathrm{h}}$:** $s = 13{,}9\ \text{m} + 13{,}8\ \text{m} = 28\ \text{m}$ — **ne ustavi se**.
-
-3. Po reakcijski poti ima za zaviranje le $15\ \text{m} - 13{,}9\ \text{m} = 1{,}1\ \text{m}$:
-   $v^2 = v_0^2 - 2\,|a|\,s = (13{,}9\ \frac{\text{m}}{\text{s}})^2 - 2 \cdot 7{,}0\ \frac{\text{m}}{\text{s}^2} \cdot 1{,}1\ \text{m}$, $\ v = 13\ \frac{\text{m}}{\text{s}} \approx 48\ \frac{\text{km}}{\text{h}}$
-
-</div>
-
-<Opombe>
-Pri 50 km/h avto v reakcijskem času prevozi skoraj vso razdaljo do otroka in skoraj ne zavira — zadene ga s 48 km/h. Zato je pred šolami omejitev 30 km/h.
-</Opombe>
-
----
-
-## Naloga C · met z balkona
-
-Z balkona, 15 m nad tlemi, vržemo žogo navpično navzgor s hitrostjo $10\ \frac{\mathrm{m}}{\mathrm{s}}$.
-
-a) Kako visoko nad tlemi pride?
-
-b) Koliko časa mine, preden pade na tla?
-
-c) S kolikšno hitrostjo pade na tla?
-
-<Opombe>
-V paru, 8 minut. Namig: gibanje razdeli na dva dela — dviganje do vrha in prosti pad z vrha do tal.
-</Opombe>
-
----
-
-## Naloga C · rešitev
-
-<div class="podatki">
-
-- $v_0 = 10\ \frac{\text{m}}{\text{s}}$ navzgor, balkon $15\ \text{m}$ nad tlemi, $g = 9{,}8\ \frac{\text{m}}{\text{s}^2}$
-
-</div>
-
-<div class="postopek">
-
-1. **Dviganje:** $h_\text{max} = \dfrac{v_0^2}{2\,g} = \dfrac{(10\ \frac{\text{m}}{\text{s}})^2}{2 \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2}} = 5{,}1\ \text{m}$ nad balkonom — **20 m** nad tlemi; $\ t_1 = \dfrac{v_0}{g} = 1{,}0\ \text{s}$
-
-2. **Padanje z 20,1 m:** $t_2 = \sqrt{\dfrac{2\,h}{g}} = \sqrt{\dfrac{2 \cdot 20{,}1\ \text{m}}{9{,}8\ \frac{\text{m}}{\text{s}^2}}} = 2{,}0\ \text{s}$; $\ $skupaj $t = t_1 + t_2 = 3{,}0\ \text{s}$
-
-3. $v = g\,t_2 = 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot 2{,}03\ \text{s} = 20\ \frac{\text{m}}{\text{s}}$
-
-</div>
-
-<Opombe>
-Delitev na dva dela nas reši kvadratne enačbe. Preverba z v² = 2gh: v = √(2 · 9,8 · 20,1) m/s = 19,8 m/s.
-</Opombe>
-
----
-
-## Naloga D · modelna raketa
-
-Modelna raketa vzleti navpično navzgor in 3,0 s enakomerno pospešuje s pospeškom $20\ \frac{\mathrm{m}}{\mathrm{s^2}}$. Nato motor ugasne in raketa se giblje le še pod vplivom teže.
-
-a) Kolikšni sta hitrost in višina rakete, ko motor ugasne?
-
-b) Kako visoko pride raketa?
-
-c) Nariši graf $v(t)$ do najvišje točke.
-
-<Opombe>
-V paru, 8 minut. Dva dela: pospeševanje z a = 20 m/s² in navpični met z začetno hitrostjo, ki jo ima raketa ob izklopu motorja.
-</Opombe>
-
----
-
-## Naloga D · rešitev
-
-<div class="stolpca" style={{ gridTemplateColumns: "1.15fr 0.85fr" }}>
-
-<div>
-
-<div class="postopek">
-
-1. **Ob izklopu:** $v_1 = a\,t_1 = 20\ \frac{\text{m}}{\text{s}^2} \cdot 3{,}0\ \text{s} = 60\ \frac{\text{m}}{\text{s}}$,
-   $\ h_1 = \tfrac{1}{2}\,a\,t_1^2 = \tfrac{1}{2} \cdot 20\ \frac{\text{m}}{\text{s}^2} \cdot (3{,}0\ \text{s})^2 = 90\ \text{m}$
-
-2. **Met navzgor:** $h_2 = \dfrac{v_1^2}{2\,g} = \dfrac{(60\ \frac{\text{m}}{\text{s}})^2}{2 \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2}} = 184\ \text{m}$
-
-3. **Najvišje:** $h = h_1 + h_2 = 274\ \text{m} \approx 2{,}7 \cdot 10^2\ \text{m}$, po $3{,}0\ \text{s} + \dfrac{60\ \frac{\text{m}}{\text{s}}}{9{,}8\ \frac{\text{m}}{\text{s}^2}} = 9{,}1\ \text{s}$
-
-</div>
-
-</div>
-
-<GrafSlika
-  x={{ oznaka: "t", enota: "s", min: 0, max: 10, mejnikov: 5 }}
-  y={{ oznaka: "v", enota: "m/s", min: 0, max: 70, mejnikov: 7 }}
-  podmreza={2}
-  krivulje={[
-    { izraz: "20*t", barva: 1, debelina: 3.5, xOd: 0, xDo: 3 },
-    { izraz: "60 - 9.8*(t - 3)", barva: 1, debelina: 3.5, xOd: 3, xDo: 9.12 }
-  ]}
-  branja={[{ x: 3, y: 60 }]}
-  legenda={false}
-  visina={340}
-  odcitek={false}
-/>
-
-</div>
-
-<Opombe>
-Na grafu se strmina ob 3,0 s spremeni s +20 na −9,8 m/s². Raketa se še 6,1 s dviga, čeprav motor ne deluje — ima hitrost navzgor.
-
-Preverba s ploščino pod grafom v(t): ½ · 3,0 s · 60 m/s + ½ · 6,1 s · 60 m/s = 90 m + 184 m.
-</Opombe>
-
----
-
-## Povzetek
-
-| Kaj vem | Katero enačbo |
-|---|---|
-| hitrost je stalna | $x = x_0 + v\,t$ |
-| pospešek in čas | $v = v_0 + a\,t$, $\ x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2$ |
-| pospešek in pot, časa ne poznam | $v^2 = v_0^2 + 2\,a\,s$ |
-| prosti pad ali navpični met | iste enačbe z $a = \pm g$ |
-
-<div class="ozko">
+Med gibanjem se spreminjata obe. Senci točke na oseh (modri) se gibljeta **premo**.
 
 <Kljucno>
 
-Če se gibanje spremeni, nalogo razdelimo na **dele**: konec enega dela je začetek naslednjega.
+Gibanje v ravnini razstavimo na **dve premi gibanji**: v smeri $x$ in v smeri $y$.
 
 </Kljucno>
 
 </div>
 
+</div>
+
 <Opombe>
-Naloge k tej uri so na strani enote, v rubriki Naloge.
+Senco si predstavljamo tako: če žogo osvetlimo od zgoraj, se njena senca na tleh giblje le levo in desno — to je gibanje v smeri x. Če jo osvetlimo s strani, se senca na steni giblje le gor in dol — to je gibanje v smeri y.
+
+Vsako od obeh gibanj že znamo opisati z enačbami premega gibanja.
+</Opombe>
+
+---
+
+## Hitrost v ravnini
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.1fr 0.9fr" }}>
+
+<svg class="skica" viewBox="0 0 500 330" role="img" aria-label="Ista skica tira: v točki T kaže hitrost v smeri tira, razstavljena je na vodoravno komponento v x in navpično komponento v y">
+  <defs>
+    <marker id="u24-r-modra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" />
+    </marker>
+    <marker id="u24-r-rdeca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" stroke-width="2.5">
+    <line x1="70" y1="290" x2="478" y2="290" />
+    <line x1="70" y1="290" x2="70" y2="30" />
+  </g>
+  <g fill="currentColor">
+    <polygon points="492,290 474,282 474,298" />
+    <polygon points="70,16 62,34 78,34" />
+  </g>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="115" y1="285" x2="115" y2="295" /><line x1="160" y1="285" x2="160" y2="295" /><line x1="205" y1="285" x2="205" y2="295" /><line x1="250" y1="285" x2="250" y2="295" />
+    <line x1="295" y1="285" x2="295" y2="295" /><line x1="340" y1="285" x2="340" y2="295" /><line x1="385" y1="285" x2="385" y2="295" /><line x1="430" y1="285" x2="430" y2="295" />
+    <line x1="65" y1="245" x2="75" y2="245" /><line x1="65" y1="200" x2="75" y2="200" /><line x1="65" y1="155" x2="75" y2="155" /><line x1="65" y1="110" x2="75" y2="110" /><line x1="65" y1="65" x2="75" y2="65" />
+  </g>
+  <g font-size="16" fill="var(--barva-besedilo-tiho)" text-anchor="middle">
+    <text x="115" y="312">1</text><text x="160" y="312">2</text><text x="205" y="312">3</text><text x="250" y="312">4</text>
+    <text x="295" y="312">5</text><text x="340" y="312">6</text><text x="385" y="312">7</text><text x="430" y="312">8</text>
+  </g>
+  <g font-size="16" fill="var(--barva-besedilo-tiho)" text-anchor="end">
+    <text x="56" y="250">1</text><text x="56" y="205">2</text><text x="56" y="160">3</text><text x="56" y="115">4</text><text x="56" y="70">5</text>
+    <text x="56" y="308">0</text>
+  </g>
+  <g font-size="19" fill="currentColor">
+    <text x="496" y="318" text-anchor="end"><tspan font-style="italic">x</tspan> [m]</text>
+    <text x="86" y="24"><tspan font-style="italic">y</tspan> [m]</text>
+  </g>
+  <path d="M 70 290 Q 250 -70 430 290" fill="none" stroke="var(--barva-besedilo-tiho)" stroke-width="2.5" stroke-dasharray="8 6" />
+  <g stroke="var(--barva-poudarek)" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="160" y1="155" x2="160" y2="290" />
+    <line x1="160" y1="155" x2="70" y2="155" />
+  </g>
+  <g fill="var(--barva-modra)">
+    <circle cx="160" cy="290" r="7" />
+    <circle cx="70" cy="155" r="7" />
+  </g>
+  <g stroke="var(--barva-modra)" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="240" y1="155" x2="240" y2="75" />
+    <line x1="160" y1="75" x2="240" y2="75" />
+  </g>
+  <g stroke="var(--barva-modra)" stroke-width="3.5">
+    <line x1="160" y1="155" x2="236" y2="155" marker-end="url(#u24-r-modra)" />
+    <line x1="160" y1="155" x2="160" y2="79" marker-end="url(#u24-r-modra)" />
+  </g>
+  <line x1="160" y1="155" x2="237.2" y2="77.8" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#u24-r-rdeca)" />
+  <circle cx="160" cy="155" r="9" fill="var(--barva-poudarek)" />
+  <text x="174" y="204" font-size="19" fill="var(--barva-poudarek)"><tspan font-style="italic">T</tspan> (2 m, 3 m)</text>
+  <g font-size="24" font-style="italic">
+    <text x="248" y="70" fill="var(--barva-poudarek)">v</text>
+    <text x="248" y="163" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">x</tspan></text>
+    <text x="150" y="86" text-anchor="end" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">y</tspan></text>
+  </g>
+</svg>
+
+<div>
+
+Hitrost kaže v smeri tira. Razstavimo jo na **komponenti**:
+
+- $v_x = \dfrac{\Delta x}{\Delta t}$ — hitrost sence na osi $x$
+- $v_y = \dfrac{\Delta y}{\Delta t}$ — hitrost sence na osi $y$
+
+Velikost hitrosti dobimo s Pitagorovim izrekom:
+
+<div class="ozko">
+
+<Kljucno>
+
+$v = \sqrt{v_x^2 + v_y^2}$
+
+</Kljucno>
+
+</div>
+
+</div>
+
+</div>
+
+<Opombe>
+Komponenti sta stranici pravokotnika, hitrost je njegova diagonala — zato Pitagorov izrek.
+
+Vsaka komponenta je hitrost enega od obeh premih gibanj: vx pove, kako hitro se spreminja x, vy pa, kako hitro se spreminja y.
+</Opombe>
+
+---
+
+## Vodoravni met
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.7fr 1.3fr" }}>
+
+<svg class="skica" style={{ maxHeight: "20rem" }} viewBox="0 0 400 490" role="img" aria-label="Pečina nad morjem: kamen A pade navpično, kamen B je vržen vodoravno s hitrostjo v₀. Lege so narisane vsakih 0,5 s; ob vsakem času sta kamna na isti višini, B se vodoravno premakne vsakič za 2,5 m. Oba padeta v morje po 2,0 s.">
+  <defs>
+    <marker id="u24-m-rdeca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" />
+    </marker>
+  </defs>
+  <polygon points="0,48 92,48 92,475 0,475" fill="var(--barva-ploskev)" stroke="currentColor" stroke-width="2.5" />
+  <path d="M 92 440 q 10 -6 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0 t 20 0" fill="none" stroke="var(--barva-modra)" stroke-width="2.5" />
+  <g font-size="17" fill="var(--barva-besedilo-tiho)" text-anchor="end">
+    <text x="84" y="44">0 s</text><text x="84" y="70">0,5 s</text><text x="84" y="144">1,0 s</text>
+    <text x="84" y="266">1,5 s</text><text x="84" y="438">2,0 s</text>
+  </g>
+  <path d="M 108 40 Q 208 40 308 432" fill="none" stroke="var(--barva-poudarek)" stroke-width="1.5" stroke-dasharray="5 5" />
+  <g class="ob-odgovoru">
+    <g stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="117" y1="64.5" x2="149" y2="64.5" /><line x1="117" y1="138" x2="199" y2="138" />
+      <line x1="117" y1="260.5" x2="249" y2="260.5" /><line x1="117" y1="432" x2="299" y2="432" />
+    </g>
+    <g stroke="var(--barva-besedilo-tiho)" stroke-width="1.5">
+      <line x1="108" y1="462" x2="308" y2="462" />
+      <line x1="108" y1="455" x2="108" y2="469" /><line x1="158" y1="455" x2="158" y2="469" /><line x1="208" y1="455" x2="208" y2="469" />
+      <line x1="258" y1="455" x2="258" y2="469" /><line x1="308" y1="455" x2="308" y2="469" />
+    </g>
+    <g font-size="14" fill="var(--barva-besedilo-tiho)" text-anchor="middle">
+      <text x="133" y="485">2,5 m</text><text x="183" y="485">2,5 m</text><text x="233" y="485">2,5 m</text><text x="283" y="485">2,5 m</text>
+    </g>
+  </g>
+  <g fill="var(--barva-modra)">
+    <circle cx="108" cy="40" r="8" /><circle cx="108" cy="64.5" r="8" /><circle cx="108" cy="138" r="8" />
+    <circle cx="108" cy="260.5" r="8" /><circle cx="108" cy="432" r="8" />
+  </g>
+  <g fill="var(--barva-poudarek)">
+    <circle cx="108" cy="40" r="8" /><circle cx="158" cy="64.5" r="8" /><circle cx="208" cy="138" r="8" />
+    <circle cx="258" cy="260.5" r="8" /><circle cx="308" cy="432" r="8" />
+  </g>
+  <line x1="119" y1="40" x2="152" y2="40" stroke="var(--barva-poudarek)" stroke-width="3" marker-end="url(#u24-m-rdeca)" />
+  <text x="134" y="28" font-size="22" font-style="italic" fill="var(--barva-poudarek)">v<tspan font-size="70%" font-style="normal" dy="5">0</tspan></text>
+  <g font-size="20" font-weight="700">
+    <text x="118" y="125" fill="var(--barva-modra)">A</text>
+    <text x="220" y="125" fill="var(--barva-poudarek)">B</text>
+  </g>
+</svg>
+
+<div>
+
+S pečine hkrati spustimo kamen **A** in vodoravno vržemo kamen **B** s hitrostjo $5{,}0\ \frac{\mathrm{m}}{\mathrm{s}}$. Lege so vsakih 0,5 s.
+
+<div>
+
+<Vprasanje oznaka={false}>
+
+Kateri kamen prej pade v morje?
+
+<Odgovor>
+
+**Hkrati** — ob vsakem času sta na isti višini.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+<Kljucno>
+
+**Vodoravni met** je sestavljen iz dveh gibanj: vodoravno je **enakomerno**, navpično je **prosti pad**.
+
+</Kljucno>
+
+</div>
+
+</div>
+
+<Opombe>
+Lege: B je vodoravno pri 0; 2,5; 5,0; 7,5 in 10 m, oba kamna sta navpično 0; 1,2; 4,9; 11 in 19,6 m pod robom — kot pri prostem padu.
+
+Tipična napaka: »kamen B leti dlje, zato pade pozneje«. Vodoravna hitrost ne vpliva na padanje.
+
+Za projekcijo je primeren posnetek z bliskavico (stroboskopska fotografija) dveh kroglic, od katerih eno spustimo, drugo pa hkrati izstrelimo vodoravno; na spletu pod »projectile motion strobe two balls«.
+</Opombe>
+
+---
+
+## Enačbe vodoravnega meta
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.8fr 1.2fr" }}>
+
+<svg class="skica" style={{ maxHeight: "15rem" }} viewBox="0 0 420 330" role="img" aria-label="Poenostavljena skica: izhodišče v točki meta, os x vodoravno, os y navzdol, začetna hitrost v₀ vodoravno; v točki tira sta komponenti hitrosti v x in v y ter hitrost v">
+  <defs>
+    <marker id="u24-e-modra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" />
+    </marker>
+    <marker id="u24-e-rdeca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" stroke-width="2.5">
+    <line x1="60" y1="50" x2="392" y2="50" />
+    <line x1="60" y1="50" x2="60" y2="298" />
+  </g>
+  <g fill="currentColor">
+    <polygon points="406,50 388,42 388,58" />
+    <polygon points="60,312 52,294 68,294" />
+  </g>
+  <g font-size="24" font-style="italic" fill="currentColor">
+    <text x="406" y="80" text-anchor="end">x</text>
+    <text x="46" y="318" text-anchor="end">y</text>
+  </g>
+  <path d="M 60 50 Q 205 50 350 270" fill="none" stroke="var(--barva-poudarek)" stroke-width="3" />
+  <g stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="205" y1="105" x2="205" y2="50" />
+    <line x1="205" y1="105" x2="60" y2="105" />
+  </g>
+  <g font-size="22" font-style="italic" fill="var(--barva-besedilo-tiho)">
+    <text x="205" y="38" text-anchor="middle">x</text>
+    <text x="48" y="112" text-anchor="end">y</text>
+  </g>
+  <line x1="60" y1="50" x2="146" y2="50" stroke="var(--barva-modra)" stroke-width="4" marker-end="url(#u24-e-modra)" />
+  <text x="96" y="38" font-size="24" font-style="italic" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">0</tspan></text>
+  <g stroke="var(--barva-modra)" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="292" y1="105" x2="292" y2="171" />
+    <line x1="205" y1="171" x2="292" y2="171" />
+  </g>
+  <g stroke="var(--barva-modra)" stroke-width="3.5">
+    <line x1="205" y1="105" x2="288" y2="105" marker-end="url(#u24-e-modra)" />
+    <line x1="205" y1="105" x2="205" y2="167" marker-end="url(#u24-e-modra)" />
+  </g>
+  <line x1="205" y1="105" x2="288.8" y2="168.6" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#u24-e-rdeca)" />
+  <circle cx="60" cy="50" r="7" fill="var(--barva-poudarek)" />
+  <circle cx="205" cy="105" r="7" fill="var(--barva-poudarek)" />
+  <g font-size="24" font-style="italic">
+    <text x="298" y="112" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">x</tspan></text>
+    <text x="196" y="190" text-anchor="end" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">y</tspan></text>
+    <text x="300" y="166" fill="var(--barva-poudarek)">v</text>
+  </g>
+</svg>
+
+<div>
+
+Izhodišče je v točki meta, os $y$ kaže **navzdol**.
+
+| | vodoravno | navpično |
+|---|---|---|
+| gibanje | enakomerno | prosti pad |
+| pospešek | $a_x = 0$ | $a_y = g$ |
+| hitrost | $v_x = v_0$ | $v_y = g\,t$ |
+
+<div class="ozko">
+
+<Temelj>
+
+$x = v_0\,t \qquad y = \tfrac{1}{2}\,g\,t^2$
+
+</Temelj>
+
+</div>
+
+</div>
+
+</div>
+
+<Opombe>
+Vodoravno ni pospeška, zato se vx ne spreminja: ves čas je enaka začetni hitrosti v₀. Navpično je začetna hitrost nič, zato sta enačbi enaki kot pri prostem padu.
+
+Velikost hitrosti ob času t: v = √(v₀² + (g t)²). Za kamen B ob 2,0 s: √(5,0² + 19,6²) = 20 m/s.
+
+Tir je parabola: iz x = v₀ t izrazimo t in vstavimo v y — dobimo y = g x² / (2 v₀²). Tega ne zahtevamo.
+</Opombe>
+
+---
+
+## Čas leta in domet
+
+<div class="stolpca">
+
+<div>
+
+<svg class="skica" style={{ maxHeight: "15rem" }} viewBox="0 0 420 330" role="img" aria-label="Ista poenostavljena skica s tlemi na globini h pod točko meta; telo pade na tla v razdalji D, ki je domet">
+  <defs>
+    <marker id="u24-d-modra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" />
+    </marker>
+  </defs>
+  <g stroke="currentColor" stroke-width="2.5">
+    <line x1="60" y1="50" x2="392" y2="50" />
+    <line x1="60" y1="50" x2="60" y2="298" />
+    <line x1="60" y1="270" x2="400" y2="270" />
+  </g>
+  <g fill="currentColor">
+    <polygon points="406,50 388,42 388,58" />
+    <polygon points="60,312 52,294 68,294" />
+  </g>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="90" y1="270" x2="80" y2="281" /><line x1="110" y1="270" x2="100" y2="281" /><line x1="130" y1="270" x2="120" y2="281" />
+    <line x1="150" y1="270" x2="140" y2="281" /><line x1="170" y1="270" x2="160" y2="281" /><line x1="190" y1="270" x2="180" y2="281" />
+    <line x1="210" y1="270" x2="200" y2="281" /><line x1="230" y1="270" x2="220" y2="281" /><line x1="250" y1="270" x2="240" y2="281" />
+    <line x1="270" y1="270" x2="260" y2="281" /><line x1="290" y1="270" x2="280" y2="281" /><line x1="310" y1="270" x2="300" y2="281" />
+    <line x1="330" y1="270" x2="320" y2="281" /><line x1="350" y1="270" x2="340" y2="281" /><line x1="370" y1="270" x2="360" y2="281" />
+    <line x1="390" y1="270" x2="380" y2="281" />
+  </g>
+  <g font-size="24" font-style="italic" fill="currentColor">
+    <text x="406" y="80" text-anchor="end">x</text>
+    <text x="46" y="318" text-anchor="end">y</text>
+  </g>
+  <path d="M 60 50 Q 205 50 350 270" fill="none" stroke="var(--barva-poudarek)" stroke-width="3" />
+  <line x1="60" y1="50" x2="146" y2="50" stroke="var(--barva-modra)" stroke-width="4" marker-end="url(#u24-d-modra)" />
+  <text x="96" y="38" font-size="24" font-style="italic" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">0</tspan></text>
+  <circle cx="60" cy="50" r="7" fill="var(--barva-poudarek)" />
+  <circle cx="350" cy="263" r="7" fill="var(--barva-poudarek)" />
+  <g stroke="var(--barva-poudarek)" stroke-width="2">
+    <line x1="30" y1="50" x2="30" y2="270" />
+    <line x1="23" y1="50" x2="37" y2="50" /><line x1="23" y1="270" x2="37" y2="270" />
+    <line x1="60" y1="294" x2="350" y2="294" />
+    <line x1="350" y1="287" x2="350" y2="301" />
+  </g>
+  <g font-size="26" font-style="italic" fill="var(--barva-poudarek)">
+    <text x="20" y="168" text-anchor="end">h</text>
+    <text x="205" y="320" text-anchor="middle">D</text>
+  </g>
+</svg>
+
+Čas leta je odvisen **samo od višine**.
+
+</div>
+
+<div>
+
+Na tleh je $y = h$: $\ h = \tfrac{1}{2}\,g\,t^2$.
+
+<div class="ozko">
+
+<Kljucno>
+
+čas leta $\ t = \sqrt{\dfrac{2\,h}{g}}$ $\qquad$ domet $\ D = v_0\,t$
+
+</Kljucno>
+
+</div>
+
+<div class="resitev-tesna">
+
+<Odgovor napis="Kamen B s pečine">
+
+<div class="podatki">
+
+- $h = 19{,}6\ \text{m}$, $v_0 = 5{,}0\ \frac{\text{m}}{\text{s}}$, $g = 9{,}8\ \frac{\text{m}}{\text{s}^2}$
+
+</div>
+
+<div class="postopek">
+
+1. $t = \sqrt{\dfrac{2\,h}{g}} = \sqrt{\dfrac{2 \cdot 19{,}6\ \text{m}}{9{,}8\ \frac{\text{m}}{\text{s}^2}}} = 2{,}0\ \text{s}$
+
+2. $D = v_0\,t = 5{,}0\ \frac{\text{m}}{\text{s}} \cdot 2{,}0\ \text{s} = 10\ \text{m}$
+
+</div>
+
+</Odgovor>
+
+</div>
+
+</div>
+
+</div>
+
+<Opombe>
+Pri dvakrat večji začetni hitrosti je domet dvakrat večji, čas leta pa ostane 2,0 s. Pri štirikrat višji pečini je čas leta dvakrat daljši.
+
+Rezultat za kamen B se ujema s skico pečine: v morje pade po 2,0 s, 10 m od roba.
+</Opombe>
+
+---
+
+## Grafi vodoravnega meta
+
+<div class="stolpca">
+
+<div>
+
+<p class="tiho grafi-glava">Vodoravno · enakomerno</p>
+
+<GrafSlika
+  x={{ oznaka: "t", enota: "s", min: 0, max: 2, mejnikov: 4 }}
+  y={{ oznaka: "x", enota: "m", min: 0, max: 20, mejnikov: 4 }}
+  oznakaYNadOsjo
+  podmreza={5}
+  krivulje={[{ izraz: "5*t", barva: 1, debelina: 3.5 }]}
+  branja={[{ x: 2, y: 10 }]}
+  legenda={false}
+  visina={250}
+  odcitek={false}
+/>
+
+<GrafSlika
+  x={{ oznaka: "t", enota: "s", min: 0, max: 2, mejnikov: 4 }}
+  y={{ oznaka: "v_x", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
+  podmreza={5}
+  krivulje={[{ izraz: "5 + 0*t", barva: 2, debelina: 3.5 }]}
+  legenda={false}
+  visina={250}
+  odcitek={false}
+/>
+
+</div>
+
+<div>
+
+<p class="tiho grafi-glava">Navpično · prosti pad</p>
+
+<GrafSlika
+  x={{ oznaka: "t", enota: "s", min: 0, max: 2, mejnikov: 4 }}
+  y={{ oznaka: "y", enota: "m", min: 0, max: 20, mejnikov: 4 }}
+  oznakaYNadOsjo
+  podmreza={5}
+  krivulje={[{ izraz: "4.9*t*t", barva: 1, debelina: 3.5 }]}
+  branja={[{ x: 2, y: 19.6 }]}
+  legenda={false}
+  visina={250}
+  odcitek={false}
+/>
+
+<GrafSlika
+  x={{ oznaka: "t", enota: "s", min: 0, max: 2, mejnikov: 4 }}
+  y={{ oznaka: "v_y", enota: "m/s", min: 0, max: 20, mejnikov: 4 }}
+  podmreza={5}
+  krivulje={[{ izraz: "9.8*t", barva: 2, debelina: 3.5 }]}
+  legenda={false}
+  visina={250}
+  odcitek={false}
+/>
+
+</div>
+
+</div>
+
+<Opombe>
+Grafi so za kamen B (v₀ = 5,0 m/s, h = 19,6 m). Levo: x(t) je premica s strmino v₀, vx(t) je vodoravna premica — enakomerno gibanje. Desno: y(t) je parabola, vy(t) premica s strmino g — enako kot pri prostem padu.
+
+Na koncu leta odčitamo domet D = 10 m in višino h = 19,6 m. Ploščina pod grafom vy(t) do 2,0 s je ½ · 2,0 s · 19,6 m/s = 19,6 m = h.
+
+Os y kaže navzdol, zato y(t) narašča, ko kamen pada.
+</Opombe>
+
+---
+
+## Primer 1 · žoga z mize
+
+Žoga se skotali z vodoravne mize, visoke 0,78 m, in pade na tla 1,2 m od roba mize.
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.8fr 1.2fr" }}>
+
+<div>
+
+<svg class="skica" style={{ maxHeight: "12rem" }} viewBox="0 0 440 320" role="img" aria-label="Žoga se z roba mize, visoke 0,78 m, skotali z vodoravno hitrostjo v₀ in pade na tla 1,2 m od roba mize">
+  <defs>
+    <marker id="u24-p1-modra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" />
+    </marker>
+  </defs>
+  <g fill="var(--barva-ploskev)" stroke="currentColor" stroke-width="2">
+    <rect x="10" y="80" width="110" height="12" />
+    <rect x="20" y="92" width="10" height="168" />
+    <rect x="100" y="92" width="10" height="168" />
+  </g>
+  <line x1="0" y1="260" x2="440" y2="260" stroke="currentColor" stroke-width="2.5" />
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="20" y1="260" x2="10" y2="271" /><line x1="60" y1="260" x2="50" y2="271" /><line x1="100" y1="260" x2="90" y2="271" />
+    <line x1="140" y1="260" x2="130" y2="271" /><line x1="180" y1="260" x2="170" y2="271" /><line x1="220" y1="260" x2="210" y2="271" />
+    <line x1="260" y1="260" x2="250" y2="271" /><line x1="300" y1="260" x2="290" y2="271" /><line x1="340" y1="260" x2="330" y2="271" />
+    <line x1="380" y1="260" x2="370" y2="271" /><line x1="420" y1="260" x2="410" y2="271" />
+  </g>
+  <path d="M 114 70 Q 255.5 70 397 250" fill="none" stroke="var(--barva-poudarek)" stroke-width="2" stroke-dasharray="6 5" />
+  <circle cx="114" cy="70" r="10" fill="var(--barva-poudarek)" />
+  <circle cx="397" cy="250" r="10" fill="var(--barva-poudarek)" />
+  <line x1="128" y1="70" x2="182" y2="70" stroke="var(--barva-modra)" stroke-width="4" marker-end="url(#u24-p1-modra)" />
+  <text x="150" y="52" font-size="24" font-style="italic" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">0</tspan></text>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="145" y1="80" x2="145" y2="260" />
+    <line x1="138" y1="80" x2="152" y2="80" /><line x1="138" y1="260" x2="152" y2="260" />
+    <line x1="120" y1="292" x2="397" y2="292" />
+    <line x1="120" y1="285" x2="120" y2="299" /><line x1="397" y1="285" x2="397" y2="299" />
+  </g>
+  <g font-size="20" fill="currentColor">
+    <text x="156" y="176"><tspan font-style="italic">h</tspan> = 0,78 m</text>
+    <text x="258" y="316" text-anchor="middle"><tspan font-style="italic">D</tspan> = 1,2 m</text>
+  </g>
+</svg>
+
+a) Koliko časa pada?
+
+b) S kolikšno hitrostjo zapusti mizo?
+
+c) S kolikšno hitrostjo pade na tla?
+
+</div>
+
+<div class="resitev-tesna">
+
+<Odgovor napis="Pokaži rešitev">
+
+<div class="podatki">
+
+- $h = 0{,}78\ \text{m}$, $D = 1{,}2\ \text{m}$, $g = 9{,}8\ \frac{\text{m}}{\text{s}^2}$
+
+</div>
+
+<div class="postopek">
+
+1. $t = \sqrt{\dfrac{2\,h}{g}} = \sqrt{\dfrac{2 \cdot 0{,}78\ \text{m}}{9{,}8\ \frac{\text{m}}{\text{s}^2}}} = 0{,}40\ \text{s}$
+
+2. Iz $D = v_0\,t$: $\ v_0 = \dfrac{D}{t} = \dfrac{1{,}2\ \text{m}}{0{,}40\ \text{s}} = 3{,}0\ \frac{\text{m}}{\text{s}}$
+
+3. $v_y = g\,t = 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot 0{,}40\ \text{s} = 3{,}9\ \frac{\text{m}}{\text{s}}$
+
+4. $v = \sqrt{v_x^2 + v_y^2} = \sqrt{(3{,}0\ \frac{\text{m}}{\text{s}})^2 + (3{,}9\ \frac{\text{m}}{\text{s}})^2} = 4{,}9\ \frac{\text{m}}{\text{s}}$
+
+</div>
+
+</Odgovor>
+
+</div>
+
+</div>
+
+<Opombe>
+Vrstni red: najprej čas iz višine (navpično gibanje), nato začetno hitrost iz dometa (vodoravno gibanje). Hitrost na tleh dobimo iz obeh komponent; vx je ves čas enaka v₀ = 3,0 m/s.
+
+Z nezaokroženim časom 0,399 s dobimo enake rezultate na dve mesti.
+</Opombe>
+
+---
+
+## Primer 2 · paket iz letala
+
+Letalo leti vodoravno 490 m nad tlemi s hitrostjo $50\ \frac{\mathrm{m}}{\mathrm{s}}$. Pilot odvrže paket, ki naj pade na cilj.
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.8fr 1.2fr" }}>
+
+<div>
+
+<svg class="skica" style={{ maxHeight: "12rem" }} viewBox="0 0 440 320" role="img" aria-label="Letalo leti vodoravno 490 m nad tlemi in odvrže paket, ki po paraboli pade na cilj. Z rešitvijo se pokažejo lege paketa vsakih 2,5 s in letalo, ki je ves čas natanko nad paketom; domet je 500 m.">
+  <defs>
+    <marker id="u24-p2-modra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" />
+    </marker>
+    <g id="u24-letalo">
+      <path d="M -28 -3 L 20 -3 Q 30 0 20 4 L -26 4 Z" />
+      <path d="M -28 -3 L -32 -15 L -23 -15 L -16 -3 Z" />
+    </g>
+  </defs>
+  <line x1="0" y1="270" x2="440" y2="270" stroke="currentColor" stroke-width="2.5" />
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="20" y1="270" x2="10" y2="281" /><line x1="60" y1="270" x2="50" y2="281" /><line x1="100" y1="270" x2="90" y2="281" />
+    <line x1="140" y1="270" x2="130" y2="281" /><line x1="180" y1="270" x2="170" y2="281" /><line x1="220" y1="270" x2="210" y2="281" />
+    <line x1="260" y1="270" x2="250" y2="281" /><line x1="300" y1="270" x2="290" y2="281" /><line x1="340" y1="270" x2="330" y2="281" />
+    <line x1="380" y1="270" x2="370" y2="281" /><line x1="420" y1="270" x2="410" y2="281" />
+  </g>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="40" y1="50" x2="40" y2="270" />
+    <line x1="33" y1="50" x2="47" y2="50" /><line x1="33" y1="270" x2="47" y2="270" />
+  </g>
+  <text x="50" y="165" font-size="20" fill="currentColor"><tspan font-style="italic">h</tspan> = 490 m</text>
+  <path d="M 90 50 Q 202 50 314 263" fill="none" stroke="var(--barva-poudarek)" stroke-width="2" stroke-dasharray="6 5" />
+  <line x1="330" y1="270" x2="330" y2="230" stroke="currentColor" stroke-width="2" />
+  <polygon points="330,230 356,237 330,244" fill="var(--barva-modra)" />
+  <text x="338" y="262" font-size="18" fill="var(--barva-besedilo-tiho)">cilj</text>
+  <g class="ob-odgovoru">
+    <g fill="currentColor" opacity="0.45">
+      <use href="#u24-letalo" x="202" y="34" />
+      <use href="#u24-letalo" x="314" y="34" />
+    </g>
+    <g stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="202" y1="42" x2="202" y2="96" />
+      <line x1="314" y1="42" x2="314" y2="256" />
+    </g>
+    <g fill="var(--barva-poudarek)">
+      <rect x="139" y="56.3" width="14" height="14" /><rect x="195" y="96.3" width="14" height="14" />
+      <rect x="251" y="162.8" width="14" height="14" /><rect x="307" y="256" width="14" height="14" />
+    </g>
+    <g stroke="currentColor" stroke-width="1.5">
+      <line x1="90" y1="294" x2="314" y2="294" />
+      <line x1="90" y1="287" x2="90" y2="301" /><line x1="314" y1="287" x2="314" y2="301" />
+    </g>
+    <text x="202" y="316" font-size="20" text-anchor="middle" fill="currentColor"><tspan font-style="italic">D</tspan> = 500 m</text>
+  </g>
+  <use href="#u24-letalo" x="90" y="34" fill="currentColor" />
+  <rect x="83" y="43" width="14" height="14" fill="var(--barva-poudarek)" />
+  <line x1="126" y1="34" x2="170" y2="34" stroke="var(--barva-modra)" stroke-width="4" marker-end="url(#u24-p2-modra)" />
+  <text x="140" y="22" font-size="24" font-style="italic" fill="var(--barva-modra)">v<tspan font-size="70%" font-style="normal" dy="6">0</tspan></text>
+</svg>
+
+a) Koliko časa pada paket?
+
+b) Koliko pred ciljem ga odvrže?
+
+c) Kje je letalo, ko paket pade na tla?
+
+</div>
+
+<div class="resitev-tesna">
+
+<Odgovor napis="Pokaži rešitev">
+
+<div class="podatki">
+
+- $h = 490\ \text{m}$, $v_0 = 50\ \frac{\text{m}}{\text{s}}$, $g = 9{,}8\ \frac{\text{m}}{\text{s}^2}$
+
+</div>
+
+<div class="postopek">
+
+1. $t = \sqrt{\dfrac{2\,h}{g}} = \sqrt{\dfrac{2 \cdot 490\ \text{m}}{9{,}8\ \frac{\text{m}}{\text{s}^2}}} = 10\ \text{s}$
+
+2. $D = v_0\,t = 50\ \frac{\text{m}}{\text{s}} \cdot 10\ \text{s} = 500\ \text{m}$ pred ciljem
+
+3. Letalo je **natanko nad paketom** — v 10 s prav tako preleti 500 m.
+
+</div>
+
+</Odgovor>
+
+</div>
+
+</div>
+
+<Opombe>
+Zračni upor zanemarimo. Paket se giblje kot kamen B s pečine: vodoravno ohrani hitrost letala, navpično prosto pada. Z rešitvijo se na skici pokažejo lege paketa vsakih 2,5 s in letalo po 5 s in 10 s.
+
+Tipična napaka: »paket pade navpično pod mestom, kjer ga je pilot odvrgel«. Pilot ga zato odvrže 500 m pred ciljem.
 </Opombe>

@@ -42,17 +42,14 @@ const prosojnice = await vseProsojniceEnote(enota);
 // Uvodno besedilo enote (telo datoteke v `src/content/enote/`).
 const { Content: UvodEnote } = await render(enota);
 
-// Kartice nalog — samo za ure, ki naloge zares imajo.
-const kartice = ure
-  .map((u) => ({ ura: u, nalog: stNalog(u) }))
-  .filter(({ nalog }) => nalog > 0);
-
-// Kartice prosojnic — za vsako uro z gradivom; ure brez prosojnic dobijo
-// pripravljeno mesto, da se vidi, kaj še manjka. Ura s PDF-jem (npr. polo za
-// preverjanje) dobi kartico, ki odpre PDF namesto prosojnic. Ura brez gradiva
-// (`samoKartica`: ocenjevanje, analiza ocenjevanja) je le zabeležena.
+// Ena vrstica na uro z gradivom. Obe rubriki rišeta isti seznam, zato kartici
+// iste ure stojita v isti vrstici (na širokem zaslonu poravnani s subgridom).
+// Rubrika Prosojnice: ure brez prosojnic dobijo pripravljeno mesto (»v
+// pripravi«); ura s PDF-jem (npr. polo za preverjanje) dobi kartico, ki odpre
+// PDF; ura brez gradiva (`samoKartica`: ocenjevanje, analiza ocenjevanja) je
+// le zabeležena. Rubrika Naloge: ura brez nalog dobi prazno kartico.
 const poUri = new Map(prosojnice.map((p) => [p.data.ura, p]));
-const karticeProsojnic = ure
+const vrstice = ure
   .filter(
     (u) =>
       poUri.has(u.data.ura) ||
@@ -61,7 +58,8 @@ const karticeProsojnic = ure
       u.data.rezervirano ||
       stNalog(u) > 0,
   )
-  .map((u) => ({ ura: u, prosojnice: poUri.get(u.data.ura) ?? null }));
+  .map((u) => ({ ura: u, prosojnice: poUri.get(u.data.ura) ?? null, nalog: stNalog(u) }));
+const imaNaloge = vrstice.some(({ nalog }) => nalog > 0);
 
 /** »1 naloga · 2 nalogi · 3 naloge · 5 nalog« */
 function napisNalog(n: number): string {
@@ -105,14 +103,14 @@ function napisNalog(n: number): string {
       }
     </div>
 
-    <div class="ovoj enota__telo">
+    <div class="ovoj enota__telo" style={`--vrstic: ${Math.max(vrstice.length, 1)}; --vrstic-z-naslovom: ${Math.max(vrstice.length, 1) + 1}`}>
       {/* ---- prosojnice ---- */}
       <section class="enota__rubrika enota__rubrika--prosojnice" id="prosojnice" aria-labelledby="naslov-prosojnic">
         <h2 id="naslov-prosojnic">Prosojnice</h2>
         {
-          karticeProsojnic.length > 0 ? (
+          vrstice.length > 0 ? (
             <ol class="kartice-seznam">
-              {karticeProsojnic.map(({ ura: u, prosojnice: p }) =>
+              {vrstice.map(({ ura: u, prosojnice: p }) =>
                 u.data.pdf ? (
                   <li>
                     <a href={potDatoteke(u.data.pdf.datoteka)}>
@@ -161,24 +159,34 @@ function napisNalog(n: number): string {
       {/* ---- naloge ---- */}
       <section class="enota__rubrika enota__rubrika--naloge" id="naloge" aria-labelledby="naslov-nalog">
         <h2 id="naslov-nalog">Naloge</h2>
-        {kartice.length === 0 && <p class="enota__prazno">Naloge še niso pripravljene.</p>}
         {
-          kartice.length > 0 && (
+          imaNaloge ? (
             <ol class="kartice-seznam">
-              {kartice.map(({ ura: u, nalog }) => (
-                <li id={sidroUre(u.data.ura)}>
-                  <a href={potNalog(enota, u.data.ura)}>
-                    <span class="ura__st">Ura {u.data.ura}</span>
-                    <span class="kartice-seznam__naslov">{u.data.naslov}</span>
-                    {u.data.matura && <span class="znacka znacka--matura">Matura</span>}
-                    <span class="kartice-seznam__st-nalog">{napisNalog(nalog)}</span>
-                    {u.data.povzetek && (
-                      <span class="kartice-seznam__podnaslov">{u.data.povzetek}</span>
-                    )}
-                  </a>
-                </li>
-              ))}
+              {vrstice.map(({ ura: u, nalog }) =>
+                nalog > 0 ? (
+                  <li id={sidroUre(u.data.ura)}>
+                    <a href={potNalog(enota, u.data.ura)}>
+                      <span class="ura__st">Ura {u.data.ura}</span>
+                      <span class="kartice-seznam__naslov">{u.data.naslov}</span>
+                      {u.data.matura && <span class="znacka znacka--matura">Matura</span>}
+                      <span class="kartice-seznam__st-nalog">{napisNalog(nalog)}</span>
+                      {u.data.povzetek && (
+                        <span class="kartice-seznam__podnaslov">{u.data.povzetek}</span>
+                      )}
+                    </a>
+                  </li>
+                ) : (
+                  <li id={sidroUre(u.data.ura)}>
+                    <div class="kartice-seznam__prazna">
+                      <span class="ura__st">Ura {u.data.ura}</span>
+                      <span class="kartice-seznam__naslov">{u.data.naslov}</span>
+                    </div>
+                  </li>
+                ),
+              )}
             </ol>
+          ) : (
+            <p class="enota__prazno">Naloge še niso pripravljene.</p>
           )
         }
       </section>

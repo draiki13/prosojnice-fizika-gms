@@ -686,23 +686,33 @@
   margin-block: var(--r6);
 }
 
-/* Na širokem zaslonu: prosojnice v ožjem levem stolpcu, ki ostane na
-   zaslonu med drsenjem po nalogah; naloge v širšem desnem stolpcu. */
+/* Na širokem zaslonu: prosojnice v ožjem levem stolpcu, naloge v širšem
+   desnem. Kartici iste ure stojita v isti vrstici: rubriki in seznama sta
+   subgrid skupne mreže z eno vrstico za naslov in po eno za vsako uro
+   (`--vrstic` nastavi stran enote). */
 @media (min-width: 64rem) {
   .enota__telo {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-    gap: var(--r7);
+    column-gap: var(--r7);
+    row-gap: var(--r2);
     align-items: start;
   }
 
   .enota__rubrika {
     margin-block: var(--r5) 0;
+    display: grid;
+    grid-row: span var(--vrstic-z-naslovom);
+    grid-template-rows: subgrid;
   }
 
-  .enota__rubrika--prosojnice {
-    position: sticky;
-    top: calc(var(--visina-glave) + var(--r4));
+  .enota__rubrika > .kartice-seznam {
+    grid-row: span var(--vrstic);
+    grid-template-rows: subgrid;
+  }
+
+  .enota__rubrika > .kartice-seznam > li {
+    display: grid;
   }
 
   /* Naloge naj zapolnijo svoj stolpec. */

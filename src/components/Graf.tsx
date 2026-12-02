@@ -213,10 +213,20 @@ function ulomkiHtml(s: string, kljuc: string): (string | JSX.Element)[] {
   return izhod;
 }
 
-/** Besedilo za HTML: odseki med zvezdicama so poševni, enote z ulomkom so ulomki. */
+/** Indeks za podčrtajem (`v_x`, `v_y`) zapišemo podpisano. */
+function indeksiHtml(s: string, kljuc: string): (string | JSX.Element)[] {
+  return s.split(/_([A-Za-z0-9]+)/).flatMap((del, k) =>
+    k % 2 === 1 ? [<sub key={`${kljuc}s${k}`}>{del}</sub>] : ulomkiHtml(del, `${kljuc}p${k}`),
+  );
+}
+
+/**
+ * Besedilo za HTML: odseki med zvezdicama so poševni, enote z ulomkom so
+ * ulomki, indeks za podčrtajem je podpisan.
+ */
 function besediloHtml(s: string): (string | JSX.Element)[] {
   return s.split(/\*(.+?)\*/).flatMap((del, j) =>
-    j % 2 === 1 ? [<i key={`i${j}`}>{del}</i>] : ulomkiHtml(del, `d${j}`),
+    j % 2 === 1 ? [<i key={`i${j}`}>{del}</i>] : indeksiHtml(del, `d${j}`),
   );
 }
 
