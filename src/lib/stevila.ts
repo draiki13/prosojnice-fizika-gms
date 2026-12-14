@@ -99,6 +99,24 @@ export function mejniki(min: number, max: number, priblizno = 6): number[] {
   return seznam;
 }
 
+/** Mejniki s točnim korakom od `min` do `max` (npr. −19,6; −9,8; 0; 9,8), brez ostankov zaokroževanja. */
+export function mejnikiSKorakom(min: number, max: number, korak: number): number[] {
+  if (!Number.isFinite(min) || !Number.isFinite(max) || !(korak > 0)) return [min];
+  const seznam: number[] = [];
+  for (let i = 0; min + i * korak <= max + korak * 1e-9; i++) {
+    const v = Number((min + i * korak).toFixed(10));
+    seznam.push(Math.abs(v) < korak * 1e-9 ? 0 : v);
+  }
+  return seznam;
+}
+
+/** Koliko decimalk ima vrednost (npr. 9,8 → 1, 0,25 → 2), največ 4. */
+export function decimalkeVrednosti(v: number): number {
+  const s = String(Number(Math.abs(v).toFixed(4)));
+  const pika = s.indexOf('.');
+  return pika < 0 ? 0 : s.length - pika - 1;
+}
+
 /** Koliko decimalk potrebuje mejnik na osi s tem korakom. */
 export function decimalkeZaKorak(korak: number): number {
   if (!Number.isFinite(korak) || korak <= 0) return 0;

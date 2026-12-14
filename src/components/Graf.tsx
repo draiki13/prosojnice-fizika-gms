@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
 import { prevediVarno, type Okolje, type Prevedeno } from '../lib/izraz';
-import { decimalkeZaKorak, mejniki, stevilka, veljavno } from '../lib/stevila';
+import { decimalkeVrednosti, decimalkeZaKorak, mejniki, mejnikiSKorakom, stevilka, veljavno } from '../lib/stevila';
 import './Graf.css';
 
 /* =========================================================================
@@ -25,6 +25,11 @@ export interface Os {
   spremenljivka?: string;
   /** Približno število mejnikov na osi. */
   mejnikov?: number;
+  /**
+   * Točen korak mejnikov od `min` naprej (namesto »lepih« korakov 1, 2, 5 × 10ⁿ),
+   * npr. `9.8` za os hitrosti pri metu, da so vrednosti odčitljive natančno.
+   */
+  korak?: number;
 }
 
 export interface Drsnik {
@@ -473,18 +478,23 @@ export default function Graf(props: GrafProps): JSX.Element {
   /* ---------- mejniki ---------- */
 
   const mejnikiX = useMemo(
-    () => mejniki(xmin, xmax, osX.mejnikov ?? (ozko ? 4 : 7)),
-    [xmin, xmax, osX.mejnikov, ozko],
+    () => (osX.korak ? mejnikiSKorakom(xmin, xmax, osX.korak) : mejniki(xmin, xmax, osX.mejnikov ?? (ozko ? 4 : 7))),
+    [xmin, xmax, osX.mejnikov, osX.korak, ozko],
   );
   const mejnikiY = useMemo(
-    () => mejniki(ymin, ymax, osY.mejnikov ?? (ozko ? 4 : 5)),
-    [ymin, ymax, osY.mejnikov, ozko],
+    () => (osY.korak ? mejnikiSKorakom(ymin, ymax, osY.korak) : mejniki(ymin, ymax, osY.mejnikov ?? (ozko ? 4 : 5))),
+    [ymin, ymax, osY.mejnikov, osY.korak, ozko],
   );
   // gostejša mreža med mejniki, kot na karo papirju
   const podmrezaX = useMemo(() => vmesne(mejnikiX, podmreza, xmin, xmax), [mejnikiX, podmreza, xmin, xmax]);
   const podmrezaY = useMemo(() => vmesne(mejnikiY, podmreza, ymin, ymax), [mejnikiY, podmreza, ymin, ymax]);
-  const decX = decimalkeZaKorak((mejnikiX[1] ?? 1) - (mejnikiX[0] ?? 0));
-  const decY = decimalkeZaKorak((mejnikiY[1] ?? 1) - (mejnikiY[0] ?? 0));
+  // pri točnem koraku (npr. 9,8) toliko decimalk, kot jih imata korak in prvi mejnik
+  const decX = osX.korak
+    ? Math.max(decimalkeVrednosti(osX.korak), decimalkeVrednosti(mejnikiX[0] ?? 0))
+    : decimalkeZaKorak((mejnikiX[1] ?? 1) - (mejnikiX[0] ?? 0));
+  const decY = osY.korak
+    ? Math.max(decimalkeVrednosti(osY.korak), decimalkeVrednosti(mejnikiY[0] ?? 0))
+    : decimalkeZaKorak((mejnikiY[1] ?? 1) - (mejnikiY[0] ?? 0));
 
   /* ---------- vzorčenje krivulj ---------- */
 
@@ -653,7 +663,7 @@ export default function Graf(props: GrafProps): JSX.Element {
           <g class="graf-mejnik">
             {mejnikiX.map((t) => (
               <text key={`bx${t}`} x={X(t)} y={pb + 16 * faktor} text-anchor="middle">
-                {stevilka(t, decX)}
+                {osX.korak && t === 0 ? 0 : stevilka(t, decX)}
               </text>
             ))}
             {mejnikiY.map((t) => (
@@ -664,7 +674,7 @@ export default function Graf(props: GrafProps): JSX.Element {
                 text-anchor="end"
                 dominant-baseline="middle"
               >
-                {stevilka(t, decY)}
+                {osY.korak && t === 0 ? 0 : stevilka(t, decY)}
               </text>
             ))}
           </g>
