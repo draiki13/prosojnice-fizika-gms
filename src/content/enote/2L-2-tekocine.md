@@ -4,7 +4,7 @@ stevilka: 2
 naslov: Tekočine
 podnaslov: Kaj je tekočina, tlak in vzgon, stisljivost in viskoznost, pretakanje tekočin.
 ureOd: 16
-ureDo: 30
+ureDo: 31
 teme:
   - Tekočine
 kriteriji:
