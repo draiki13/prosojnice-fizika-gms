@@ -1,0 +1,157 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 30
+naslov: Diagram sil
+vrsta: obravnava
+povzetek: Opazovano telo in okolica; diagram sil v treh korakih; grafično seštevanje sil in razstavljanje sile na komponenti; teža na klančini.
+cilji:
+  - izbrati opazovano telo in narisati vse sile, ki delujejo nanj
+  - za vsako silo na diagramu povedati, katero telo jo povzroča
+  - grafično sešteti sile in določiti rezultanto
+  - silo razstaviti na komponenti v dveh pravokotnih smereh
+  - izračunati komponento teže vzdolž klančine
+termini:
+  - opazovano telo
+  - diagram sil
+  - sila podlage
+  - rezultanta
+  - komponenta sile
+enacbe:
+  - tex: F_x = F\cos\alpha \qquad F_y = F\sin\alpha
+    kolicine: 'F_x, F_y — komponenti sile [N], α — kot med silo in osjo x'
+    opomba: Razstavljanje sile na pravokotni komponenti.
+    poudarek: true
+  - tex: F = \sqrt{F_1^2 + F_2^2}
+    kolicine: 'F — rezultanta dveh pravokotnih sil F₁ in F₂ [N]'
+    opomba: Pitagorov izrek.
+---
+
+<Snov>
+
+Pri **diagramu sil** izberemo eno telo — **opazovano telo** — in narišemo vse sile,
+ki delujejo **nanj**:
+
+<Temelj>
+
+1. izberi telo in ga obkroži; 2. nariši težo — navpično navzdol; 3. za vsak dotik
+nariši silo, s katero drugo telo deluje na opazovano.
+
+</Temelj>
+
+Telo narišemo kot točko, sile kot puščice iz nje. **Sila podlage** $F_\text{n}$ je
+pravokotna na podlago. Ni vedno enaka teži: če na škatlo na mizi pritiskamo z roko,
+miza nanjo deluje z vsoto teže in sile roke.
+
+**Rezultanta** je ena sila z enakim učinkom kot vse sile skupaj. Dobimo jo tako, da
+puščice nanizamo — vsako naslednjo začnemo na konici prejšnje — in rezultanta sega od
+začetka prve do konice zadnje. Za pravokotni sili velja
+$F = \sqrt{F_1^2 + F_2^2}$.
+
+Silo lahko **razstavimo** na dve pravokotni komponenti: $F_x = F\cos\alpha$ in
+$F_y = F\sin\alpha$, kjer je $\alpha$ kot med silo in osjo $x$. Na klančini z
+naklonom $\alpha$ vleče teža telo navzdol po klančini s komponento
+$F_\text{g}\sin\alpha$, pravokotno na klančino pa deluje komponenta
+$F_\text{g}\cos\alpha$.
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="30.1">
+
+Nariši diagram sil in za vsako silo povej, katero telo jo povzroča:
+
+a) za tableto, ki leži na dlani,
+
+b) za vrečko, ki visi na vrvici,
+
+c) za ključe, ki padajo proti tlom (zračni upor zanemari).
+
+<Resitev>
+
+a) teža (Zemlja) navzdol, sila dlani navzgor — enako veliki
+
+b) teža (Zemlja) navzdol, sila vrvice navzgor — enako veliki
+
+c) le teža (Zemlja) navzdol — ključev se nič ne dotika
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="30.2">
+
+Kolikšna je rezultanta dveh sil 60 N in 80 N, če
+
+a) kažeta v isto smer,
+
+b) kažeta v nasprotni smeri,
+
+c) sta pravokotni?
+
+<Resitev>
+
+a) $F = 60\ \text{N} + 80\ \text{N} = 140\ \text{N}$
+
+b) $F = 80\ \text{N} - 60\ \text{N} = 20\ \text{N}$ v smeri večje sile
+
+c) $F = \sqrt{F_1^2 + F_2^2} = \sqrt{(60\ \text{N})^2 + (80\ \text{N})^2} = 100\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="30.3" tezavnost={2}>
+
+Na škatlo z maso 3,0 kg, ki stoji na polici, z roko pritiskamo navpično navzdol s
+silo 12 N. Nariši diagram sil in izračunaj, s kolikšno silo deluje polica na škatlo.
+
+<Resitev>
+
+Na škatlo delujejo teža in sila roke navzdol ter sila police navzgor. Škatla miruje,
+zato je sila police enaka vsoti sil navzdol:
+
+$F_\text{n} = F_\text{g} + F = m\,g + F = 3{,}0\ \text{kg} \cdot 9{,}8\ \frac{\text{N}}{\text{kg}} + 12\ \text{N} = 41\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="30.4" tezavnost={2}>
+
+Voziček vlečemo za vrv s silo 50 N. Vrv oklepa z vodoravnico kot 40°. Kolikšna je
+vodoravna in kolikšna navpična komponenta sile vrvi?
+
+<Resitev>
+
+$F_x = F\cos\alpha = 50\ \text{N} \cdot \cos 40^\circ = 38\ \text{N}$
+
+$F_y = F\sin\alpha = 50\ \text{N} \cdot \sin 40^\circ = 32\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="30.5" tezavnost={3}>
+
+Paket z maso 20 kg stoji na klančini skladišča z naklonom 15°. Kolikšna je
+komponenta teže vzdolž klančine in kolikšna pravokotno nanjo? Kolikšna je sila
+podlage?
+
+<Resitev>
+
+$F_\text{g} = m\,g = 20\ \text{kg} \cdot 9{,}8\ \frac{\text{N}}{\text{kg}} = 196\ \text{N}$
+
+vzdolž: $F_\text{g}\sin\alpha = 196\ \text{N} \cdot \sin 15^\circ = 51\ \text{N}$
+
+pravokotno: $F_\text{g}\cos\alpha = 196\ \text{N} \cdot \cos 15^\circ = 189\ \text{N}$
+
+Sila podlage uravnoteži pravokotno komponento: $F_\text{n} = 189\ \text{N}$.
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

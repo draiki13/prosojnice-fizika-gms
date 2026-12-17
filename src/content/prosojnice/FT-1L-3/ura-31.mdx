@@ -1,0 +1,317 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 31
+naslov: Newtonovi zakoni
+podnaslov: Vztrajnost · F = m a · rezultanta in pospešek · sila in nasprotna sila · par sil ali ravnovesje
+---
+
+# Newtonovi zakoni
+
+Vztrajnost · sila in pospešek · sila in nasprotna sila
+
+<p class="tiho">1. letnik · farmacevtski tehnik · Sile in Newtonovi zakoni · ura 31</p>
+
+<Opombe>
+Cilj ure: s prvim Newtonovim zakonom pojasnim, kdaj telo miruje ali se giblje enakomerno premo; z drugim izračunam pospešek, rezultanto ali maso; poiščem par sil po tretjem zakonu in ga ločim od sil v ravnovesju.
+
+Navezava: pri diagramu sil smo sile narisali in sešteli. Zdaj povemo, kaj rezultanta naredi z gibanjem telesa.
+
+Za na pamet: F = m a (F je rezultanta) in tretji zakon — sili med dvema telesoma sta enako veliki in nasprotni.
+
+Vsi trije zakoni so v eni uri; uporabo (dvigalo, klančina, povezani telesi) delamo naslednjo uro.
+</Opombe>
+
+---
+
+## Prvi Newtonov zakon
+
+<svg class="skica" style={{ maxHeight: "10rem" }} viewBox="0 0 680 250" role="img" aria-label="Levo voziček s stekleničkami pelje s hitrostjo v. Desno se voziček ustavi ob oviri, stekleničke pa se nagnejo naprej, ker nadaljujejo gibanje.">
+  <defs>
+    <marker id="s31a-crna" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" /></marker>
+  </defs>
+  <line x1="10" y1="215" x2="300" y2="215" stroke="currentColor" stroke-width="2" />
+  <rect x="60" y="140" width="190" height="55" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <circle cx="85" cy="203" r="11" fill="currentColor" /><circle cx="225" cy="203" r="11" fill="currentColor" />
+  <g fill="var(--barva-modra)" opacity="0.4" stroke="currentColor" stroke-width="2">
+    <rect x="90" y="88" width="28" height="52" rx="4" /><rect x="140" y="88" width="28" height="52" rx="4" /><rect x="190" y="88" width="28" height="52" rx="4" />
+  </g>
+  <line x1="100" y1="50" x2="220" y2="50" stroke="currentColor" stroke-width="3.5" marker-end="url(#s31a-crna)" />
+  <text x="160" y="38" font-size="24" font-style="italic" text-anchor="middle">v</text>
+  <text x="155" y="245" font-size="20" text-anchor="middle" fill="var(--barva-besedilo-tiho)">voziček pelje</text>
+  <line x1="340" y1="215" x2="670" y2="215" stroke="currentColor" stroke-width="2" />
+  <rect x="610" y="120" width="16" height="95" fill="var(--barva-besedilo-tiho)" />
+  <rect x="420" y="140" width="190" height="55" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <circle cx="445" cy="203" r="11" fill="currentColor" /><circle cx="585" cy="203" r="11" fill="currentColor" />
+  <g fill="var(--barva-modra)" opacity="0.4" stroke="currentColor" stroke-width="2">
+    <rect x="450" y="88" width="28" height="52" rx="4" transform="rotate(28 478 140)" />
+    <rect x="500" y="88" width="28" height="52" rx="4" transform="rotate(28 528 140)" />
+    <rect x="550" y="88" width="28" height="52" rx="4" transform="rotate(28 578 140)" />
+  </g>
+  <line x1="470" y1="50" x2="580" y2="50" stroke="var(--barva-poudarek)" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#s31a-crna)" />
+  <text x="525" y="38" font-size="18" text-anchor="middle" fill="var(--barva-poudarek)">stekleničke nadaljujejo</text>
+  <text x="515" y="245" font-size="20" text-anchor="middle" fill="var(--barva-besedilo-tiho)">voziček se ustavi</text>
+</svg>
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.85fr 1.15fr" }}>
+
+<Kljucno naslov="Prvi zakon · vztrajnost">
+
+Če je **rezultanta** sil na telo **nič**, telo **miruje** ali se giblje **enakomerno premo**.
+
+</Kljucno>
+
+<Vprasanje oznaka={false}>
+
+Voziček potiskamo s stalno hitrostjo. Kolikšna je rezultanta?
+
+<Odgovor>
+
+**Nič** — sila roke uravnoteži zaviranje.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+<Opombe>
+Stekleničke se nagnejo naprej, ker jih ob ustavitvi nič ne ustavi — po vztrajnosti nadaljujejo gibanje. Isto se zgodi potnikom v avtobusu, ki sunkovito zavre; zato varnostni pas.
+
+Pogosta napaka: »za gibanje je potrebna sila«. Za enakomerno gibanje sila ni potrebna — le vsota sil mora biti nič. Voziček na hodniku potiskamo le zato, ker ga trenje in upor zavirata.
+</Opombe>
+
+---
+
+## Drugi Newtonov zakon
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.95fr 1.05fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 520 330" role="img" aria-label="Z enako silo F potisnemo prazen voziček z maso 12 kg in poln voziček z maso 36 kg. Pospešek polnega je trikrat manjši.">
+  <defs>
+    <marker id="s31b-rdeca" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" /></marker>
+    <marker id="s31b-crna" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" /></marker>
+  </defs>
+  <rect x="150" y="60" width="150" height="50" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <circle cx="175" cy="118" r="10" fill="currentColor" /><circle cx="275" cy="118" r="10" fill="currentColor" />
+  <line x1="40" y1="85" x2="140" y2="85" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#s31b-rdeca)" />
+  <text x="80" y="72" font-size="22" font-style="italic" fill="var(--barva-poudarek)">F</text>
+  <line x1="320" y1="85" x2="470" y2="85" stroke="currentColor" stroke-width="3.5" marker-end="url(#s31b-crna)" />
+  <text x="395" y="72" font-size="22" font-style="italic" text-anchor="middle">a</text>
+  <text x="225" y="152" font-size="19" text-anchor="middle" fill="var(--barva-besedilo-tiho)">prazen · 12 kg</text>
+  <rect x="150" y="230" width="150" height="50" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <g fill="var(--barva-matura)" opacity="0.5" stroke="currentColor" stroke-width="1.5">
+    <rect x="160" y="196" width="40" height="34" /><rect x="205" y="196" width="40" height="34" /><rect x="250" y="196" width="40" height="34" />
+    <rect x="182" y="164" width="40" height="32" /><rect x="228" y="164" width="40" height="32" />
+  </g>
+  <circle cx="175" cy="288" r="10" fill="currentColor" /><circle cx="275" cy="288" r="10" fill="currentColor" />
+  <line x1="40" y1="255" x2="140" y2="255" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#s31b-rdeca)" />
+  <text x="80" y="242" font-size="22" font-style="italic" fill="var(--barva-poudarek)">F</text>
+  <line x1="320" y1="255" x2="370" y2="255" stroke="currentColor" stroke-width="3.5" marker-end="url(#s31b-crna)" />
+  <text x="345" y="242" font-size="22" font-style="italic" text-anchor="middle">a/3</text>
+  <text x="225" y="322" font-size="19" text-anchor="middle" fill="var(--barva-besedilo-tiho)">poln · 36 kg</text>
+</svg>
+
+<div>
+
+<Temelj naslov="Za na pamet">
+
+$$
+\vec{F} = m\,\vec{a}
+$$
+
+</Temelj>
+
+<p class="tiho">$F$ — <b>rezultanta</b> vseh sil; $a$ ima smer rezultante</p>
+
+<Vprasanje oznaka={false}>
+
+Kolikšna sta pospeška pri $F = 24\ \text{N}$?
+
+<Odgovor>
+
+$2{,}0\ \frac{\text{m}}{\text{s}^2}$ in $0{,}67\ \frac{\text{m}}{\text{s}^2}$
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Večja sila — večji pospešek; večja masa — manjši pospešek. Masa je mera za vztrajnost: poln voziček je težje speljati in težje ustaviti.
+
+Z enačbo definiramo tudi enoto: 1 N je sila, ki telesu z maso 1 kg da pospešek 1 m/s².
+
+Prvi zakon je poseben primer drugega: če je F = 0, je a = 0 — hitrost se ne spreminja.
+</Opombe>
+
+---
+
+## Primer · voziček s trenjem
+
+Voziček z zdravili ima maso 30 kg. Potiskamo ga s silo 75 N, trenje ga zavira s silo 15 N. Kolikšen je njegov pospešek?
+
+<Odgovor napis="Pokaži rešitev">
+
+<div class="podatki">
+
+- $m = 30\ \text{kg}$, $F = 75\ \text{N}$, $F_\text{tr} = 15\ \text{N}$
+
+</div>
+
+<div class="postopek">
+
+1. Rezultanta: $F_\text{r} = F - F_\text{tr} = 75\ \text{N} - 15\ \text{N} = 60\ \text{N}$
+
+2. Iz $F_\text{r} = m\,a$: $\ a = \dfrac{F_\text{r}}{m} = \dfrac{60\ \text{N}}{30\ \text{kg}} = 2{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+</div>
+
+<Kljucno>
+
+V drugi Newtonov zakon vstavimo **rezultanto**, ne posamezne sile.
+
+</Kljucno>
+
+</Odgovor>
+
+<Opombe>
+Navpično sta teža in sila tal v ravnovesju, zato ju v rezultanto ne štejemo. Pogosta napaka: a = 75 N / 30 kg = 2,5 m/s² — pozabljeno trenje.
+
+Če bi potiskali s silo 15 N, bi bila rezultanta nič: voziček bi se gibal enakomerno (prvi zakon).
+</Opombe>
+
+---
+
+## Tretji Newtonov zakon
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.1fr 1fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 520 270" role="img" aria-label="Dijak na stolu s kolesci odrine voziček. Dijak deluje na voziček s silo v desno, voziček na dijaka z enako veliko silo v levo.">
+  <defs>
+    <marker id="s31c-rdeca" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" /></marker>
+  </defs>
+  <line x1="10" y1="240" x2="510" y2="240" stroke="currentColor" stroke-width="2" />
+  <circle cx="110" cy="78" r="22" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="82" y="102" width="56" height="80" rx="10" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <line x1="138" y1="130" x2="250" y2="130" stroke="currentColor" stroke-width="4" />
+  <rect x="70" y="182" width="90" height="10" fill="currentColor" />
+  <line x1="115" y1="192" x2="115" y2="222" stroke="currentColor" stroke-width="3" />
+  <circle cx="90" cy="230" r="9" fill="none" stroke="currentColor" stroke-width="2.5" /><circle cx="140" cy="230" r="9" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="250" y="110" width="200" height="95" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <circle cx="280" cy="222" r="14" fill="currentColor" /><circle cx="420" cy="222" r="14" fill="currentColor" />
+  <line x1="262" y1="62" x2="372" y2="62" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#s31c-rdeca)" />
+  <line x1="238" y1="62" x2="128" y2="62" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#s31c-rdeca)" />
+  <line x1="250" y1="50" x2="250" y2="140" stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="4 4" />
+  <text x="320" y="40" font-size="18" text-anchor="middle" fill="var(--barva-poudarek)">dijak na voziček</text>
+  <text x="180" y="40" font-size="18" text-anchor="middle" fill="var(--barva-poudarek)">voziček na dijaka</text>
+</svg>
+
+<div>
+
+<Temelj naslov="Za na pamet">
+
+A deluje na B s silo $\vec{F}$ → B deluje na A s silo $-\vec{F}$.
+
+</Temelj>
+
+<Vprasanje oznaka={false}>
+
+Kdo dobi večji pospešek: dijak (60 kg) ali voziček (20 kg)?
+
+<Odgovor>
+
+**Voziček** — enako veliki sili, manjša masa.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Sila in nasprotna sila delujeta na različni telesi: ena na voziček, druga na dijaka. Zato se ne odštejeta in obe telesi se začneta gibati — vsako v svojo smer.
+
+Pri hoji odrinemo tla nazaj, tla nas potisnejo naprej. Pri brizgi palec potiska bat, bat potiska palec — to čutimo kot upor.
+
+Pospeška: voziček ima trikrat manjšo maso, zato trikrat večji pospešek.
+</Opombe>
+
+---
+
+## Par sil ali ravnovesje?
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.85fr 1.15fr", alignItems: "center" }}>
+
+<svg class="skica" style={{ maxHeight: "20rem" }} viewBox="0 0 340 360" role="img" aria-label="Steklenička na polici. Na stekleničko delujeta teža navzdol in sila police navzgor. Ob odgovoru se pokaže še sila stekleničke na polico, ki deluje na polico.">
+  <defs>
+    <marker id="s31d-modra" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-modra)" /></marker>
+    <marker id="s31d-zelena" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-lab)" /></marker>
+  </defs>
+  <line x1="30" y1="20" x2="30" y2="340" stroke="currentColor" stroke-width="5" />
+  <rect x="30" y="250" width="290" height="14" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <path d="M 30 264 L 30 320 L 100 264" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="140" y="130" width="80" height="120" rx="8" fill="var(--barva-matura)" opacity="0.35" stroke="currentColor" stroke-width="2.5" />
+  <rect x="162" y="102" width="36" height="28" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="158" y="86" width="44" height="16" rx="2" fill="currentColor" />
+  <line x1="180" y1="190" x2="180" y2="70" stroke="var(--barva-lab)" stroke-width="3.5" marker-end="url(#s31d-zelena)" />
+  <line x1="180" y1="190" x2="180" y2="310" stroke="var(--barva-modra)" stroke-width="3.5" marker-end="url(#s31d-modra)" />
+  <circle cx="180" cy="190" r="6" fill="currentColor" />
+  <text x="194" y="82" font-size="22" font-style="italic" fill="var(--barva-lab)">F<tspan font-size="15" font-style="normal" dy="5">n</tspan></text>
+  <text x="194" y="312" font-size="22" font-style="italic" fill="var(--barva-modra)">F<tspan font-size="15" font-style="normal" dy="5">g</tspan></text>
+  <g class="ob-odgovoru">
+    <line x1="260" y1="250" x2="260" y2="340" stroke="var(--barva-lab)" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#s31d-zelena)" />
+    <text x="272" y="300" font-size="16" fill="var(--barva-lab)">na</text>
+    <text x="272" y="318" font-size="16" fill="var(--barva-lab)">polico</text>
+  </g>
+</svg>
+
+<div>
+
+<Vprasanje oznaka={false}>
+
+Ali sta teža stekleničke in sila police par sil po tretjem zakonu?
+
+<Odgovor>
+
+**Ne** — obe delujeta na **stekleničko**. Enako veliki sta, ker miruje (prvi zakon). Par sile police je sila stekleničke **na polico** (črtkano).
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+To je najpogostejša zmeda pri tretjem zakonu. Preverba: pri paru sil zamenjamo vlogi teles — »polica na stekleničko« postane »steklenička na polico«. Teža je »Zemlja na stekleničko«, njen par je »steklenička na Zemljo« in deluje na Zemljo.
+
+Če bi stekleničko dvigovalo dvigalo s pospeškom, bi bila sila police večja od teže — par po tretjem zakonu pa bi ostal enako velik.
+</Opombe>
+
+---
+
+## Povzetek
+
+| zakon | kaj pove |
+|---|---|
+| prvi | rezultanta nič → telo miruje ali se giblje enakomerno premo |
+| drugi | rezultanta da telesu pospešek v svoji smeri: $a = F/m$ |
+| tretji | sili med dvema telesoma sta enako veliki in nasprotni, delujeta na različni telesi |
+
+<div class="ozko">
+
+<Temelj>
+
+$F = m\,a \qquad F_\text{A na B} = F_\text{B na A}$ (nasprotni smeri)
+
+</Temelj>
+
+</div>
+
+<Opombe>
+Naloge k tej uri so na strani enote, v rubriki Naloge.
+</Opombe>

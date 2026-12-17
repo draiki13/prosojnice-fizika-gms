@@ -1,0 +1,149 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 31
+naslov: Newtonovi zakoni
+vrsta: obravnava
+povzetek: Vztrajnost; rezultanta sil da telesu pospešek, F = m a; sila in nasprotna sila delujeta na različni telesi.
+cilji:
+  - s prvim Newtonovim zakonom pojasniti, kdaj telo miruje ali se giblje enakomerno premo
+  - z drugim Newtonovim zakonom izračunati pospešek, rezultanto sil ali maso
+  - v drugi Newtonov zakon vstaviti rezultanto vseh sil
+  - poiskati par sil po tretjem Newtonovem zakonu in ga ločiti od sil v ravnovesju
+termini:
+  - vztrajnost
+  - rezultanta
+  - prvi Newtonov zakon
+  - drugi Newtonov zakon
+  - tretji Newtonov zakon
+enacbe:
+  - tex: \vec{F} = m\,\vec{a}
+    kolicine: 'F — rezultanta vseh sil [N], m — masa [kg], a — pospešek [$\frac{\mathrm{m}}{\mathrm{s^2}}$]'
+    opomba: Drugi Newtonov zakon; pospešek ima smer rezultante. 1 N = 1 kg m/s².
+    poudarek: true
+  - tex: \vec{F}_\text{A na B} = -\vec{F}_\text{B na A}
+    kolicine: 'sili, s katerima delujeta telesi A in B drugo na drugo'
+    opomba: Tretji Newtonov zakon; sili delujeta na različni telesi.
+    poudarek: true
+---
+
+<Snov>
+
+**Prvi Newtonov zakon (vztrajnost):** če je rezultanta sil na telo nič, telo miruje
+ali se giblje enakomerno premo. Za enakomerno gibanje sila ni potrebna — voziček na
+hodniku potiskamo le zato, da uravnotežimo sile, ki ga zavirajo.
+
+**Drugi Newtonov zakon:** rezultanta sil da telesu pospešek v svoji smeri:
+
+<Temelj>
+
+$$\vec{F} = m\,\vec{a}$$
+
+</Temelj>
+
+V enačbo vstavimo **rezultanto** vseh sil, ne posamezne sile. Večja masa pomeni
+manjši pospešek pri isti sili — masa je mera za vztrajnost telesa.
+
+**Tretji Newtonov zakon:** če telo A deluje na telo B s silo $\vec{F}$, deluje B na A
+s silo $-\vec{F}$ — enako veliko in nasprotno usmerjeno. Sili delujeta na **različni**
+telesi, zato se ne odštejeta. Teža stekleničke in sila police nista par po tretjem
+zakonu: obe delujeta na stekleničko in sta enako veliki zaradi prvega zakona.
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="31.1">
+
+Kolikšen pospešek dobi voziček z maso 25 kg, če je rezultanta sil nanj 40 N?
+
+<Resitev>
+
+$a = \dfrac{F}{m} = \dfrac{40\ \text{N}}{25\ \text{kg}} = 1{,}6\ \frac{\text{m}}{\text{s}^2}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="31.2">
+
+Za vsak primer povej, kateri Newtonov zakon ga pojasni:
+
+a) Ko avtobus sunkovito spelje, potnike »vrže« nazaj.
+
+b) Poln voziček z zdravili je težje speljati kot praznega.
+
+c) Ko na čolnu skočiš na obalo, se čoln odmakne od obale.
+
+d) Kapljica dežja pada s stalno hitrostjo, čeprav nanjo deluje teža.
+
+<Resitev>
+
+a) prvi — potniki po vztrajnosti ostanejo na mestu, avtobus se premakne pod njimi
+
+b) drugi — pri večji masi je pri isti sili pospešek manjši
+
+c) tretji — ti odriješ čoln nazaj, čoln tebe naprej
+
+d) prvi — zračni upor uravnoteži težo, rezultanta je nič
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="31.3" tezavnost={2}>
+
+Voziček z maso 40 kg potiskamo s silo 90 N, trenje ga zavira s silo 30 N.
+
+a) Kolikšen je pospešek vozička?
+
+b) S kolikšno silo bi ga morali potiskati, da bi se gibal enakomerno?
+
+<Resitev>
+
+a) $a = \dfrac{F - F_\text{tr}}{m} = \dfrac{90\ \text{N} - 30\ \text{N}}{40\ \text{kg}} = 1{,}5\ \frac{\text{m}}{\text{s}^2}$
+
+b) Rezultanta mora biti nič: $F = F_\text{tr} = 30\ \text{N}$.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="31.4" tezavnost={2}>
+
+Avto z maso 1200 kg s hitrosti $72\ \frac{\mathrm{km}}{\mathrm{h}}$ zavira enakomerno in
+se ustavi v 4,0 s. Kolikšna je rezultanta sil, ki ga zavirajo?
+
+<Resitev>
+
+$v_0 = 72\ \frac{\text{km}}{\text{h}} = 20\ \frac{\text{m}}{\text{s}}$,
+$a = \dfrac{\Delta v}{\Delta t} = \dfrac{0 - 20\ \frac{\text{m}}{\text{s}}}{4{,}0\ \text{s}} = -5{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+$F = m\,a = 1200\ \text{kg} \cdot (-5{,}0\ \frac{\text{m}}{\text{s}^2}) = -6000\ \text{N}$ — velikost 6,0 kN, v nasprotni smeri gibanja.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="31.5" tezavnost={3}>
+
+Farmacevtka (55 kg) na drsalkah odrine prijatelja (75 kg), ki stoji pred njo na
+ledu. Med odrivom deluje nanj s silo 110 N. Trenje zanemari.
+
+a) S kolikšno silo deluje prijatelj nanjo?
+
+b) Kolikšna sta njuna pospeška med odrivom?
+
+<Resitev>
+
+a) Po tretjem zakonu z enako veliko silo, 110 N, v nasprotni smeri.
+
+b) $a_1 = \dfrac{F}{m_1} = \dfrac{110\ \text{N}}{55\ \text{kg}} = 2{,}0\ \frac{\text{m}}{\text{s}^2}$ (nazaj),
+$a_2 = \dfrac{F}{m_2} = \dfrac{110\ \text{N}}{75\ \text{kg}} = 1{,}5\ \frac{\text{m}}{\text{s}^2}$ (naprej)
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

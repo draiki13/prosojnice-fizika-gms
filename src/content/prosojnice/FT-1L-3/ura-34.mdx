@@ -1,0 +1,343 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 34
+naslov: Trenje in lepenje
+podnaslov: Sila lepenja in sila trenja · koeficient trenja in lepenja · kje trenje koristi in kje škodi
+---
+
+# Trenje in lepenje
+
+Zakaj je škatlo težje premakniti kot vleči?
+
+<p class="tiho">1. letnik · farmacevtski tehnik · Sile in Newtonovi zakoni · ura 34</p>
+
+<Opombe>
+Cilj ure: ločim silo lepenja (telo miruje) od sile trenja (telo drsi); izračunam silo trenja in največjo silo lepenja iz sile podlage in koeficienta; naštejem primere, kjer trenje koristi in kjer škodi.
+
+Navezava: doslej smo trenje zanemarili ali ga podali kot znano silo. Zdaj povemo, od česa je odvisno. Ura pripravlja laboratorijsko vajo, pri kateri merimo koeficienta trenja in lepenja.
+
+Za na pamet: F_tr = k_t F_n in F_l ≤ k_l F_n.
+
+Demonstracija, če je čas: lesen kvader s silomerom vlečemo po mizi in počasi povečujemo silo — kazalec zraste, ob premiku pade in ostane pri manjši vrednosti.
+</Opombe>
+
+---
+
+## Lepenje ali trenje?
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.9fr 1.1fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 460 240" role="img" aria-label="Škatlo na tleh vlečemo z vrvjo v desno s silo F. Tla delujejo na škatlo ob spodnji ploskvi v levo s silo lepenja.">
+  <defs>
+    <marker id="s34a-zelena" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-lab)" /></marker>
+    <marker id="s34a-rdeca" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" /></marker>
+  </defs>
+  <rect x="10" y="190" width="440" height="14" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2" />
+  <rect x="120" y="90" width="150" height="100" rx="4" fill="var(--barva-matura)" opacity="0.35" stroke="currentColor" stroke-width="2.5" />
+  <text x="195" y="146" font-size="20" text-anchor="middle">8,0 kg</text>
+  <line x1="270" y1="140" x2="330" y2="140" stroke="currentColor" stroke-width="2.5" />
+  <line x1="300" y1="110" x2="420" y2="110" stroke="var(--barva-poudarek)" stroke-width="3.5" marker-end="url(#s34a-rdeca)" />
+  <text x="372" y="96" font-size="22" font-style="italic" fill="var(--barva-poudarek)" text-anchor="middle">F</text>
+  <line x1="195" y1="222" x2="90" y2="222" stroke="var(--barva-lab)" stroke-width="3.5" marker-end="url(#s34a-zelena)" />
+  <text x="70" y="214" font-size="22" font-style="italic" fill="var(--barva-lab)" text-anchor="end">F<tspan font-size="15" font-style="normal" dy="5">l</tspan></text>
+</svg>
+
+<div>
+
+- **miruje** → **sila lepenja** $F_\text{l}$, nasprotna vlečni sili
+- sila lepenja raste do **največje sile lepenja**
+- **drsi** → **sila trenja** $F_\text{tr}$, nasprotna gibanju
+
+<Vprasanje oznaka={false}>
+
+Škatlo vlečemo s 15 N, pa se ne premakne. Kolikšna je sila lepenja?
+
+<Odgovor>
+
+**15 N**, nasprotna vlečni sili — vsota sil je nič.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Obe sili sta komponenti sile podlage vzdolž ploskve — povzroča ju isto telo (tla). Zato sta na skici zeleni.
+
+Pogosta napaka: »sila lepenja je vedno k_l F_n«. Ne — to je le njena največja vrednost. Dokler škatla miruje, je sila lepenja ravno tolikšna, kot je potrebno.
+</Opombe>
+
+---
+
+## Od lepenja do trenja
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.1fr 1fr", alignItems: "center" }}>
+
+<GrafSlika
+  x={{ oznaka: "F", enota: "N", min: 0, max: 60, mejnikov: 6 }}
+  y={{ oznaka: "sila lepenja ali trenja", enota: "N", min: 0, max: 50, mejnikov: 5 }}
+  podmreza={2}
+  krivulje={[
+    { izraz: "F", barva: 2, debelina: 3.5, xOd: 0, xDo: 39 },
+    { izraz: "27", barva: 2, debelina: 3.5, xOd: 39, xDo: 60 }
+  ]}
+  tocke={[{ x: [39], y: [39], barva: 2 }]}
+  napisi={[
+    { x: 20, y: 33, besedilo: "lepenje", sidro: "middle" },
+    { x: 50, y: 31, besedilo: "trenje", sidro: "middle" },
+    { x: 41, y: 45, besedilo: "zdrsne", sidro: "start" }
+  ]}
+  odseki={[39]}
+  oznakaYNadOsjo
+  legenda={false}
+  visina={340}
+  odcitek={false}
+/>
+
+<div>
+
+<p class="tiho">Škatla 8,0 kg, vlečna sila $F$ počasi narašča.</p>
+
+- do 39 N škatla miruje: $F_\text{l} = F$
+- pri 39 N **zdrsne**
+- ko drsi, je sila trenja stalna: 27 N
+
+<Kljucno>
+
+Največja sila lepenja je **večja** od sile trenja — škatlo je težje premakniti kot vleči.
+
+</Kljucno>
+
+</div>
+
+</div>
+
+<Opombe>
+Graf ustreza primeru »škatla na tleh«, ki ga izračunamo malo kasneje (k_l = 0,50, k_t = 0,35).
+
+Isto doživimo pri potiskanju težke omare ali polne škatle z zdravili: najprej se upremo z vso silo, ko se premakne, gre lažje.
+</Opombe>
+
+---
+
+## Od česa je odvisna?
+
+<div class="stolpca" style={{ gridTemplateColumns: "1fr 1fr", alignItems: "start" }}>
+
+<div>
+
+- od **sile podlage**: polna škatla drsi težje kot prazna
+- od **snovi** obeh ploskev: guma na betonu, les na lesu …
+- **ne** od velikosti stične ploskve
+
+<Temelj naslov="Za na pamet">
+
+$$
+F_\text{tr} = k_\text{t}\,F_\text{n} \qquad F_\text{l} \le k_\text{l}\,F_\text{n}
+$$
+
+</Temelj>
+
+<p class="tiho">$k_\text{t}$ — koeficient trenja, $k_\text{l}$ — koeficient lepenja (brez enote)</p>
+
+</div>
+
+<div>
+
+| ploskvi | $k_\text{l}$ | $k_\text{t}$ |
+|---|---|---|
+| guma – suh beton | 1,0 | 0,8 |
+| guma – moker beton | 0,7 | 0,5 |
+| les – les | 0,5 | 0,3 |
+| steklo – steklo | 0,9 | 0,4 |
+| jeklo – led | 0,1 | 0,05 |
+| teflon – teflon | 0,04 | 0,04 |
+
+<p class="tiho">približne vrednosti</p>
+
+</div>
+
+</div>
+
+<Opombe>
+Na vodoravni podlagi brez drugih navpičnih sil je F_n = m g; v dvigalu ali na klančini ne.
+
+Neodvisnost od stične ploskve: kvader iz lesa ima enako trenje na široki in na ozki ploskvi — to pokažemo s silomerom.
+
+Teflon (PTFE) srečamo v laboratoriju pri magnetnih mešalih in tesnilih; zelo majhno trenje je razlog za njegovo uporabo.
+</Opombe>
+
+---
+
+## Primer · škatla na tleh
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.25fr 1fr", alignItems: "start" }}>
+
+<div>
+
+<div class="podatki">
+
+- $m = 8{,}0\ \text{kg}$, $k_\text{l} = 0{,}50$, $k_\text{t} = 0{,}35$
+
+</div>
+
+<div class="postopek">
+
+1. $F_\text{n} = m\,g = 8{,}0\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 78\ \text{N}$
+2. premakne jo sila: $\ F_\text{l,max} = k_\text{l}\,F_\text{n} = 39\ \text{N}$
+3. enakomerno vlečenje: $\ F = F_\text{tr} = k_\text{t}\,F_\text{n} = 27\ \text{N}$
+
+</div>
+
+</div>
+
+<div>
+
+<Vprasanje oznaka={false}>
+
+Kaj se zgodi, če škatlo vlečemo z 20 N?
+
+<Odgovor>
+
+Ostane pri miru, ker je 20 N < 39 N. Sila lepenja je **20 N**.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Natančneje F_n = 78,4 N, F_l,max = 39,2 N, F_tr = 27,4 N.
+
+Pri enakomernem vlečenju je vsota vodoravnih sil nič, zato je vlečna sila enaka sili trenja. Če vlečemo s 35 N, škatla pospešuje: a = (35 N − 27 N) / 8,0 kg = 1,0 m/s².
+</Opombe>
+
+---
+
+## Kje trenje koristi in kje škodi
+
+<div class="stolpca" style={{ gridTemplateColumns: "1fr 1fr", alignItems: "start" }}>
+
+<div>
+
+**Koristi**
+
+- narebričen pokrovček plastenke, nitrilne rokavice
+- podplati in kolesa ne zdrsnejo
+- zavore vozička in dvigala
+
+</div>
+
+<div>
+
+**Škodi**
+
+- obraba in segrevanje delov
+- težko premikanje → **kolesca** namesto drsenja
+- olje, mast, teflon zmanjšajo trenje
+
+</div>
+
+</div>
+
+<div>
+
+<Vprasanje oznaka={false}>
+
+Katera sila nas pri hoji poganja naprej?
+
+<Odgovor>
+
+**Sila lepenja tal na podplat.** Z nogo potiskamo tla nazaj, tla nas po tretjem zakonu potiskajo naprej. Na ledu je ta sila majhna, zato zdrsnemo.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+<Opombe>
+Hoja je lep primer, da sila lepenja ni vedno »zaviralna« — kaže v smer gibanja. Enako velja za kolesa avtomobila, ki se ne vrtijo v prazno, in za tekoči trak, ki pospeši škatlo.
+
+Kolesca: kotaljenje ima veliko manjši upor kot drsenje — zato imajo lekarniški vozički in police na izvlek kolesca ali vodila s kroglicami.
+</Opombe>
+
+---
+
+## Koeficient lepenja z nagibanjem
+
+<div class="stolpca" style={{ gridTemplateColumns: "1fr 1.1fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 460 280" role="img" aria-label="Škatlica leži na deski, ki jo počasi nagibamo. Pri kotu alfa škatlica zdrsne.">
+  <defs>
+    <marker id="s34b-rdeca" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" /></marker>
+  </defs>
+  <path d="M 30 250 L 430 250 L 430 70 Z" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <path d="M 120 250 A 90 90 0 0 0 112 213" fill="none" stroke="currentColor" stroke-width="1.5" />
+  <text x="128" y="240" font-size="22" font-style="italic">α</text>
+  <rect x="208" y="90" width="90" height="56" rx="4" transform="rotate(-24.2 253 118)" fill="var(--barva-matura)" opacity="0.35" stroke="currentColor" stroke-width="2.5" />
+  <line x1="448" y1="110" x2="448" y2="34" stroke="var(--barva-poudarek)" stroke-width="3" marker-end="url(#s34b-rdeca)" />
+  <text x="438" y="30" font-size="18" fill="var(--barva-poudarek)" text-anchor="end">dvigujemo</text>
+</svg>
+
+<div>
+
+Desko počasi nagibamo. Ko škatlica zdrsne:
+
+<div class="postopek">
+
+1. $x$: $\ m\,g\sin\alpha = k_\text{l}\,F_\text{n}$
+2. $y$: $\ F_\text{n} = m\,g\cos\alpha$
+3. $k_\text{l} = \tan\alpha$
+
+</div>
+
+<Vprasanje oznaka={false}>
+
+Škatlica s tabletami zdrsne pri 27°. Kolikšen je $k_\text{l}$?
+
+<Odgovor>
+
+$k_\text{l} = \tan 27^\circ = 0{,}51$
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Izpeljava ni za na pamet; pomembno je, da dijaki vidijo, kako se iz diagrama sil in drugega zakona dobi preprost način merjenja. Masa se krajša — rezultat ni odvisen od mase škatlice.
+
+To je eden od načinov merjenja pri laboratorijski vaji. Drugi je s silomerom: F_l,max / F_n in F_tr / F_n.
+</Opombe>
+
+---
+
+## Povzetek
+
+- telo **miruje** → sila lepenja, kolikor je potrebno, največ $k_\text{l}\,F_\text{n}$
+- telo **drsi** → sila trenja $k_\text{t}\,F_\text{n}$, nasprotna gibanju
+- največja sila lepenja je večja od sile trenja: $k_\text{l} > k_\text{t}$
+- trenje je odvisno od sile podlage in snovi ploskev, ne od velikosti stične ploskve
+- trenje koristi (hoja, zavore, prijem) in škodi (obraba, segrevanje)
+
+<div class="ozko">
+
+<Temelj>
+
+$F_\text{tr} = k_\text{t}\,F_\text{n} \qquad F_\text{l} \le k_\text{l}\,F_\text{n}$
+
+</Temelj>
+
+</div>
+
+<Opombe>
+Naloge k tej uri so na strani enote, v rubriki Naloge.
+</Opombe>

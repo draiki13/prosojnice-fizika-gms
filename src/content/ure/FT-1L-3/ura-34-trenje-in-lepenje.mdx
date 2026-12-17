@@ -1,0 +1,159 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 34
+naslov: Trenje in lepenje
+vrsta: obravnava
+povzetek: Sila lepenja, ko telo miruje, in sila trenja, ko drsi; koeficienta trenja in lepenja; kje trenje koristi in kje škodi.
+cilji:
+  - ločiti silo lepenja (telo miruje) od sile trenja (telo drsi)
+  - izračunati silo trenja in največjo silo lepenja iz sile podlage in koeficienta
+  - pojasniti, zakaj je telo težje premakniti kot vleči
+  - našteti primere, kjer trenje koristi in kjer škodi
+termini:
+  - sila lepenja
+  - sila trenja
+  - koeficient lepenja
+  - koeficient trenja
+enacbe:
+  - tex: F_\text{tr} = k_\text{t}\,F_\text{n}
+    kolicine: 'F_tr — sila trenja [N], k_t — koeficient trenja, F_n — sila podlage [N]'
+    opomba: Velja, ko telo drsi. Sila trenja kaže nasprotno gibanju.
+    poudarek: true
+  - tex: F_\text{l} \le k_\text{l}\,F_\text{n}
+    kolicine: 'F_l — sila lepenja [N], k_l — koeficient lepenja'
+    opomba: Dokler telo miruje, je sila lepenja tolikšna, kot je potrebno; največ k_l F_n.
+    poudarek: true
+---
+
+<Snov>
+
+Ko škatlo na tleh vlečemo, pa se ne premakne, delujejo tla nanjo s **silo lepenja**,
+ki je enako velika kot vlečna sila in ima nasprotno smer. Sila lepenja raste z vlečno
+silo do **največje sile lepenja**. Takrat škatla zdrsne. Ko škatla drsi, delujejo tla
+nanjo s **silo trenja**, ki kaže nasprotno gibanju.
+
+<Temelj>
+
+$$F_\text{tr} = k_\text{t}\,F_\text{n} \qquad F_\text{l} \le k_\text{l}\,F_\text{n}$$
+
+</Temelj>
+
+Obe sili sta odvisni od sile podlage $F_\text{n}$ in od snovi obeh ploskev
+(koeficienta $k_\text{t}$ in $k_\text{l}$), ne pa od velikosti stične ploskve.
+Koeficient lepenja je večji od koeficienta trenja, zato je telo težje premakniti kot
+vleči.
+
+Trenje **koristi** pri hoji (tla nas s silo lepenja poganjajo naprej), pri zaviranju
+in pri prijemu (narebričen pokrovček, rokavice). **Škodi**, ker obrablja in segreva
+dele strojev; zmanjšamo ga s kolesci, mazanjem in gladkimi materiali.
+
+Koeficient lepenja izmerimo tudi tako, da desko s telesom počasi nagibamo: ko telo
+zdrsne pri kotu $\alpha$, je $k_\text{l} = \tan\alpha$.
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="34.1">
+
+Škatlo z zdravili vlečemo po tleh, a se ne premakne.
+
+a) Katera sila jo drži na mestu? Katero telo jo povzroča?
+
+b) Kolikšna je ta sila, če vlečemo z 12 N?
+
+c) Ali je ta sila vedno enaka $k_\text{l}\,F_\text{n}$?
+
+<Resitev>
+
+a) sila lepenja, povzročajo jo tla
+
+b) 12 N, nasprotno vlečni sili — škatla miruje, zato je vsota sil nič
+
+c) Ne. $k_\text{l}\,F_\text{n}$ je le največja sila lepenja; dokler škatla miruje, je sila
+lepenja tolikšna, kot je potrebno.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="34.2">
+
+Lesen zaboj z maso 20 kg drsi po lesenih tleh. Koeficient trenja je 0,30.
+
+a) Kolikšna je sila trenja?
+
+b) S kolikšno silo ga moramo vleči, da drsi enakomerno?
+
+<Resitev>
+
+a) $F_\text{tr} = k_\text{t}\,m\,g = 0{,}30 \cdot 20\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 59\ \text{N}$
+
+b) Pri enakomernem gibanju je vsota sil nič: $F = F_\text{tr} = 59\ \text{N}$.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="34.3" tezavnost={2}>
+
+Na polici stoji steklenica z maso 0,80 kg. Koeficient lepenja med steklenico in
+polico je 0,60, koeficient trenja 0,40.
+
+a) S kolikšno najmanjšo vodoravno silo steklenico premaknemo?
+
+b) Kaj se zgodi, če jo potiskamo z 2,0 N?
+
+c) S kolikšno silo jo moramo potiskati, da drsi enakomerno?
+
+<Resitev>
+
+$F_\text{n} = m\,g = 0{,}80\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 7{,}8\ \text{N}$
+
+a) $F_\text{l,max} = k_\text{l}\,F_\text{n} = 0{,}60 \cdot 7{,}8\ \text{N} = 4{,}7\ \text{N}$
+
+b) Ostane pri miru, ker je $2{,}0\ \text{N} < 4{,}7\ \text{N}$; sila lepenja je 2,0 N.
+
+c) $F = F_\text{tr} = k_\text{t}\,F_\text{n} = 0{,}40 \cdot 7{,}8\ \text{N} = 3{,}1\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="34.4" tezavnost={2}>
+
+Škatlo z maso 10 kg vlečemo po tleh s silo 50 N. Koeficient trenja je 0,35.
+Kolikšen je pospešek škatle?
+
+<Resitev>
+
+$F_\text{tr} = k_\text{t}\,m\,g = 0{,}35 \cdot 10\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 34\ \text{N}$
+
+$a = \dfrac{F - F_\text{tr}}{m} = \dfrac{50\ \text{N} - 34\ \text{N}}{10\ \text{kg}} = 1{,}6\ \frac{\text{m}}{\text{s}^2}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="34.5" tezavnost={3}>
+
+Pladenj s škatlico tablet počasi nagibamo. Škatlica zdrsne, ko je naklon 22°.
+
+a) Kolikšen je koeficient lepenja med škatlico in pladnjem?
+
+b) Ali bi težja škatlica iz istega kartona zdrsnila pri večjem naklonu? Utemelji.
+
+<Resitev>
+
+a) $k_\text{l} = \tan\alpha = \tan 22^\circ = 0{,}40$
+
+b) Ne. Komponenta teže vzdolž pladnja in največja sila lepenja sta obe sorazmerni z
+maso, zato se masa krajša — zdrsne pri istem naklonu.
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

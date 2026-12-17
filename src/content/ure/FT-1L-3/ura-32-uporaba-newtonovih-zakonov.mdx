@@ -1,0 +1,159 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 32
+naslov: Uporaba Newtonovih zakonov
+vrsta: obravnava
+povzetek: Drugi Newtonov zakon v smeri x in y; tehtnica v dvigalu, voziček na klančini, povezana vozička.
+cilji:
+  - zapisati drugi Newtonov zakon posebej v smeri x in smeri y
+  - izračunati silo podlage na človeka v dvigalu, ki pospešuje
+  - izračunati silo, s katero potiskamo voziček po klančini, in pospešek vozička, ki ga izpustimo
+  - izračunati pospešek povezanih teles in silo v vrvi med njimi
+termini:
+  - os x in os y
+  - sila vrvi
+  - povezana telesa
+enacbe:
+  - tex: F_x = m\,a_x \qquad F_y = m\,a_y
+    kolicine: 'F_x, F_y — vsota komponent vseh sil v smeri osi [N]'
+    opomba: Drugi Newtonov zakon za vsako os posebej. V smeri, v kateri telo ne pospešuje, je vsota sil nič.
+    poudarek: true
+  - tex: F_\text{n} = m\,(g + a)
+    kolicine: 'F_n — sila tal dvigala na človeka [N], a — pospešek dvigala (navzgor pozitiven)'
+    opomba: Tehtnica v dvigalu pokaže F_n / g.
+  - tex: a = g\sin\alpha
+    kolicine: 'a — pospešek telesa, ki brez trenja drsi po klančini z naklonom α'
+---
+
+<Snov>
+
+Naloge s silami rešujemo po istem postopku: nariši **diagram sil**, izberi osi ($x$ v
+smeri gibanja, $y$ pravokotno nanjo), sile, ki niso v smeri osi, razstavi na
+komponenti in za vsako os zapiši drugi Newtonov zakon:
+
+<Temelj>
+
+$$F_x = m\,a_x \qquad F_y = m\,a_y$$
+
+</Temelj>
+
+V smeri, v kateri telo ne pospešuje, je vsota sil nič.
+
+**Dvigalo.** Na človeka delujeta teža in sila tal. Če dvigalo pospešuje navzgor,
+velja $F_\text{n} - m\,g = m\,a$, torej $F_\text{n} = m\,(g + a)$: tehtnica kaže več
+kot v mirujočem dvigalu. Pri pospešku navzdol kaže manj.
+
+**Klančina.** Os $x$ postavimo vzdolž klančine. Teža ima vzdolž klančine komponento
+$F_\text{g}\sin\alpha$, pravokotno nanjo $F_\text{g}\cos\alpha$. Brez trenja telo po
+klančini drsi s pospeškom $a = g\sin\alpha$.
+
+**Povezana telesa.** Najprej obravnavamo vsa telesa skupaj (sila vrvi med njimi je
+notranja in se odšteje), nato posamezno telo, da dobimo silo v vrvi.
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="32.1">
+
+Medicinska sestra (65 kg) stoji na osebni tehtnici v bolnišničnem dvigalu. Koliko
+kaže tehtnica, ko dvigalo
+
+a) miruje,
+
+b) spelje navzgor s pospeškom $1{,}2\ \frac{\mathrm{m}}{\mathrm{s}^2}$,
+
+c) se med vožnjo navzgor ustavlja — pospešek $1{,}2\ \frac{\mathrm{m}}{\mathrm{s}^2}$ kaže navzdol?
+
+<Resitev>
+
+a) $F_\text{n} = m\,g = 65\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 640\ \text{N}$ — tehtnica kaže 65 kg
+
+b) $F_\text{n} = m\,(g + a) = 65\ \text{kg} \cdot (9{,}8 + 1{,}2)\ \frac{\text{m}}{\text{s}^2} = 715\ \text{N}$ — kaže 73 kg
+
+c) $F_\text{n} = m\,(g - a) = 65\ \text{kg} \cdot (9{,}8 - 1{,}2)\ \frac{\text{m}}{\text{s}^2} = 560\ \text{N}$ — kaže 57 kg
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="32.2">
+
+Paket z maso 15 kg brez trenja zdrsne po klančini z naklonom 20°. Kolikšen je njegov
+pospešek? Ali je odvisen od mase paketa?
+
+<Resitev>
+
+$a = g\sin\alpha = 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot \sin 20^\circ = 3{,}4\ \frac{\text{m}}{\text{s}^2}$
+
+Ni odvisen od mase: v $m\,g\sin\alpha = m\,a$ se masa krajša.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="32.3" tezavnost={2}>
+
+Voziček z zdravili (35 kg) potiskamo s stalno hitrostjo po klančini z naklonom 6°.
+Trenje zanemari.
+
+a) Nariši diagram sil.
+
+b) S kolikšno silo vzdolž klančine ga potiskamo?
+
+c) Kolikšna je sila podlage?
+
+<Resitev>
+
+a) teža navpično navzdol, sila podlage pravokotno na klančino, sila roke vzdolž
+klančine navzgor
+
+b) $F = m\,g\sin\alpha = 35\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot \sin 6^\circ = 36\ \text{N}$
+
+c) $F_\text{n} = m\,g\cos\alpha = 35\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot \cos 6^\circ = 341\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="32.4" tezavnost={2}>
+
+Tri enake vozičke (vsak 15 kg) speto v vlakec vlečemo za prvega s silo 90 N. Trenje
+zanemari.
+
+a) Kolikšen je pospešek vlakca?
+
+b) Kolikšna je sila v vrvi med drugim in tretjim vozičkom?
+
+c) Kolikšna je sila v vrvi med prvim in drugim vozičkom?
+
+<Resitev>
+
+a) $a = \dfrac{F}{3\,m} = \dfrac{90\ \text{N}}{45\ \text{kg}} = 2{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+b) Vrv vleče le tretji voziček: $F_{23} = m\,a = 15\ \text{kg} \cdot 2{,}0\ \frac{\text{m}}{\text{s}^2} = 30\ \text{N}$
+
+c) Vrv vleče drugi in tretji voziček: $F_{12} = 2\,m\,a = 30\ \text{kg} \cdot 2{,}0\ \frac{\text{m}}{\text{s}^2} = 60\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="32.5" tezavnost={3}>
+
+Vrečko z maso 2,0 kg dvigamo navpično z vrvico, ki zdrži največ 25 N. Kolikšen je
+največji pospešek, s katerim jo lahko dvigamo, ne da bi se vrvica pretrgala?
+
+<Resitev>
+
+Navzgor (os $y$ navzgor): $F - m\,g = m\,a$
+
+$a = \dfrac{F - m\,g}{m} = \dfrac{25\ \text{N} - 2{,}0\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2}}{2{,}0\ \text{kg}} = 2{,}7\ \frac{\text{m}}{\text{s}^2}$
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

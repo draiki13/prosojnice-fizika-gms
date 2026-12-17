@@ -1,0 +1,412 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 28
+naslov: Sila kot opis interakcije
+podnaslov: Kdo deluje na koga · učinki sile · ob dotiku in na daljavo · sila je vektor · teža · tabletirka
+---
+
+# Sila kot opis interakcije
+
+Kdo deluje na koga · učinki sile · sila je vektor · teža
+
+<p class="tiho">1. letnik · farmacevtski tehnik · Sile in Newtonovi zakoni · ura 28</p>
+
+<Opombe>
+Cilj ure: silo opišem kot delovanje enega telesa na drugo in za vsako silo povem, katero telo jo povzroča; naštejem učinka sile; ločim sile ob dotiku od sil na daljavo; utemeljim, da je sila vektor; izračunam težo telesa.
+
+Navezava: doslej smo gibanje le opisovali (lega, hitrost, pospešek). Zdaj sprašujemo, zakaj se telo začne gibati ali ustavi — vzrok je sila.
+
+Za na pamet: sila ima velikost in smer (vektor, enota N) in Fg = m g.
+
+Primeri so iz lekarne in laboratorija: brizga, voziček z zdravili, magnetni mešalnik, steklenička na polici.
+</Opombe>
+
+---
+
+## Kdo deluje na koga?
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.15fr 1fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 640 250" role="img" aria-label="Palec potiska bat brizge v levo; puščica F kaže silo palca na bat">
+  <line x1="30" y1="125" x2="150" y2="125" stroke="currentColor" stroke-width="3" />
+  <rect x="150" y="113" width="30" height="24" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="180" y="85" width="260" height="80" rx="6" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="182" y="87" width="150" height="76" fill="var(--barva-modra)" opacity="0.22" />
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="200" y1="85" x2="200" y2="97" /><line x1="230" y1="85" x2="230" y2="97" /><line x1="260" y1="85" x2="260" y2="97" />
+    <line x1="290" y1="85" x2="290" y2="97" /><line x1="320" y1="85" x2="320" y2="97" /><line x1="350" y1="85" x2="350" y2="97" />
+    <line x1="380" y1="85" x2="380" y2="97" /><line x1="410" y1="85" x2="410" y2="97" />
+  </g>
+  <rect x="436" y="62" width="10" height="126" fill="currentColor" />
+  <rect x="332" y="87" width="14" height="76" fill="currentColor" opacity="0.55" />
+  <rect x="346" y="117" width="180" height="16" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="526" y="88" width="12" height="74" rx="3" fill="currentColor" />
+  <ellipse cx="590" cy="125" rx="46" ry="34" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <text x="590" y="132" font-size="20" text-anchor="middle">palec</text>
+  <g stroke="var(--barva-poudarek)" stroke-width="4" fill="var(--barva-poudarek)">
+    <line x1="532" y1="100" x2="476" y2="100" />
+    <polygon points="460,100 478,92 478,108" stroke="none" />
+  </g>
+  <text x="497" y="84" font-size="28" font-style="italic" fill="var(--barva-poudarek)" text-anchor="middle">F</text>
+  <text x="256" y="200" font-size="20" fill="var(--barva-modra)" text-anchor="middle">zdravilo</text>
+  <text x="320" y="236" font-size="22" fill="var(--barva-poudarek)" text-anchor="middle">sila palca na bat</text>
+</svg>
+
+<div>
+
+<Vprasanje oznaka={false}>
+
+Katero telo potisne bat brizge?
+
+<Odgovor>
+
+**Palec.** Sila vedno opisuje delovanje **enega telesa na drugo**: palec deluje na bat.
+
+</Odgovor>
+</Vprasanje>
+
+<Kljucno>
+
+Sila opisuje **interakcijo** dveh teles. Vsako silo poimenujemo z obema telesoma: **kdo** deluje **na koga**.
+
+</Kljucno>
+
+</div>
+
+</div>
+
+<Opombe>
+Dijaki naj sami poimenujejo še dve sili pri isti brizgi: bat potiska zdravilo, zdravilo potiska bat nazaj (to začutimo kot upor, ko je igla tanka). Vsaka sila ima dve telesi — to bomo potrebovali pri diagramu sil in pri tretjem Newtonovem zakonu.
+
+Brez drugega telesa ni sile: telo »samo od sebe« ne more delovati s silo nase.
+</Opombe>
+
+---
+
+## Kaj sila naredi?
+
+<div class="stolpca">
+
+<div>
+
+<svg class="skica" style={{ maxHeight: "12rem" }} viewBox="0 0 420 200" role="img" aria-label="Voziček z zdravili: ob potisku se njegove zaporedne lege razmikajo — hitrost se povečuje">
+  <line x1="10" y1="170" x2="410" y2="170" stroke="currentColor" stroke-width="2" />
+  <g fill="none" stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="5 4">
+    <rect x="30" y="100" width="70" height="50" rx="4" />
+    <rect x="60" y="100" width="70" height="50" rx="4" />
+    <rect x="110" y="100" width="70" height="50" rx="4" />
+    <rect x="180" y="100" width="70" height="50" rx="4" />
+  </g>
+  <rect x="270" y="100" width="70" height="50" rx="4" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <line x1="280" y1="112" x2="330" y2="112" stroke="currentColor" stroke-width="1.5" />
+  <line x1="280" y1="126" x2="330" y2="126" stroke="currentColor" stroke-width="1.5" />
+  <circle cx="285" cy="160" r="9" fill="currentColor" /><circle cx="325" cy="160" r="9" fill="currentColor" />
+  <line x1="340" y1="100" x2="356" y2="78" stroke="currentColor" stroke-width="3" />
+  <g stroke="var(--barva-poudarek)" stroke-width="4" fill="var(--barva-poudarek)">
+    <line x1="230" y1="60" x2="300" y2="60" />
+    <polygon points="316,60 298,52 298,68" stroke="none" />
+  </g>
+  <text x="250" y="48" font-size="26" font-style="italic" fill="var(--barva-poudarek)">F</text>
+</svg>
+
+<p class="podpis">sprememba <b>gibanja</b> — hitrost ali smer</p>
+
+</div>
+
+<div>
+
+<svg class="skica" style={{ maxHeight: "12rem" }} viewBox="0 0 420 200" role="img" aria-label="Goba pod pritiskom roke: prej visoka, pod silo nižja — sprememba oblike">
+  <line x1="10" y1="170" x2="410" y2="170" stroke="currentColor" stroke-width="2" />
+  <rect x="50" y="70" width="110" height="100" rx="8" fill="var(--barva-lab)" opacity="0.3" stroke="var(--barva-lab)" stroke-width="2.5" />
+  <text x="105" y="196" font-size="18" text-anchor="middle" fill="var(--barva-besedilo-tiho)">prej</text>
+  <rect x="250" y="70" width="110" height="100" rx="8" fill="none" stroke="var(--barva-besedilo-tiho)" stroke-width="1.5" stroke-dasharray="5 4" />
+  <rect x="240" y="115" width="130" height="55" rx="8" fill="var(--barva-lab)" opacity="0.3" stroke="var(--barva-lab)" stroke-width="2.5" />
+  <g stroke="var(--barva-poudarek)" stroke-width="4" fill="var(--barva-poudarek)">
+    <line x1="305" y1="30" x2="305" y2="97" />
+    <polygon points="305,113 297,95 313,95" stroke="none" />
+  </g>
+  <text x="318" y="62" font-size="26" font-style="italic" fill="var(--barva-poudarek)">F</text>
+  <text x="305" y="196" font-size="18" text-anchor="middle" fill="var(--barva-besedilo-tiho)">pod silo</text>
+</svg>
+
+<p class="podpis">sprememba <b>oblike</b></p>
+
+</div>
+
+</div>
+
+<Kljucno>
+
+Sila spremeni **gibanje** telesa (hitrost ali smer) ali njegovo **obliko** — pogosto oboje.
+
+</Kljucno>
+
+<Opombe>
+Še primeri iz lekarne: ko voziček z zdravili zavije za vogal, se mu spremeni smer — tudi to je sprememba gibanja. Elastični povoj se pod silo raztegne (oblika), steklenička, ki pade, se razbije (oblika, a neprožno).
+
+Na levi skici so črtkane prejšnje lege vozička v enakih časovnih razmikih: razmiki se večajo, hitrost raste.
+</Opombe>
+
+---
+
+## Ob dotiku ali na daljavo
+
+| ob dotiku | na daljavo |
+|---|---|
+| palec na bat · polica na stekleničko | **Zemlja** na stekleničko (teža) |
+| roka na voziček · tla na kolesa vozička | magnet na sponko · magnet na mešalo |
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.8fr 1.2fr", alignItems: "center" }}>
+
+<svg class="skica" style={{ maxHeight: "11rem" }} viewBox="0 0 360 330" role="img" aria-label="Magnetni mešalnik: čaša s tekočino in mešalom stoji na plošči, pod ploščo se vrti magnet">
+  <path d="M 100 40 L 100 200 Q 100 214 114 214 L 246 214 Q 260 214 260 200 L 260 40" fill="none" stroke="currentColor" stroke-width="3" />
+  <rect x="103" y="90" width="154" height="121" fill="var(--barva-modra)" opacity="0.18" />
+  <rect x="145" y="196" width="70" height="14" rx="7" fill="var(--barva-besedilo-tiho)" />
+  <rect x="40" y="216" width="280" height="22" rx="4" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <rect x="40" y="238" width="280" height="70" rx="6" fill="none" stroke="currentColor" stroke-width="2.5" />
+  <rect x="140" y="252" width="40" height="18" fill="var(--barva-poudarek)" />
+  <rect x="180" y="252" width="40" height="18" fill="var(--barva-modra)" />
+  <text x="160" y="266" font-size="14" fill="#fff" text-anchor="middle">N</text>
+  <text x="200" y="266" font-size="14" fill="#fff" text-anchor="middle">S</text>
+  <path d="M 150 288 A 40 12 0 0 0 210 288" fill="none" stroke="currentColor" stroke-width="2" />
+  <polygon points="212,284 204,294 215,293" fill="currentColor" />
+  <g stroke="var(--barva-poudarek)" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <path d="M 160 252 Q 160 232 165 210" /><path d="M 200 252 Q 200 232 195 210" />
+  </g>
+  <text x="270" y="190" font-size="18" fill="var(--barva-besedilo-tiho)">mešalo</text>
+  <line x1="268" y1="186" x2="218" y2="202" stroke="var(--barva-besedilo-tiho)" stroke-width="1" />
+  <text x="300" y="326" font-size="18" fill="var(--barva-besedilo-tiho)" text-anchor="end">magnet</text>
+</svg>
+
+<Vprasanje oznaka={false}>
+
+Kaj vrti mešalo na magnetnem mešalniku?
+
+<Odgovor>
+
+**Magnet pod ploščo** — mešala se ne dotika, deluje **na daljavo**.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+<Opombe>
+Sile ob dotiku so vse, kjer se telesi stikata: potisk, vlek vrvi, sila podlage, trenje. Na daljavo delujejo težnost (Zemlja privlači vsa telesa), magnetna in električna sila.
+
+Pri vsakdanjih telesih je od sil na daljavo skoraj vedno pomembna le teža. Magnetni mešalnik je primer, ki ga dijaki poznajo iz laboratorija.
+</Opombe>
+
+---
+
+## Sila je vektor
+
+<div class="stolpca" style={{ gridTemplateColumns: "1.1fr 1fr", alignItems: "center" }}>
+
+<svg class="skica" viewBox="0 0 520 300" role="img" aria-label="Dva dijaka vlečeta voziček s silama 30 N in 20 N: v isto smer je skupna sila 50 N, v nasprotni smeri 10 N">
+  <text x="10" y="30" font-size="20" fill="var(--barva-besedilo-tiho)">v isto smer</text>
+  <rect x="170" y="55" width="90" height="56" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <g stroke="var(--barva-poudarek)" stroke-width="4" fill="var(--barva-poudarek)">
+    <line x1="260" y1="72" x2="364" y2="72" /><polygon points="380,72 362,64 362,80" stroke="none" />
+    <line x1="260" y1="96" x2="327" y2="96" /><polygon points="343,96 325,88 325,104" stroke="none" />
+  </g>
+  <text x="390" y="78" font-size="20" fill="var(--barva-poudarek)">30 N</text>
+  <text x="352" y="104" font-size="20" fill="var(--barva-poudarek)">20 N</text>
+  <text x="215" y="142" font-size="21" font-weight="bold" text-anchor="middle">skupaj 50 N v desno</text>
+  <text x="10" y="180" font-size="20" fill="var(--barva-besedilo-tiho)">v nasprotni smeri</text>
+  <rect x="170" y="205" width="90" height="56" rx="5" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <g stroke="var(--barva-poudarek)" stroke-width="4" fill="var(--barva-poudarek)">
+    <line x1="260" y1="233" x2="364" y2="233" /><polygon points="380,233 362,225 362,241" stroke="none" />
+    <line x1="170" y1="233" x2="103" y2="233" /><polygon points="87,233 105,225 105,241" stroke="none" />
+  </g>
+  <text x="390" y="239" font-size="20" fill="var(--barva-poudarek)">30 N</text>
+  <text x="30" y="239" font-size="20" fill="var(--barva-poudarek)">20 N</text>
+  <text x="215" y="292" font-size="21" font-weight="bold" text-anchor="middle">skupaj 10 N v desno</text>
+</svg>
+
+<div>
+
+Ista števila, drugačen učinek — odvisno od **smeri**.
+
+<Temelj naslov="Za na pamet">
+
+Sila ima **velikost** in **smer**: je **vektor** $\vec{F}$. Rišemo jo s puščico iz **prijemališča**.
+
+Enota: newton [N]
+
+</Temelj>
+
+</div>
+
+</div>
+
+<Opombe>
+Dolžina puščice pove velikost sile (v izbranem merilu), puščica pove smer, njen začetek je prijemališče — točka, kjer sila deluje na telo.
+
+Utemeljitev, da je sila vektor: sili 30 N in 20 N dasta skupaj 50 N ali 10 N ali kar koli vmes, odvisno od smeri. S številom samim tega ne moremo opisati. Kako seštejemo sili pod kotom, pokažemo pri diagramu sil.
+</Opombe>
+
+---
+
+## Teža
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.8fr 1.2fr", alignItems: "start" }}>
+
+<div>
+
+Zemlja privlači vsako telo — ta sila je **teža**. Kaže navpično **navzdol**.
+
+<Temelj naslov="Za na pamet">
+
+$$
+F_\text{g} = m\,g \qquad g = 9{,}8\ \tfrac{\mathrm{N}}{\mathrm{kg}}
+$$
+
+</Temelj>
+
+<p class="tiho">$F_\text{g}$ — teža [N], $m$ — masa [kg]</p>
+
+</div>
+
+<div>
+
+| telo | $m$ | $F_\text{g}$ |
+|---|---:|---:|
+| tableta | 0,50 g | 0,0049 N |
+| steklenička sirupa | 0,10 kg | 0,98 N |
+| vrečka fiziološke raztopine | 1,0 kg | 9,8 N |
+| dijak | 60 kg | 590 N |
+
+<p class="tiho">1 N je približno teža telesa z maso 100 g.</p>
+
+</div>
+
+</div>
+
+<Opombe>
+Občutek za newton: steklenička s 100 g ima težo okoli 1 N. Tableta ima težo le nekaj tisočink newtona.
+
+g je isti težni pospešek kot pri prostem padu: N/kg = m/s².
+
+Tehtnica v lekarni izmeri silo, s katero telo pritiska nanjo, in jo deli z g — zato kaže maso v gramih ali kilogramih.
+</Opombe>
+
+---
+
+## Masa ali teža?
+
+Paket zdravil ima maso 2,0 kg. Kolikšna je njegova teža na Zemlji in kolikšna na Luni, kjer je $g = 1{,}6\ \frac{\mathrm{N}}{\mathrm{kg}}$?
+
+<Odgovor napis="Pokaži rešitev">
+
+<div class="podatki">
+
+- $m = 2{,}0\ \text{kg}$, $g_\text{Z} = 9{,}8\ \frac{\text{N}}{\text{kg}}$, $g_\text{L} = 1{,}6\ \frac{\text{N}}{\text{kg}}$
+
+</div>
+
+<div class="postopek">
+
+1. Na Zemlji: $F_\text{g} = m\,g_\text{Z} = 2{,}0\ \text{kg} \cdot 9{,}8\ \frac{\text{N}}{\text{kg}} = 20\ \text{N}$
+
+2. Na Luni: $F_\text{g} = m\,g_\text{L} = 2{,}0\ \text{kg} \cdot 1{,}6\ \frac{\text{N}}{\text{kg}} = 3{,}2\ \text{N}$
+
+</div>
+
+<Kljucno>
+
+**Masa** [kg] je povsod enaka. **Teža** [N] je sila — odvisna je od tega, kje je telo.
+
+</Kljucno>
+
+</Odgovor>
+
+<Opombe>
+V vsakdanjem jeziku »tehtamo težo« v kilogramih; v fiziki ločimo maso (koliko snovi, kg) in težo (sila, N). Na Luni bi bil paket šestkrat lažji za dvigovanje, a enako težko bi ga bilo pospešiti — masa ostane.
+</Opombe>
+
+---
+
+## Sila, ki naredi tableto
+
+<div class="stolpca" style={{ gridTemplateColumns: "0.75fr 1.25fr", alignItems: "center" }}>
+
+<svg class="skica" style={{ maxHeight: "17rem" }} viewBox="0 0 470 380" role="img" aria-label="Prerez tabletirke: v luknji matrice je prašek, zgornji pečat ga od zgoraj stisne s silo 20 kN, spodaj je spodnji pečat.">
+  <defs>
+    <marker id="s28t-rdeca" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--barva-poudarek)" /></marker>
+  </defs>
+  <line x1="180" y1="6" x2="180" y2="70" stroke="var(--barva-poudarek)" stroke-width="5" marker-end="url(#s28t-rdeca)" />
+  <text x="196" y="40" font-size="22" fill="var(--barva-poudarek)"><tspan font-style="italic">F</tspan> = 20 kN</text>
+  <rect x="150" y="80" width="60" height="110" rx="3" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <rect x="40" y="160" width="100" height="130" fill="var(--barva-crta)" stroke="currentColor" stroke-width="2.5" />
+  <rect x="220" y="160" width="100" height="130" fill="var(--barva-crta)" stroke="currentColor" stroke-width="2.5" />
+  <rect x="142" y="190" width="76" height="40" fill="var(--barva-matura)" opacity="0.55" />
+  <g fill="var(--barva-matura)">
+    <circle cx="152" cy="200" r="3" /><circle cx="168" cy="214" r="3" /><circle cx="184" cy="198" r="3" /><circle cx="200" cy="218" r="3" /><circle cx="210" cy="202" r="3" /><circle cx="160" cy="224" r="3" /><circle cx="190" cy="226" r="3" />
+  </g>
+  <rect x="150" y="230" width="60" height="130" rx="3" fill="var(--barva-ploskev-2)" stroke="currentColor" stroke-width="2.5" />
+  <g font-size="18" fill="var(--barva-besedilo-tiho)">
+    <line x1="212" y1="110" x2="330" y2="110" stroke="var(--barva-crta-mocna)" stroke-width="1.5" />
+    <text x="336" y="116">zgornji pečat</text>
+    <line x1="218" y1="210" x2="250" y2="140" stroke="var(--barva-crta-mocna)" stroke-width="1.5" />
+    <line x1="250" y1="140" x2="330" y2="140" stroke="var(--barva-crta-mocna)" stroke-width="1.5" />
+    <text x="336" y="146">prašek</text>
+    <line x1="320" y1="250" x2="330" y2="250" stroke="var(--barva-crta-mocna)" stroke-width="1.5" />
+    <text x="336" y="256">matrica</text>
+    <line x1="212" y1="330" x2="330" y2="330" stroke="var(--barva-crta-mocna)" stroke-width="1.5" />
+    <text x="336" y="336">spodnji pečat</text>
+  </g>
+</svg>
+
+<div>
+
+- tabletirka stisne prašek s silo okoli **20 kN** — sila spremeni **obliko** praška v tableto
+- pri **preskusu trdnosti** se tableta zlomi pri nekaj deset do okoli 100 N
+
+<Vprasanje oznaka={false}>
+
+Kolikšno maso ima telo s težo 20 kN?
+
+<Odgovor>
+
+$m = \dfrac{F_\text{g}}{g} = \dfrac{20\,000\ \text{N}}{9{,}8\ \frac{\text{N}}{\text{kg}}} = 2000\ \text{kg}$ — kot velik avto.
+
+</Odgovor>
+</Vprasanje>
+
+</div>
+
+</div>
+
+<Opombe>
+Sila stiskanja je odvisna od velikosti tablete in snovi; pri običajnih tabletah je reda velikosti od nekaj do nekaj deset kilonewtonov. Vrednost 20 kN je zgled.
+
+Trdnost tablete (odpornost proti drobljenju) merimo v newtonih. Starejši merilniki kažejo v kilopondih: 1 kp je teža telesa z maso 1 kg, torej 9,8 N — lep zgled za F_g = m g.
+
+Tableta ne sme biti premehka (drobi se pri pakiranju in prevozu) niti pretrda (slabo razpada v telesu).
+</Opombe>
+
+---
+
+## Povzetek
+
+- **sila** opisuje delovanje enega telesa na drugo — vedno povemo, **kdo deluje na koga**
+- sila spremeni **gibanje** ali **obliko** telesa
+- sile delujejo **ob dotiku** (potisk, podlaga, vrv) ali **na daljavo** (teža, magnet)
+- sila je **vektor**: velikost, smer, prijemališče; enota newton [N]
+
+<div class="ozko">
+
+<Temelj>
+
+$F_\text{g} = m\,g \qquad g = 9{,}8\ \tfrac{\mathrm{N}}{\mathrm{kg}}$
+
+</Temelj>
+
+</div>
+
+<Opombe>
+Naloge k tej uri so na strani enote, v rubriki Naloge.
+</Opombe>

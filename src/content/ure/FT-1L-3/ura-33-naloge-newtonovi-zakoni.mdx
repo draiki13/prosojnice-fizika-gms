@@ -1,0 +1,158 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 33
+naslov: 'Naloge: Newtonovi zakoni'
+vrsta: utrjevanje
+povzetek: Praktični primeri z drugim Newtonovim zakonom — tekoči trak, dvigalo, klančina, škatli, ki se dotikata.
+cilji:
+  - v praktičnem primeru narisati diagram sil in izbrati osi
+  - rešiti nalogo z drugim Newtonovim zakonom v eni in v dveh smereh
+  - presoditi, ali je rezultat smiseln
+termini:
+  - diagram sil
+  - rezultanta
+enacbe:
+  - tex: F_x = m\,a_x \qquad F_y = m\,a_y
+    kolicine: 'F_x, F_y — vsota komponent vseh sil v smeri osi [N]'
+    poudarek: true
+---
+
+<Snov>
+
+Ura je namenjena reševanju nalog. Pri vsaki nalogi sledimo istemu postopku:
+
+1. **diagram sil** — teža in po ena sila za vsak dotik z drugim telesom,
+2. **osi** — $x$ v smeri gibanja ali pospeška, $y$ pravokotno nanjo,
+3. **komponente** sil, ki niso v smeri osi,
+4. **drugi Newtonov zakon** za vsako os,
+5. **preverba** — je rezultat smiseln?
+
+<Temelj>
+
+$$F_x = m\,a_x \qquad F_y = m\,a_y$$
+
+</Temelj>
+
+Pri preverbi se vprašamo na primer: ali je sila podlage v dvigalu, ki pospešuje
+navzgor, večja od teže? Ali je pospešek telesa na klančini manjši od $g$?
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="33.1">
+
+Kartonsko škatlo s 3,0 kg tablet potisnemo po pultu s silo 9,0 N. Trenje
+zanemari.
+
+a) Nariši diagram sil.
+
+b) Kolikšen je pospešek škatle?
+
+c) Kolikšna je sila pulta na škatlo?
+
+<Resitev>
+
+a) teža navzdol, sila pulta navzgor, sila roke vodoravno
+
+b) $a = \dfrac{F}{m} = \dfrac{9{,}0\ \text{N}}{3{,}0\ \text{kg}} = 3{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+c) $F_\text{n} = m\,g = 3{,}0\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 29\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="33.2">
+
+Tekoči trak pospeši paket z maso 6,0 kg iz mirovanja do hitrosti
+$0{,}90\ \frac{\mathrm{m}}{\mathrm{s}}$ v 0,30 s. Kolikšna vodoravna sila deluje na
+paket in katero telo jo povzroča?
+
+<Resitev>
+
+$a = \dfrac{\Delta v}{\Delta t} = \dfrac{0{,}90\ \frac{\text{m}}{\text{s}}}{0{,}30\ \text{s}} = 3{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+$F = m\,a = 6{,}0\ \text{kg} \cdot 3{,}0\ \frac{\text{m}}{\text{s}^2} = 18\ \text{N}$ — povzroča jo tekoči trak.
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="33.3" tezavnost={2}>
+
+Bolnišnično dvigalo z maso 1200 kg vleče jeklenica. S kolikšno silo vleče
+jeklenica dvigalo, ko
+
+a) se dvigalo giblje enakomerno,
+
+b) spelje navzgor s pospeškom $0{,}80\ \frac{\mathrm{m}}{\mathrm{s}^2}$,
+
+c) spelje navzdol s pospeškom $0{,}80\ \frac{\mathrm{m}}{\mathrm{s}^2}$?
+
+<Resitev>
+
+Os $y$ navzgor: $F - m\,g = m\,a$
+
+a) $F = m\,g = 1200\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} = 11\,800\ \text{N}$
+
+b) $F = m\,(g + a) = 1200\ \text{kg} \cdot 10{,}6\ \frac{\text{m}}{\text{s}^2} = 12\,700\ \text{N}$
+
+c) $F = m\,(g - a) = 1200\ \text{kg} \cdot 9{,}0\ \frac{\text{m}}{\text{s}^2} = 10\,800\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="33.4" tezavnost={2}>
+
+Sod z maso 50 kg spuščamo po deski z naklonom 15° tako, da drsi s stalno
+hitrostjo. Trenje zanemari.
+
+a) Nariši diagram sil.
+
+b) S kolikšno silo vzdolž deske ga moramo zadrževati?
+
+c) Kolikšen bi bil njegov pospešek, če bi ga spustili?
+
+<Resitev>
+
+a) teža navpično navzdol, sila deske pravokotno na desko, naša sila vzdolž deske
+navzgor
+
+b) $F = m\,g\sin\alpha = 50\ \text{kg} \cdot 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot \sin 15^\circ = 130\ \text{N}$
+
+c) $a = g\sin\alpha = 9{,}8\ \frac{\text{m}}{\text{s}^2} \cdot \sin 15^\circ = 2{,}5\ \frac{\text{m}}{\text{s}^2}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="33.5" tezavnost={3}>
+
+Na gladki mizi stojita drug ob drugem škatli A (3,0 kg) in B (1,0 kg). Škatlo A
+potiskamo s silo 8,0 N, ta pa potiska B.
+
+a) Kolikšen je pospešek škatel?
+
+b) S kolikšno silo A potiska B?
+
+c) Kolikšna bi bila sila med škatlama, če bi z enako silo potiskali škatlo B
+(z druge strani), ta pa bi potiskala A?
+
+<Resitev>
+
+a) $a = \dfrac{F}{m_\text{A} + m_\text{B}} = \dfrac{8{,}0\ \text{N}}{4{,}0\ \text{kg}} = 2{,}0\ \frac{\text{m}}{\text{s}^2}$
+
+b) $F_\text{AB} = m_\text{B}\,a = 1{,}0\ \text{kg} \cdot 2{,}0\ \frac{\text{m}}{\text{s}^2} = 2{,}0\ \text{N}$
+
+c) Pospešek je enak, a zdaj sila med škatlama pospešuje A:
+$F_\text{BA} = m_\text{A}\,a = 3{,}0\ \text{kg} \cdot 2{,}0\ \frac{\text{m}}{\text{s}^2} = 6{,}0\ \text{N}$
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

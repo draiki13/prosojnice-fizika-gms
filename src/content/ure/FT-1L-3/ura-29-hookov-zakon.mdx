@@ -1,0 +1,150 @@
+---
+program: ft
+letnik: 1
+enota: 3
+ura: 29
+naslov: Hookov zakon
+vrsta: obravnava
+povzetek: Prožna in neprožna telesa; raztezek vzmeti je sorazmeren s silo, F = k x; prožnostni koeficient iz grafa; silomer.
+cilji:
+  - ločiti prožno in neprožno deformacijo
+  - uporabiti Hookov zakon F = k x za vzmet
+  - iz grafa F(x) določiti prožnostni koeficient vzmeti
+  - pojasniti, kako deluje silomer
+termini:
+  - prožno telo
+  - neprožno telo
+  - meja prožnosti
+  - raztezek
+  - prožnostni koeficient
+  - silomer
+enacbe:
+  - tex: F = k\,x
+    kolicine: 'F — sila, ki raztegne vzmet [N], k — prožnostni koeficient [$\frac{\mathrm{N}}{\mathrm{m}}$], x — raztezek [m]'
+    opomba: Hookov zakon; velja do meje prožnosti. Raztezek merimo od dolžine neobremenjene vzmeti.
+    poudarek: true
+---
+
+<Snov>
+
+**Prožno** telo se po razbremenitvi vrne v prvotno obliko (vzmet, gumica, elastični
+povoj), **neprožno** ostane deformirano (plastelin, aluminijasta folija). Če prožno
+telo obremenimo preveč, preseže **mejo prožnosti** in ostane trajno deformirano.
+
+**Raztezek** vzmeti $x$ je podaljšek glede na neobremenjeno vzmet. Dvakrat večja sila
+povzroči dvakrat večji raztezek — raztezek je sorazmeren s silo:
+
+<Temelj>
+
+$$F = k\,x$$
+
+</Temelj>
+
+**Prožnostni koeficient** $k$ [$\frac{\mathrm{N}}{\mathrm{m}}$] pove, kolikšna sila je
+potrebna za 1 m raztezka. Je strmina grafa $F(x)$: večji $k$ pomeni tršo vzmet.
+
+**Silomer** meri silo z raztezkom vzmeti. Ker je raztezek sorazmeren s silo, je
+lestvica silomera enakomerna.
+
+</Snov>
+
+<Naloge>
+
+<Naloga st="29.1">
+
+Vzmet se pod utežjo s težo 2,0 N raztegne za 4,0 cm.
+
+a) Kolikšen je prožnostni koeficient vzmeti?
+
+b) Za koliko se raztegne pod utežjo s težo 5,0 N?
+
+<Resitev>
+
+a) $k = \dfrac{F}{x} = \dfrac{2{,}0\ \text{N}}{0{,}040\ \text{m}} = 50\ \frac{\text{N}}{\text{m}}$
+
+b) $x = \dfrac{F}{k} = \dfrac{5{,}0\ \text{N}}{50\ \frac{\text{N}}{\text{m}}} = 0{,}10\ \text{m} = 10\ \text{cm}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="29.2">
+
+Neobremenjena vzmet je dolga 12,0 cm. Ko nanjo obesimo vrečko z maso 0,20 kg, je
+dolga 15,5 cm. Kolikšen je prožnostni koeficient vzmeti?
+
+<Resitev>
+
+Raztezek: $x = 15{,}5\ \text{cm} - 12{,}0\ \text{cm} = 3{,}5\ \text{cm} = 0{,}035\ \text{m}$
+
+Sila je teža vrečke: $F = m\,g = 0{,}20\ \text{kg} \cdot 9{,}8\ \frac{\text{N}}{\text{kg}} = 1{,}96\ \text{N}$
+
+$k = \dfrac{F}{x} = \dfrac{1{,}96\ \text{N}}{0{,}035\ \text{m}} = 56\ \frac{\text{N}}{\text{m}}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="29.3" tezavnost={2}>
+
+Pri merjenju raztezka vzmeti so dijaki dobili:
+
+| $F$ [N] | 0 | 0,50 | 1,00 | 1,50 | 2,00 |
+|---|---:|---:|---:|---:|---:|
+| $x$ [cm] | 0 | 1,1 | 1,9 | 3,1 | 4,0 |
+
+a) Nariši graf $F(x)$ in skozi točke potegni premico.
+
+b) Iz strmine premice določi prožnostni koeficient vzmeti.
+
+<Resitev>
+
+a) Točke ležijo približno na premici skozi izhodišče.
+
+b) Premica gre skozi točko (4,0 cm; 2,0 N):
+$k = \dfrac{F}{x} = \dfrac{2{,}0\ \text{N}}{0{,}040\ \text{m}} = 50\ \frac{\text{N}}{\text{m}}$
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="29.4" tezavnost={2}>
+
+Silomer ima lestvico od 0 do 5,0 N, dolgo 10 cm.
+
+a) Kolikšen je prožnostni koeficient njegove vzmeti?
+
+b) Ali lahko z njim izmerimo težo steklenice z maso 0,75 kg? Utemelji.
+
+<Resitev>
+
+a) $k = \dfrac{F}{x} = \dfrac{5{,}0\ \text{N}}{0{,}10\ \text{m}} = 50\ \frac{\text{N}}{\text{m}}$
+
+b) Teža steklenice: $F_\text{g} = m\,g = 0{,}75\ \text{kg} \cdot 9{,}8\ \frac{\text{N}}{\text{kg}} = 7{,}4\ \text{N}$.
+To je več kot 5,0 N — kazalec bi šel čez lestvico in vzmet bi se lahko trajno
+raztegnila. Potrebujemo silomer z večjim merilnim območjem (s tršo vzmetjo).
+
+</Resitev>
+
+</Naloga>
+
+<Naloga st="29.5" tezavnost={3}>
+
+Elastični trak za vaje pri fizioterapiji ima prožnostni koeficient $120\ \frac{\mathrm{N}}{\mathrm{m}}$. Pacient ga
+raztegne za 25 cm, nato pa za še 15 cm. Za koliko se poveča sila, s katero mora
+vleči trak?
+
+<Resitev>
+
+$F_1 = k\,x_1 = 120\ \frac{\text{N}}{\text{m}} \cdot 0{,}25\ \text{m} = 30\ \text{N}$
+
+$F_2 = k\,x_2 = 120\ \frac{\text{N}}{\text{m}} \cdot 0{,}40\ \text{m} = 48\ \text{N}$
+
+Sila se poveča za $48\ \text{N} - 30\ \text{N} = 18\ \text{N}$ (hitreje:
+$\Delta F = k\,\Delta x = 120\ \frac{\text{N}}{\text{m}} \cdot 0{,}15\ \text{m} = 18\ \text{N}$).
+
+</Resitev>
+
+</Naloga>
+
+</Naloge>

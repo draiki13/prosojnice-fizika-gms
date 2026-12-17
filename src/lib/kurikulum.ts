@@ -90,11 +90,7 @@ export const KARTICE_LETNIKOV: KarticaLetnika[] = [
     sklopi: [
       'Raziskovanje v fiziki',
       'Opis premega gibanja',
-      'Sile',
-      'Tlak',
-      'Navor',
-      'Gravitacijski zakon',
-      'II. Newtonov zakon',
+      'Sile in Newtonovi zakoni',
       'Delo in energija',
       'Tekočine',
     ],
