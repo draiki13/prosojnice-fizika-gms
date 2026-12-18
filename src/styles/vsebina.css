@@ -222,6 +222,11 @@
   margin-block: var(--r3);
 }
 
+/* Pokončna ali kvadratna skica: ožja, da ne zasede cele višine zaslona. */
+.naloga .skica--ozka {
+  max-width: 17rem;
+}
+
 .naloga .skica text {
   font-family: var(--pisava-besedilo);
 }

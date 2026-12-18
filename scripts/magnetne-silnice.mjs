@@ -53,12 +53,13 @@ function ploskev(x1, y1, x2, y2, st, q) {
 }
 
 /**
- * Sledi silnici od (x0, y0) v smeri polja, dokler ne zapusti okvirja ali
+ * Sledi silnici od (x0, y0) v smeri polja (`naboji` je seznam nabojev ali
+ * funkcija (x, y) → [bx, by]), dokler ne zapusti okvirja ali
  * dokler `konec(x, y)` ne vrne true. Vrne točke in razlog konca.
  */
 function sledi(x0, y0, naboji, okvir, konec, { smer = 1, korak = 1.2, najvec = 5000 } = {}) {
   const enotska = (x, y) => {
-    const [bx, by] = polje(x, y, naboji);
+    const [bx, by] = typeof naboji === 'function' ? naboji(x, y) : polje(x, y, naboji);
     const d = Math.hypot(bx, by);
     return d < 1e-14 ? null : [(smer * bx) / d, (smer * by) / d];
   };
@@ -688,6 +689,9 @@ function nalogaIgle(resitev) {
     `</svg>`,
   ].join('\n');
 }
+
+/* Pomožne funkcije za druge skripte (npr. polje-toka.mjs). */
+export { f, SEVER, JUG, NA_POLU, TIHO, polje, sledi, pot, konicaV, konica, dolzinaPoti, igla };
 
 /* ---------- izbira ---------- */
 
